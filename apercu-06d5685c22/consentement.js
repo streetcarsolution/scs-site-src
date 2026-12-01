@@ -19,9 +19,11 @@
  * Sans accord, la fenetre montre un bouton « Afficher les vidéos » et un lien
  * « Ouvrir sur Facebook ». Sans JavaScript, le lien ouvre simplement Facebook.
  *
- * Le choix est garde six mois dans le navigateur, puis redemande. Le lien
- * « Gérer les cookies » du pied de page (bouton data-gerer-cookies, branche dans
- * site.js) rouvre le bandeau.
+ * Le bandeau ne s'ouvre pas tout seul a l'arrivee (decision de Sabrina, 01/12/2026) :
+ * l'accord n'est demande qu'au moment ou le visiteur veut voir un contenu externe
+ * (bouton de la fenetre video, de la carte, ou de la traduction du blog).
+ * Le choix est garde six mois dans le navigateur. Le lien « Gérer les cookies » du
+ * pied de page (bouton data-gerer-cookies, branche dans site.js) ouvre le bandeau.
  */
 (function () {
   'use strict';
@@ -333,7 +335,6 @@
   function demarrer() {
     activer();
     lienPiedDePage();
-    if (!etat) ouvrir();
   }
 
   window.SCSConsent = { ok: ok, ouvrir: ouvrir, demander: function (service, ensuite) { ouvrir(service, ensuite); } };
