@@ -25,7 +25,7 @@
     fr: {
       menuOuvrir: 'Ouvrir le menu', menuFermer: 'Fermer le menu',
       dateLocale: 'fr-FR', nombreLocale: 'fr-FR', altFormat: 'd/m/Y', gabarit: 'JJ/MM/AAAA', anneeDabord: false,
-      prixDes: 'dès {n} € / jour', jour: ' jour', jours: ' jours', dureeLocation: '{n} jours de location',
+      prixDes: 'dès ${n} MXN / jour', prixEur: '({n} €)', jour: ' jour', jours: ' jours', dureeLocation: '{n} jours de location',
       passager: ' passager', passagers: ' passagers', valise: ' valise', valises: ' valises',
       optionChoisie: ' option choisie', optionsChoisies: ' options choisies', choisirOptions: 'Choisir des options',
       option: ' option', options: ' options',
@@ -52,7 +52,7 @@
     en: {
       menuOuvrir: 'Open menu', menuFermer: 'Close menu',
       dateLocale: 'en-US', nombreLocale: 'en-US', altFormat: 'Y/m/d', gabarit: 'YYYY/MM/DD', anneeDabord: true,
-      prixDes: 'from €{n} / day', jour: ' day', jours: ' days', dureeLocation: '{n} rental days',
+      prixDes: 'from MX${n} / day', prixEur: '(€{n})', jour: ' day', jours: ' days', dureeLocation: '{n} rental days',
       passager: ' passenger', passagers: ' passengers', valise: ' suitcase', valises: ' suitcases',
       optionChoisie: ' option selected', optionsChoisies: ' options selected', choisirOptions: 'Choose options',
       option: ' option', options: ' options',
@@ -79,7 +79,7 @@
     es: {
       menuOuvrir: 'Abrir menú', menuFermer: 'Cerrar menú',
       dateLocale: 'es-MX', nombreLocale: 'es-MX', altFormat: 'd/m/Y', gabarit: 'DD/MM/AAAA', anneeDabord: false,
-      prixDes: 'desde {n} € / día', jour: ' día', jours: ' días', dureeLocation: '{n} días de renta',
+      prixDes: 'desde ${n} MXN / día', prixEur: '({n} €)', jour: ' día', jours: ' días', dureeLocation: '{n} días de renta',
       passager: ' pasajero', passagers: ' pasajeros', valise: ' maleta', valises: ' maletas',
       optionChoisie: ' opción elegida', optionsChoisies: ' opciones elegidas', choisirOptions: 'Elegir opciones',
       option: ' opción', options: ' opciones',
@@ -263,7 +263,9 @@
   var TEL_INCOMPLET = T.telIncomplet;
   var JOURS_MINIMUM = 3;
   var DATE_MANQUANTE = T.dateManquante;
-  var PRIX = { 'Économique': 35, 'Citadine': 40, 'Berline': 47, 'SUV 5 places': 62, 'Monospace 7 ou 8 places': 75, 'Van 14 places': 105 };
+  /* Prix de base par jour : [pesos mexicains, euros]. Les pesos s'affichent en premier, l'euro en dessous. */
+  var PRIX = { 'Économique': [750, 35], 'Citadine': [850, 40], 'Berline': [1000, 47], 'SUV 5 places': [1300, 62], 'Monospace 7 ou 8 places': [1500, 75], 'Van 14 places': [2200, 105] };
+  function pesos(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, LANGUE === 'fr' ? ' ' : ','); }
   var PHOTO = { 'Économique': 'economique', 'Citadine': 'aveo-agence', 'Berline': 'k3-noire', 'SUV 5 places': 'cx5-agence', 'Monospace 7 ou 8 places': 'sedona-agence', 'Van 14 places': 'van' };
   function id(i) { return document.getElementById(i); }
 
@@ -301,7 +303,8 @@
       ecrire('t-jours', n !== null && n >= 1 ? n + (n > 1 ? T.jours : T.jour) : '');
       var auto = choix('vehicleType');
       ecrire('t-auto', nom('vehicleType'));
-      ecrire('t-prix', auto ? avec(T.prixDes, PRIX[auto]) : '');
+      ecrire('t-prix', auto ? avec(T.prixDes, pesos(PRIX[auto][0])) : '');
+      ecrire('t-prix-eur', auto ? avec(T.prixEur, PRIX[auto][1]) : '');
       if (auto && photo.getAttribute('data-auto') !== auto) {
         photo.setAttribute('data-auto', auto);
         photo.alt = T.apercu + (T.altVoiture[auto] || auto);

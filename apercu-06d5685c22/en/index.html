@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="/assets/vendor/flatpickr/flatpickr-4.6.13.min.css">
   <link rel="preload" href="../fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../site.css?v=37">
+  <link rel="stylesheet" href="../site.css?v=38">
   <link rel="stylesheet" href="../consentement.css?v=1">
 
   <!-- Pour Google et les assistants IA : l'agence, ses tarifs et le site, tels qu'ils sont écrits sur la page -->
@@ -55,7 +55,7 @@
         "url": "https://streetcarsolution.com/",
         "logo": "https://streetcarsolution.com/assets/logo.png",
         "image": "https://streetcarsolution.com/assets/og-yoan-rectangle.jpg",
-        "description": "Car rental agency in Cancún, founded in 2018 by Yoan Crémona. Private pick-up on arrival at the airport, taxes and insurance included, unlimited mileage, 24/7 support.",
+        "description": "Car rental agency in Cancún, founded in 2018 by Yoan Crémona. Private pick-up on arrival at the airport, delivery to your hotel or to the address of your choice, taxes and insurance included, unlimited mileage, 24/7 support.",
         "foundingDate": "2018",
         "founder": {
           "@type": "Person",
@@ -99,7 +99,7 @@
           "es",
           "en"
         ],
-        "priceRange": "€35 to €105 per day",
+        "priceRange": "MX$750 to MX$2,200 per day (€35 to €105)",
         "contactPoint": [
           {
             "@type": "ContactPoint",
@@ -158,13 +158,22 @@
                   "name": "Economy car rental",
                   "description": "Renault Kwid or similar. Perfect for the city, with excellent fuel economy."
                 },
-                "priceSpecification": {
-                  "@type": "UnitPriceSpecification",
-                  "minPrice": 35,
-                  "priceCurrency": "EUR",
-                  "unitCode": "DAY",
-                  "valueAddedTaxIncluded": true
-                }
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 35,
+                    "priceCurrency": "EUR",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 750,
+                    "priceCurrency": "MXN",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  }
+                ]
               },
               {
                 "@type": "Offer",
@@ -173,13 +182,22 @@
                   "name": "Compact car rental",
                   "description": "Chevrolet Aveo or similar. Ideal for a road trip, with great value for money."
                 },
-                "priceSpecification": {
-                  "@type": "UnitPriceSpecification",
-                  "minPrice": 40,
-                  "priceCurrency": "EUR",
-                  "unitCode": "DAY",
-                  "valueAddedTaxIncluded": true
-                }
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 40,
+                    "priceCurrency": "EUR",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 850,
+                    "priceCurrency": "MXN",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  }
+                ]
               },
               {
                 "@type": "Offer",
@@ -188,13 +206,22 @@
                   "name": "Sedan rental",
                   "description": "Kia K3 or similar. Spacious for long drives, with a large trunk for your luggage."
                 },
-                "priceSpecification": {
-                  "@type": "UnitPriceSpecification",
-                  "minPrice": 47,
-                  "priceCurrency": "EUR",
-                  "unitCode": "DAY",
-                  "valueAddedTaxIncluded": true
-                }
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 47,
+                    "priceCurrency": "EUR",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 1000,
+                    "priceCurrency": "MXN",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  }
+                ]
               },
               {
                 "@type": "Offer",
@@ -203,13 +230,22 @@
                   "name": "5-seat SUV rental",
                   "description": "Mazda CX-5 or similar. Comfort and ground clearance to explore the whole peninsula."
                 },
-                "priceSpecification": {
-                  "@type": "UnitPriceSpecification",
-                  "minPrice": 62,
-                  "priceCurrency": "EUR",
-                  "unitCode": "DAY",
-                  "valueAddedTaxIncluded": true
-                }
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 62,
+                    "priceCurrency": "EUR",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 1300,
+                    "priceCurrency": "MXN",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  }
+                ]
               },
               {
                 "@type": "Offer",
@@ -218,13 +254,22 @@
                   "name": "7 or 8-seat minivan rental",
                   "description": "Kia Sedona or similar. Room for large families and groups of friends."
                 },
-                "priceSpecification": {
-                  "@type": "UnitPriceSpecification",
-                  "minPrice": 75,
-                  "priceCurrency": "EUR",
-                  "unitCode": "DAY",
-                  "valueAddedTaxIncluded": true
-                }
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 75,
+                    "priceCurrency": "EUR",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 1500,
+                    "priceCurrency": "MXN",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  }
+                ]
               },
               {
                 "@type": "Offer",
@@ -233,13 +278,22 @@
                   "name": "14-seat van rental",
                   "description": "Toyota Hiace or similar. The solution for large groups and events."
                 },
-                "priceSpecification": {
-                  "@type": "UnitPriceSpecification",
-                  "minPrice": 105,
-                  "priceCurrency": "EUR",
-                  "unitCode": "DAY",
-                  "valueAddedTaxIncluded": true
-                }
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 105,
+                    "priceCurrency": "EUR",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "minPrice": 2200,
+                    "priceCurrency": "MXN",
+                    "unitCode": "DAY",
+                    "valueAddedTaxIncluded": true
+                  }
+                ]
               }
             ]
           },
@@ -406,8 +460,8 @@
             <i class="hero-shadow" aria-hidden="true"></i>
           </div>
         </div>
-        <a class="sticker" href="#flotte" aria-label="Rental from 35 euros a day, see the vehicles">
-          <small>from</small><b>€35</b><small>per day</small>
+        <a class="sticker" href="#flotte" aria-label="Rental from 750 Mexican pesos a day (35 euros), see the vehicles">
+          <small>from</small><b>$750</b><small>MXN / day</small>
         </a>
       </div>
     </section>
@@ -451,42 +505,42 @@
 
         <div class="fleet-track" id="fleet-track">
           <article class="car k-blue">
-            <div class="car-top"><span class="car-n">01</span><span class="car-price">from <b>€35</b> / day</span></div>
+            <div class="car-top"><span class="car-n">01</span><span class="car-price">from <b>MX$750</b> / day<span class="car-eur">(€35)</span></span></div>
             <h3>Economy</h3>
             <p class="car-model">Renault Kwid or similar</p>
             <div class="car-pic"><i></i><img src="../img/auto-economique.webp" width="1000" height="577" alt="Renault Kwid"></div>
             <div class="car-foot"><p>Perfect for the city, with excellent fuel economy.</p><a href="#reservation" data-vehicule="Économique" aria-label="Request a quote for an economy car">→</a></div>
           </article>
           <article class="car k-green">
-            <div class="car-top"><span class="car-n">02</span><span class="car-price">from <b>€40</b> / day</span></div>
+            <div class="car-top"><span class="car-n">02</span><span class="car-price">from <b>MX$850</b> / day<span class="car-eur">(€40)</span></span></div>
             <h3>Compact</h3>
             <p class="car-model">Chevrolet Aveo or similar</p>
             <div class="car-pic"><i></i><img src="../img/auto-aveo-agence.webp" width="1000" height="452" alt="Chevrolet Aveo"></div>
             <div class="car-foot"><p>Ideal for a road trip, with great value for money.</p><a href="#reservation" data-vehicule="Citadine" aria-label="Request a quote for a compact car">→</a></div>
           </article>
           <article class="car k-sun">
-            <div class="car-top"><span class="car-n">03</span><span class="car-price">from <b>€47</b> / day</span></div>
+            <div class="car-top"><span class="car-n">03</span><span class="car-price">from <b>MX$1,000</b> / day<span class="car-eur">(€47)</span></span></div>
             <h3>Sedan</h3>
             <p class="car-model">Kia K3 or similar</p>
             <div class="car-pic"><i></i><img src="../img/auto-k3-noire.webp" width="1000" height="463" alt="Kia K3"></div>
             <div class="car-foot"><p>Spacious for long drives, with a large trunk for your luggage.</p><a href="#reservation" data-vehicule="Berline" aria-label="Request a quote for a sedan">→</a></div>
           </article>
           <article class="car k-mix">
-            <div class="car-top"><span class="car-n">04</span><span class="car-price">from <b>€62</b> / day</span></div>
+            <div class="car-top"><span class="car-n">04</span><span class="car-price">from <b>MX$1,300</b> / day<span class="car-eur">(€62)</span></span></div>
             <h3>5-Seat SUV</h3>
             <p class="car-model">Mazda CX-5 or similar</p>
             <div class="car-pic"><i></i><img src="../img/auto-cx5-agence.webp" width="1000" height="490" alt="Mazda CX-5"></div>
             <div class="car-foot"><p>Comfort and ground clearance to explore the whole peninsula.</p><a href="#reservation" data-vehicule="SUV 5 places" aria-label="Request a quote for a 5-seat SUV">→</a></div>
           </article>
           <article class="car k-night">
-            <div class="car-top"><span class="car-n">05</span><span class="car-price">from <b>€75</b> / day</span></div>
+            <div class="car-top"><span class="car-n">05</span><span class="car-price">from <b>MX$1,500</b> / day<span class="car-eur">(€75)</span></span></div>
             <h3 class="h-long">Minivan <small>7 or 8 seats</small></h3>
             <p class="car-model">Kia Sedona or similar</p>
             <div class="car-pic"><i></i><img src="../img/auto-sedona-agence.webp" width="1000" height="492" alt="Kia Sedona"></div>
             <div class="car-foot"><p>Room for large families and groups of friends.</p><a href="#reservation" data-vehicule="Monospace 7 ou 8 places" aria-label="Request a quote for a 7 or 8-seat minivan">→</a></div>
           </article>
           <article class="car k-blue2">
-            <div class="car-top"><span class="car-n">06</span><span class="car-price">from <b>€105</b> / day</span></div>
+            <div class="car-top"><span class="car-n">06</span><span class="car-price">from <b>MX$2,200</b> / day<span class="car-eur">(€105)</span></span></div>
             <h3>14-Seat Van</h3>
             <p class="car-model">Toyota Hiace or similar</p>
             <div class="car-pic"><i></i><img src="../img/auto-van.webp" width="1000" height="546" alt="Toyota Hiace"></div>
@@ -609,7 +663,7 @@
           </li>
           <li>
             <svg viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M16 29s9-8.300 9-15.500a9 9 0 1 0-18 0C7 20.700 16 29 16 29z"/><path pathLength="1" d="M19.500 13.500a3.500 3.500 0 1 1-7 0 3.500 3.500 0 0 1 7 0z"/></svg>
-            <div><h3>Private pick-up</h3><p>A driver meets you as soon as you arrive at the airport and takes you to our agency.</p></div>
+            <div><h3>Delivery wherever you want</h3><p>Your hotel or the address of your choice. As soon as you arrive at the airport, a driver meets you and takes you to our agency. No waiting once you're there.</p></div>
           </li>
           <li>
             <svg viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M5 7h22v15H14l-6 5v-5H5z"/><path pathLength="1" d="M10 12.500h12"/><path pathLength="1" d="M10 17h7"/></svg>
@@ -809,12 +863,12 @@
             <legend><b>2</b>Your car</legend>
             <p class="lab" id="lab-cat">Category *</p>
             <div class="pick" role="radiogroup" aria-labelledby="lab-cat">
-              <label class="tile"><input type="radio" name="vehicleType" value="Économique" required data-nom="Economy"><span class="tile-in"><img src="../img/auto-economique.webp" width="1000" height="577" loading="lazy" alt="Renault Kwid, economy rental car in Cancún"><b>Economy</b><small>from €35 / day</small></span></label>
-              <label class="tile"><input type="radio" name="vehicleType" value="Citadine" required data-nom="Compact"><span class="tile-in"><img src="../img/auto-aveo-agence.webp" width="1000" height="452" loading="lazy" alt="Light blue Chevrolet Aveo, Compact category, rental in Cancún"><b>Compact</b><small>from €40 / day</small></span></label>
-              <label class="tile"><input type="radio" name="vehicleType" value="Berline" required data-nom="Sedan"><span class="tile-in"><img src="../img/auto-k3-noire.webp" width="1000" height="463" loading="lazy" alt="Black Kia K3, Sedan category, rental in Cancún"><b>Sedan</b><small>from €47 / day</small></span></label>
-              <label class="tile"><input type="radio" name="vehicleType" value="SUV 5 places" required data-nom="5-Seat SUV"><span class="tile-in"><img src="../img/auto-cx5-agence.webp" width="1000" height="490" loading="lazy" alt="Dark blue Mazda CX-5, 5-seat SUV, rental in Cancún"><b>5-Seat SUV</b><small>from €62 / day</small></span></label>
-              <label class="tile"><input type="radio" name="vehicleType" value="Monospace 7 ou 8 places" required data-nom="Minivan 7 or 8 seats"><span class="tile-in"><img src="../img/auto-sedona-agence.webp" width="1000" height="492" loading="lazy" alt="White Kia Sedona, 7 or 8-seat minivan, rental in Cancún"><b>Minivan <i>7 or 8 seats</i></b><small>from €75 / day</small></span></label>
-              <label class="tile"><input type="radio" name="vehicleType" value="Van 14 places" required data-nom="14-Seat Van"><span class="tile-in"><img src="../img/auto-van.webp" width="1000" height="546" loading="lazy" alt="Toyota Hiace 14-seat van, rental in Cancún"><b>14-Seat Van</b><small>from €105 / day</small></span></label>
+              <label class="tile"><input type="radio" name="vehicleType" value="Économique" required data-nom="Economy"><span class="tile-in"><img src="../img/auto-economique.webp" width="1000" height="577" loading="lazy" alt="Renault Kwid, economy rental car in Cancún"><b>Economy</b><small>from MX$750&nbsp;/&nbsp;day<span>(€35)</span></small></span></label>
+              <label class="tile"><input type="radio" name="vehicleType" value="Citadine" required data-nom="Compact"><span class="tile-in"><img src="../img/auto-aveo-agence.webp" width="1000" height="452" loading="lazy" alt="Light blue Chevrolet Aveo, Compact category, rental in Cancún"><b>Compact</b><small>from MX$850&nbsp;/&nbsp;day<span>(€40)</span></small></span></label>
+              <label class="tile"><input type="radio" name="vehicleType" value="Berline" required data-nom="Sedan"><span class="tile-in"><img src="../img/auto-k3-noire.webp" width="1000" height="463" loading="lazy" alt="Black Kia K3, Sedan category, rental in Cancún"><b>Sedan</b><small>from MX$1,000&nbsp;/&nbsp;day<span>(€47)</span></small></span></label>
+              <label class="tile"><input type="radio" name="vehicleType" value="SUV 5 places" required data-nom="5-Seat SUV"><span class="tile-in"><img src="../img/auto-cx5-agence.webp" width="1000" height="490" loading="lazy" alt="Dark blue Mazda CX-5, 5-seat SUV, rental in Cancún"><b>5-Seat SUV</b><small>from MX$1,300&nbsp;/&nbsp;day<span>(€62)</span></small></span></label>
+              <label class="tile"><input type="radio" name="vehicleType" value="Monospace 7 ou 8 places" required data-nom="Minivan 7 or 8 seats"><span class="tile-in"><img src="../img/auto-sedona-agence.webp" width="1000" height="492" loading="lazy" alt="White Kia Sedona, 7 or 8-seat minivan, rental in Cancún"><b>Minivan <i>7 or 8 seats</i></b><small>from MX$1,500&nbsp;/&nbsp;day<span>(€75)</span></small></span></label>
+              <label class="tile"><input type="radio" name="vehicleType" value="Van 14 places" required data-nom="14-Seat Van"><span class="tile-in"><img src="../img/auto-van.webp" width="1000" height="546" loading="lazy" alt="Toyota Hiace 14-seat van, rental in Cancún"><b>14-Seat Van</b><small>from MX$2,200&nbsp;/&nbsp;day<span>(€105)</span></small></span></label>
             </div>
             <div class="rows two gap-top">
               <div>
@@ -887,7 +941,7 @@
               <div><small>Return</small><b id="t-a" class="is-empty">-</b><span id="t-d2"></span></div>
             </div>
             <div class="ticket-car">
-              <div><small>Car</small><b id="t-auto" class="is-empty">-</b><span id="t-prix"></span></div>
+              <div><small>Car</small><b id="t-auto" class="is-empty">-</b><span id="t-prix"></span><span id="t-prix-eur"></span></div>
               <img id="t-img" src="../img/auto-cx5-agence.webp" width="1000" height="490" loading="lazy" alt="Preview of the selected car" hidden>
             </div>
             <div class="ticket-cut"><i></i><i></i></div>
@@ -1079,7 +1133,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
   <script src="/assets/vendor/flatpickr/flatpickr-4.6.13.min.js"></script>
-  <script src="../site.js?v=28"></script>
+  <script src="../site.js?v=29"></script>
   <script defer src="/assets/js/newsletter.js"></script>
   <script defer src="../consentement.js?v=2"></script>
 </body>
