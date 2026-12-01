@@ -1,4 +1,4 @@
-/* Consentement aux contenus externes — un seul fichier pour les 22 pages.
+/* Consentement aux contenus externes : un seul fichier pour les pages de l'ancien site.
  *
  * Le site ne dépose lui-même aucun cookie publicitaire ni de mesure d'audience.
  * Trois services extérieurs peuvent en déposer : les vidéos Facebook
@@ -10,8 +10,11 @@
  *   <div class="fb-video" data-consent="facebook" data-href="https://…"></div>
  *   <script type="text/plain" data-consent="facebook" data-consent-src="https://…"></script>
  *
- * Le choix est gardé six mois dans le navigateur (clé SCS_CONSENT), puis
- * redemandé. Le lien « Gérer les cookies » du pied de page rouvre le bandeau.
+ * Le bandeau ne s'ouvre pas tout seul à l'arrivée (décision de Sabrina, 01/12/2026) :
+ * l'accord n'est demandé qu'au moment où le visiteur veut voir un contenu externe
+ * (bouton « Afficher la carte », « Afficher les vidéos », drapeaux de traduction du blog).
+ * Le choix est gardé six mois dans le navigateur (clé SCS_CONSENT). Le lien
+ * « Gérer les cookies » du pied de page ouvre le bandeau.
  */
 (function () {
   'use strict';
@@ -233,7 +236,6 @@
     document.head.appendChild(style);
     activer();
     lienPiedDePage();
-    if (!etat) ouvrir();
   }
 
   window.SCSConsent = { ok: ok, ouvrir: ouvrir, demander: function (service, ensuite) { ouvrir(service, ensuite); } };
