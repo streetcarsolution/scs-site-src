@@ -311,7 +311,7 @@ html:not(.anim) .road-wrap::before { content: ''; position: absolute; left: 22px
 .asso-badge img { width: 100%; }
 .asso:hover .asso-badge { transform: rotate(-4deg) scale(1.04); }
 .asso-txt { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
-.asso .tag { margin-bottom: 0; background: rgba(255, 255, 255, .16); border: 1px solid rgba(255, 255, 255, .36); text-align: center; }
+.asso .tag { margin-bottom: 0; background: rgba(255, 255, 255, .16); border: 1px solid rgba(255, 255, 255, .36); text-align: center; text-wrap: balance; }
 .asso h3 { font-size: clamp(27px, 3.3vw, 40px); line-height: 1.1; text-wrap: balance; }
 .asso h3 span { color: var(--night); }
 .asso-p { max-width: 36em; font-size: 16px; font-weight: 500; }
@@ -855,7 +855,7 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 /* Carte du Petit Futé : le texte à gauche et le guide à droite dès qu'il y a la place */
 @media (min-width: 760px) {
   .trust { margin-top: 36px; }
-  .asso { grid-template-columns: auto 1fr; align-items: center; gap: 30px; margin-bottom: 88px; padding: 30px 40px 30px 34px; }
+  .asso { grid-template-columns: auto 1fr; align-items: center; gap: 30px; margin-bottom: 44px; padding: 30px 40px 30px 34px; }
   .asso-badge { align-self: start; width: 200px; margin: -66px 0 -40px; }
   .asso-txt { align-items: flex-start; text-align: left; }
   .pf { grid-template-columns: 1fr auto; align-items: center; gap: 30px; padding: 36px 40px 36px 36px; }
@@ -918,7 +918,7 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
   .reviews { padding: 130px var(--pad); }
   .trust { margin-top: 40px; }
   .trust + .tag { margin-top: 110px; }
-  .asso { gap: 44px; margin-bottom: 108px; padding: 38px 52px 38px 48px; border-radius: 40px; }
+  .asso { gap: 44px; margin-bottom: 54px; padding: 38px 52px 38px 48px; border-radius: 40px; }
   .asso-badge { width: 236px; margin: -78px 0 -40px; }
   .asso-txt { gap: 16px; }
   .asso-p { font-size: 18px; }
@@ -1014,7 +1014,7 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 
 /* ---------- Grand écran : le billet reste à côté du formulaire ---------- */
 @media (min-width: 1180px) {
-  .asso { gap: 52px; margin-bottom: 116px; padding: 42px 64px 42px 58px; }
+  .asso { gap: 52px; margin-bottom: 58px; padding: 42px 64px 42px 58px; }
   .asso-badge { width: 256px; margin: -84px 0 -44px; }
   .pf { padding: 50px 64px 50px 58px; }
   .pf-badge { gap: 14px; padding: 13px 30px 11px 28px; border-radius: 48px; }
