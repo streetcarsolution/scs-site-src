@@ -18,6 +18,18 @@ RewriteCond %{HTTPS} !=on [OR]
 RewriteCond %{HTTP_HOST} ^www\.streetcarsolution\.com$ [NC]
 RewriteRule ^ https://streetcarsolution.com%{REQUEST_URI} [L,R=301]
 
+# Pages véhicules et témoignages : fondues dans l'accueil du nouveau site (bascule de décembre 2026).
+# NE = ne pas réécrire le « # » en « %23 ».
+RewriteRule ^vehicles\.html$ /#flotte [R=301,L,NE]
+RewriteRule ^en/vehicles\.html$ /en/#flotte [R=301,L,NE]
+RewriteRule ^es/vehicles\.html$ /es/#flotte [R=301,L,NE]
+RewriteRule ^testimonials\.html$ /#avis [R=301,L,NE]
+RewriteRule ^en/testimonials\.html$ /en/#avis [R=301,L,NE]
+RewriteRule ^es/testimonials\.html$ /es/#avis [R=301,L,NE]
+
+# Page « introuvable » du site (une seule page pour le français, l'anglais et l'espagnol)
+ErrorDocument 404 /404.html
+
 # 2) Caching long sur les assets
 <IfModule mod_headers.c>
   <FilesMatch "(?i)\.(css|js|png|jpg|jpeg|gif|webp|svg|ico|ttf|woff|woff2|mp4)$">
