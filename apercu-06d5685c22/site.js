@@ -777,24 +777,68 @@
   var piste = document.getElementById('fleet-track');
   var numero = document.getElementById('fleet-n');
   var jauge = document.getElementById('fleet-bar');
+  var tete = fleet.querySelector('.fleet-head');
+  var fige = null, animFlotte = null;
   function course() { return Math.max(0, piste.scrollWidth - window.innerWidth); }
-  function mesurer() { fleet.style.height = (scene.offsetHeight + course()) + 'px'; }
-  mesurer();
+  function mesurer() { if (fige) fleet.style.height = (scene.offsetHeight + course()) + 'px'; }
+  function compteur(p, n) {
+    numero.textContent = '0' + (n || Math.min(6, Math.floor(p * 6.4) + 1));
+    jauge.style.transform = 'scaleX(' + Math.max(.02, p) + ')';
+  }
+  /* Écran trop bas (téléphone tenu à l'horizontale, petite fenêtre) : les cartes ne tiendraient pas entières
+     dans le bloc figé (le bas, avec le prix et le bouton, sortait de l'écran). La section ne se fige pas alors :
+     les cartes défilent au doigt (en grille avec une souris, voir site.css). Mesure faite sur une carte,
+     pas sur la piste, pour donner la même réponse dans les deux modes. */
+  function tient() {
+    var p = getComputedStyle(piste);
+    return tete.offsetHeight + piste.querySelector('.car').offsetHeight + parseFloat(p.paddingTop) + parseFloat(p.paddingBottom) <= window.innerHeight;
+  }
+  function choisir() {
+    var f = tient();
+    if (f === fige) return false;
+    fige = f;
+    if (animFlotte) { animFlotte.revert(); animFlotte = null; }
+    fleet.classList.toggle('libre', !f);
+    fleet.style.height = '';
+    piste.scrollLeft = 0;
+    compteur(0);
+    if (f) animFlotte = gsap.context(function () {
+      mesurer();
+      var defile = gsap.to(piste, {
+        x: function () { return -course(); }, ease: 'none',
+        scrollTrigger: {
+          trigger: fleet, start: 'top top', end: 'bottom bottom', scrub: .6, invalidateOnRefresh: true,
+          onUpdate: function (s) { compteur(s.progress); }
+        }
+      });
+      /* Chaque voiture avance dans sa carte pendant que la carte traverse l'écran */
+      tous('.car-pic img').forEach(function (img) {
+        gsap.fromTo(img, { xPercent: 4 }, { xPercent: -2, ease: 'none', scrollTrigger: { trigger: img.closest('.car'), containerAnimation: defile, start: 'left right', end: 'right left', scrub: true } });
+      });
+    });
+    return true;
+  }
+  choisir();
   ScrollTrigger.addEventListener('refreshInit', mesurer);
-  var defile = gsap.to(piste, {
-    x: function () { return -course(); }, ease: 'none',
-    scrollTrigger: {
-      trigger: fleet, start: 'top top', end: 'bottom bottom', scrub: .6, invalidateOnRefresh: true,
-      onUpdate: function (s) {
-        numero.textContent = '0' + Math.min(6, Math.floor(s.progress * 6.4) + 1);
-        jauge.style.transform = 'scaleX(' + Math.max(.02, s.progress) + ')';
-      }
-    }
+  piste.addEventListener('scroll', function () {
+    /* au doigt, le numéro suit la carte posée au milieu de l'écran */
+    if (fige) return;
+    var p = piste.scrollLeft / Math.max(1, piste.scrollWidth - piste.clientWidth);
+    compteur(p, Math.round(p * 5) + 1);
+  }, { passive: true });
+  /* On refait le choix quand l'écran tourne ou que la fenêtre change de taille (sur téléphone, pas quand
+     seule la barre d'adresse apparaît ou disparaît) ; et une fois les polices chargées. */
+  var largeurVue = window.innerWidth, attenteFlotte = 0;
+  var doigt = window.matchMedia('(pointer: coarse)').matches;
+  window.addEventListener('resize', function () {
+    clearTimeout(attenteFlotte);
+    attenteFlotte = setTimeout(function () {
+      if (doigt && window.innerWidth === largeurVue) return;
+      largeurVue = window.innerWidth;
+      if (choisir()) ScrollTrigger.refresh();
+    }, 150);
   });
-  /* Chaque voiture avance dans sa carte pendant que la carte traverse l'écran */
-  tous('.car-pic img').forEach(function (img) {
-    gsap.fromTo(img, { xPercent: 4 }, { xPercent: -2, ease: 'none', scrollTrigger: { trigger: img.closest('.car'), containerAnimation: defile, start: 'left right', end: 'right left', scrub: true } });
-  });
+  window.addEventListener('load', function () { if (choisir()) ScrollTrigger.refresh(); });
   gsap.from('.fleet .car', { y: 110, opacity: 0, rotation: 5, duration: 1, stagger: .09, ease: 'power3.out', clearProps: 'transform,opacity', scrollTrigger: { trigger: fleet, start: 'top 62%' } });
   gsap.from('.fleet-head', { y: 40, opacity: 0, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: fleet, start: 'top 70%' } });
   }

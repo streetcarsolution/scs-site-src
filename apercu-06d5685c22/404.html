@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Page « introuvable » du nouveau site (02/12/2026). Une seule page pour les trois langues : le petit script
+       en bas choisit le français, l'anglais ou l'espagnol selon l'adresse demandée (/en/, /es/) ou la langue du navigateur.
+       Apache la sert à l'adresse demandée, quelle que soit sa profondeur : d'où la balise <base>, qui fait partir
+       tous les liens de la racine du site.
+       LE JOUR DE LA BASCULE : copier ce fichier à la racine, remplacer « /apercu-06d5685c22/ » par « / » dans la
+       balise <base> ci-dessous, et ajouter au .htaccess de la racine : ErrorDocument 404 /404.html
+       Le noindex, lui, RESTE : une page d'erreur ne doit jamais entrer dans Google.
+       Rien ne vient de l'extérieur (polices, image et style sont sur le site) : aucun accord cookies à demander. -->
+  <base href="/apercu-06d5685c22/">
+  <meta name="robots" content="noindex">
+  <title>Page introuvable | Street Car Solution</title>
+  <meta name="theme-color" content="#1DA1F2">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/dm-sans-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/dm-sans-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C4, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Fredoka'; font-style: normal; font-weight: 500 700; font-display: swap; src: url(fonts/fredoka-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    :root { --orange: #E67E22; --sun: #FDCB6E; --night: #0B2239; --display: 'Fredoka', 'Trebuchet MS', sans-serif; --text: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; --e: cubic-bezier(.16, 1, .3, 1); }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.6; color: #fff; background: #1697EC; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; height: auto; }
+    h1, p { margin: 0; }
+    [hidden] { display: none !important; }
+
+    .page { position: relative; display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; padding: 18px 20px 0; overflow: hidden; background: linear-gradient(135deg, #1697EC 0%, #00B894 62%, #FDCB6E 118%); isolation: isolate; }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 8px; border-radius: 999px; background: rgba(255, 255, 255, .93); color: var(--night); box-shadow: 0 14px 40px -18px rgba(11, 34, 57, .5); }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand img { width: 46px; height: 46px; border-radius: 50%; flex: none; }
+    .wm { font-family: var(--display); font-weight: 600; font-size: 20px; line-height: 1; white-space: nowrap; }
+    .c-o { color: var(--orange); } .c-b { color: #1DA1F2; } .c-g { color: #00B894; }
+    .langs { display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(11, 34, 57, .07); }
+    .langs button { min-width: 40px; height: 36px; padding: 0 8px; border: 0; border-radius: 999px; background: none; color: inherit; font: 700 13px/1 var(--text); letter-spacing: .06em; cursor: pointer; }
+    .langs button[aria-pressed="true"] { background: var(--night); color: #fff; }
+
+    .wrap { flex: 1 0 auto; display: flex; flex-direction: column; width: 100%; max-width: 1240px; margin: 0 auto; }
+    .txt { position: relative; z-index: 3; padding-top: 34px; animation: rise .9s var(--e) .1s both; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 14px; padding: 7px 14px 7px 11px; border-radius: 999px; background: rgba(255, 255, 255, .18); border: 1px solid rgba(255, 255, 255, .35); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .eyebrow i { width: 8px; height: 8px; border-radius: 50%; background: var(--sun); }
+    h1 { max-width: 12em; font-family: var(--display); font-weight: 700; font-size: clamp(38px, 11vw, 64px); line-height: 1.02; letter-spacing: -.015em; text-wrap: balance; }
+    h1 em { font-style: normal; color: var(--sun); }
+    .txt p { max-width: 30em; margin-top: 14px; font-size: 16px; line-height: 1.5; text-shadow: 0 1px 12px rgba(8, 52, 92, .35); text-wrap: balance; }
+    .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 15px 22px; border-radius: 999px; font-weight: 700; font-size: 16px; line-height: 1.1; white-space: nowrap; transition: transform .35s var(--e); }
+    .btn:hover { transform: translateY(-3px); }
+    .btn:active { transform: scale(.97); }
+    .btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .btn-orange { background: var(--orange); color: #fff; box-shadow: 0 12px 28px -10px rgba(190, 90, 10, .75); }
+    .btn-glass { background: rgba(255, 255, 255, .16); color: #fff; border: 1.5px solid rgba(255, 255, 255, .7); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+    .links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 22px; font-size: 15px; font-weight: 600; }
+    .links a { border-bottom: 1.5px solid rgba(255, 255, 255, .5); }
+    .links a:hover { border-color: #fff; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+
+    /* La scène : le soleil, le grand 404 en contour et la voiture qui arrive */
+    .scene { position: relative; flex: 1 0 auto; min-height: 300px; margin: 10px -20px 0; }
+    .sun { position: absolute; left: 50%; bottom: 22%; width: min(60vw, 280px); aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(circle at 50% 36%, #FFF0BF 0%, #FDCB6E 52%, #F6AE3B 100%); box-shadow: 0 0 110px 20px rgba(253, 203, 110, .45); }
+    .big { position: absolute; left: 0; right: 0; top: -2%; text-align: center; font-family: var(--display); font-weight: 700; font-size: clamp(130px, 46vw, 300px); line-height: 1; color: rgba(255, 255, 255, .22); -webkit-text-stroke: 2px rgba(255, 255, 255, .9); pointer-events: none; user-select: none; }
+    .car { position: absolute; left: 0; right: 0; bottom: 4%; width: min(80%, 440px); margin: 0 auto; animation: car-in 1.4s var(--e) .25s both; }
+    .car img { width: 100%; filter: drop-shadow(0 14px 12px rgba(6, 40, 60, .3)); }
+    .car i { position: absolute; left: 8%; right: 8%; bottom: 2%; height: 12%; border-radius: 50%; background: radial-gradient(closest-side, rgba(6, 40, 60, .35), transparent); }
+
+    @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
+    @keyframes car-in { from { opacity: 0; transform: translateX(60%); } }
+    @media (prefers-reduced-motion: reduce) { .txt, .car { animation: none; } }
+
+    @media (max-width: 400px) { .wm { font-size: 15px; } .brand img { width: 40px; height: 40px; } .langs button { min-width: 30px; padding: 0 6px; } }
+    @media (max-width: 345px) { .wm { display: none; } }
+    /* Deux colonnes sur ordinateur et sur écran couché (téléphone à l'horizontale, tablette) : le texte à gauche,
+       la scène à droite, de hauteur fixe pour que le 404, le soleil et la voiture restent groupés */
+    @media (min-width: 980px), (min-width: 640px) and (orientation: landscape) {
+      .wrap { flex-direction: row; align-items: center; gap: 30px; }
+      .txt { flex: 1 1 0; padding: 26px 0 40px; }
+      h1 { font-size: clamp(40px, 5.6vw, 64px); }
+      .scene { flex: 1 1 0; align-self: center; height: 360px; min-height: 0; margin: 0; }
+      .sun { bottom: 30%; width: min(30vw, 340px); }
+      .big { top: 2%; font-size: min(22vw, 250px); }
+      .car { bottom: 6%; width: min(92%, 500px); }
+    }
+    @media (min-width: 980px) {
+      .page { padding: 22px 40px 0; }
+      .top { width: 100%; max-width: 1240px; margin: 0 auto; }
+      .wrap { gap: 40px; }
+      .txt { flex: 0 1 560px; padding: 40px 0 60px; }
+      .txt p { font-size: 20px; margin-top: 22px; }
+      .btn { padding: 18px 26px; font-size: 17px; }
+      .scene { height: min(560px, calc(100svh - 110px)); min-height: 420px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <a class="brand" href="index.html" data-accueil>
+        <img src="img/logo-360.webp" width="46" height="46" alt="Logo Street Car Solution">
+        <span class="wm"><b class="c-o">Street</b> <b class="c-b">Car</b> <b class="c-g">Solution</b></span>
+      </a>
+      <div class="langs" role="group" aria-label="Langue / Language / Idioma">
+        <button type="button" data-l="fr" aria-pressed="true" lang="fr">FR</button>
+        <button type="button" data-l="en" aria-pressed="false" lang="en">EN</button>
+        <button type="button" data-l="es" aria-pressed="false" lang="es">ES</button>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="txt" data-langue="fr" lang="fr">
+        <p class="eyebrow"><i></i>Erreur 404</p>
+        <h1>Cette route ne mène <em>nulle part.</em></h1>
+        <p>La page que vous cherchez n'existe pas ou a changé d'adresse. Pas de panique, on vous remet sur la bonne route.</p>
+        <div class="cta">
+          <a class="btn btn-orange" href="index.html">Retour à l'accueil</a>
+          <a class="btn btn-glass" href="index.html#reservation">Devis</a>
+          <a class="btn btn-glass" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg>WhatsApp</a>
+        </div>
+        <p class="links"><a href="index.html#flotte">Véhicules</a><a href="services.html">Services</a><a href="/faq.html">FAQ</a></p>
+      </div>
+
+      <div class="txt" data-langue="en" lang="en" hidden>
+        <p class="eyebrow"><i></i>Error 404</p>
+        <h1>This road leads <em>nowhere.</em></h1>
+        <p>The page you are looking for does not exist or has moved. No worries, we will put you back on the right road.</p>
+        <div class="cta">
+          <a class="btn btn-orange" href="en/">Back to Home</a>
+          <a class="btn btn-glass" href="en/#reservation">Get a Quote</a>
+          <a class="btn btn-glass" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg>WhatsApp</a>
+        </div>
+        <p class="links"><a href="en/#flotte">Vehicles</a><a href="en/services.html">Services</a><a href="/en/faq.html">FAQ</a></p>
+      </div>
+
+      <div class="txt" data-langue="es" lang="es" hidden>
+        <p class="eyebrow"><i></i>Error 404</p>
+        <h1>Este camino no lleva a <em>ninguna parte.</em></h1>
+        <p>La página que busca no existe o cambió de dirección. No se preocupe, aquí tiene el camino de regreso.</p>
+        <div class="cta">
+          <a class="btn btn-orange" href="es/">Volver al inicio</a>
+          <a class="btn btn-glass" href="es/#reservation">Cotizar</a>
+          <a class="btn btn-glass" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg>WhatsApp</a>
+        </div>
+        <p class="links"><a href="es/#flotte">Vehículos</a><a href="es/services.html">Servicios</a><a href="/es/faq.html">FAQ</a></p>
+      </div>
+
+      <div class="scene" aria-hidden="true">
+        <i class="sun"></i>
+        <span class="big">404</span>
+        <div class="car"><i></i><img src="img/auto-economique.webp" width="1000" height="577" alt=""></div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    /* Langue : celle de l'adresse demandée (/en/..., /es/...), sinon celle du navigateur, sinon le français */
+    (function () {
+      var TITRES = { fr: 'Page introuvable | Street Car Solution', en: 'Page Not Found | Street Car Solution', es: 'Página no encontrada | Street Car Solution' };
+      var ACCUEIL = { fr: 'index.html', en: 'en/', es: 'es/' };
+      function montrer(l) {
+        document.documentElement.lang = l;
+        document.title = TITRES[l];
+        [].forEach.call(document.querySelectorAll('[data-langue]'), function (b) { b.hidden = b.getAttribute('data-langue') !== l; });
+        [].forEach.call(document.querySelectorAll('[data-l]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-l') === l)); });
+        document.querySelector('[data-accueil]').setAttribute('href', ACCUEIL[l]);
+      }
+      var m = /\/(en|es)(\/|$)/.exec(location.pathname);
+      var l = m ? m[1] : String(navigator.language || 'fr').slice(0, 2).toLowerCase();
+      if (!TITRES[l]) l = 'fr';
+      if (l !== 'fr') montrer(l);
+      [].forEach.call(document.querySelectorAll('[data-l]'), function (b) {
+        b.addEventListener('click', function () { montrer(b.getAttribute('data-l')); });
+      });
+    })();
+  </script>
+</body>
+</html>
