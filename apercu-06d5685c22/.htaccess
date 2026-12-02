@@ -1,8 +1,0 @@
-# Maquette de travail : les moteurs de recherche ne doivent pas la retenir.
-<IfModule mod_headers.c>
-  Header set X-Robots-Tag "noindex, nofollow"
-</IfModule>
-
-# Page « introuvable » du nouveau site (02/12/2026), pour la voir dès maintenant dans ce dossier.
-# Le jour de la bascule, la même ligne avec /404.html va dans le .htaccess de la racine (voir l en-tête de 404.html).
-ErrorDocument 404 /apercu-06d5685c22/404.html
