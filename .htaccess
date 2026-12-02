@@ -20,12 +20,12 @@ RewriteRule ^ https://streetcarsolution.com%{REQUEST_URI} [L,R=301]
 
 # Pages véhicules et témoignages : fondues dans l'accueil du nouveau site (bascule de décembre 2026).
 # NE = ne pas réécrire le « # » en « %23 ».
-RewriteRule ^vehicles\.html$ /#flotte [R=301,L,NE]
-RewriteRule ^en/vehicles\.html$ /en/#flotte [R=301,L,NE]
-RewriteRule ^es/vehicles\.html$ /es/#flotte [R=301,L,NE]
-RewriteRule ^testimonials\.html$ /#avis [R=301,L,NE]
-RewriteRule ^en/testimonials\.html$ /en/#avis [R=301,L,NE]
-RewriteRule ^es/testimonials\.html$ /es/#avis [R=301,L,NE]
+RewriteRule ^vehicles\.html$ https://streetcarsolution.com/#flotte [R=301,L,NE]
+RewriteRule ^en/vehicles\.html$ https://streetcarsolution.com/en/#flotte [R=301,L,NE]
+RewriteRule ^es/vehicles\.html$ https://streetcarsolution.com/es/#flotte [R=301,L,NE]
+RewriteRule ^testimonials\.html$ https://streetcarsolution.com/#avis [R=301,L,NE]
+RewriteRule ^en/testimonials\.html$ https://streetcarsolution.com/en/#avis [R=301,L,NE]
+RewriteRule ^es/testimonials\.html$ https://streetcarsolution.com/es/#avis [R=301,L,NE]
 
 # Page « introuvable » du site (une seule page pour le français, l'anglais et l'espagnol)
 ErrorDocument 404 /404.html
