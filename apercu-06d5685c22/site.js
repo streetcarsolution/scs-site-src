@@ -255,6 +255,28 @@
       })
       .catch(function () { /* la liste de la page reste */ });
   })();
+  /* Les notes et les nombres d'avis se lisent dans l'App (Réglages, « Avis du site (Reviews) ») ;
+     si elle ne répond pas, les chiffres écrits dans la page restent. */
+  (function () {
+    var tuiles = tous('.score[data-avis]');
+    if (!tuiles.length) return;
+    envoyer(APP + '/api/site/avis', { method: 'GET' }, 5000)
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        if (!j || !j.avis || !j.avis.length) return;
+        tuiles.forEach(function (tuile) {
+          var a = null, code = tuile.getAttribute('data-avis');
+          j.avis.forEach(function (x) { if (x && x.code === code) a = x; });
+          if (!a || typeof a.note !== 'number' || !(a.note >= 0 && a.note <= 5) || typeof a.nombre !== 'number' || !(a.nombre >= 0)) return;
+          var note = tuile.querySelector('.score-n b'), etoiles = tuile.querySelector('.stars'), nombre = tuile.querySelector('.score-c b');
+          var n1 = a.note.toFixed(1);
+          if (note) note.textContent = LANGUE === 'fr' ? n1.replace('.', ',') : n1;
+          if (etoiles) etoiles.style.setProperty('--n', n1);
+          if (nombre) nombre.textContent = String(Math.round(a.nombre)).replace(/\B(?=(\d{3})+(?!\d))/g, LANGUE === 'fr' ? '\u00a0' : ',');
+        });
+      })
+      .catch(function () { /* les chiffres de la page restent */ });
+  })();
 
   /* ---------- Pré-réservation : le billet se remplit, les règles sont celles du site actuel ---------- */
   var NUMERO_COMPLET = /^\+[0-9]{11,15}$/;
