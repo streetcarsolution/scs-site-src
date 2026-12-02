@@ -726,7 +726,9 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 .legal-sec ul.legal-list li::before { left: 1px; width: 6px; height: 6px; background: var(--blue); }
 .legal-excl { display: block; margin-top: 12px; }
 .legal-sec p, .legal-sec li, .legal-box p, .legal-lead, .legal-note { text-align: justify; text-justify: inter-word; hyphens: manual; -webkit-hyphens: manual; }
-@media (max-width: 640px) { .legal-sec p, .legal-sec li, .legal-box p, .legal-lead, .legal-note { text-align: left; } } /* petit écran : lignes courtes, le justifié ouvre trop d'espaces */
+/* petit écran : le texte reste justifié, mais chaque point passe à la ligne après son titre en gras (moins d'espaces vides) */
+.br-m { display: none; }
+@media (max-width: 640px) { .br-m { display: inline; } }
 .legal-sec a, .legal-box a { color: #0d7fca; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .legal-sec a:hover, .legal-box a:hover { color: var(--blue); }
 .legal-note { margin-top: 22px; color: var(--soft); font-size: 14px; line-height: 1.55; }
