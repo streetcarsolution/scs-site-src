@@ -1,349 +1,389 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en-US">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="robots" content="index, follow">
-  <title>Privacy Policy – Street Car Solution</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Street Car Solution</title>
+  <meta name="description" content="How Street Car Solution collects, uses and protects your data: data collected, purposes, cookies, retention periods and your rights.">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind = window.tailwind || {};
-    tailwind.config = {
-      theme: {
-        fontSize: {
-          sm:'0.95rem', base:'1.05rem', lg:'1.20rem', xl:'1.35rem',
-          '2xl':'1.65rem', '3xl':'2rem', '4xl':'2.5rem', '5xl':'3rem'
-        },
-        extend: {
-          colors: {
-            caribbean:{blue:'#1DA1F2', green:'#00B894', yellow:'#FDCB6E', orange:'#E17055'},
-            mexican:{red:'#E63946', yellow:'#F1C40F', green:'#2ECC71', blue:'#3498DB', orange:'#E67E22'}
-          },
-          fontFamily:{
-            sans:['Montserrat','system-ui','-apple-system','Segoe UI','Roboto','Helvetica','Arial','sans-serif'],
-            heading:['"Fredoka One"','cursive']
-          }
-        }
-      }
-    };
-  </script>
-
-  <!-- Icons / flags -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
-
-  <!-- SEO -->
+  <!-- Adresses définitives du site, et la même page dans les trois langues -->
   <link rel="canonical" href="https://streetcarsolution.com/en/privacy.html">
   <link rel="alternate" hreflang="fr" href="https://streetcarsolution.com/privacy.html">
   <link rel="alternate" hreflang="en" href="https://streetcarsolution.com/en/privacy.html">
   <link rel="alternate" hreflang="es" href="https://streetcarsolution.com/es/privacy.html">
   <link rel="alternate" hreflang="x-default" href="https://streetcarsolution.com/privacy.html">
-  <meta name="description" content="Privacy Policy of Street Car Solution (Cancún, Mexico): what data we collect, why, how long we keep it, and your rights.">
-  <meta property="og:site_name" content="Street Car Solution">
+
+  <!-- Partage sur les réseaux (WhatsApp, Facebook, X…) -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Privacy Policy – Street Car Solution">
-  <meta property="og:description" content="Learn how we collect, use, and protect your personal data.">
-  <meta property="og:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
+  <meta property="og:site_name" content="Street Car Solution">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_MX">
   <meta property="og:url" content="https://streetcarsolution.com/en/privacy.html">
+  <meta property="og:title" content="Privacy Policy · Street Car Solution">
+  <meta property="og:description" content="How we collect, use and protect your data.">
+  <meta property="og:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Car rental by Yoan Crémona: a Renault Kwid and a white sedan in front of a Maya pyramid at sunset">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy · Street Car Solution">
+  <meta name="twitter:description" content="How we collect, use and protect your data.">
+  <meta name="twitter:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
 
-  <!-- Favicons -->
-    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#1DA1F2">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="preload" href="../fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../site.css?v=51">
+  <link rel="stylesheet" href="../consentement.css?v=1">
 
-  <style>
-    .legal h2{ margin-top:1.25rem; font-weight:700; font-size:1.125rem; line-height:1.4; }
-    .legal h2:first-of-type{ margin-top:.5rem; }
-    .legal p, .legal ul{ margin-top:.5rem; }
-    .legal ul{ padding-left:1.25rem; }
-  </style>
+  <!-- Pour Google et les assistants IA : la page, reliée à l'agence -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://streetcarsolution.com/en/privacy.html#page",
+        "url": "https://streetcarsolution.com/en/privacy.html",
+        "name": "Privacy Policy | Street Car Solution",
+        "description": "How Street Car Solution collects, uses and protects your data: data collected, purposes, cookies, retention periods and your rights.",
+        "inLanguage": "en-US",
+        "dateModified": "2026-11-18",
+        "isPartOf": {
+          "@id": "https://streetcarsolution.com/#site"
+        },
+        "about": {
+          "@id": "https://streetcarsolution.com/#agence"
+        },
+        "publisher": {
+          "@id": "https://streetcarsolution.com/#agence"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://streetcarsolution.com/#site",
+        "url": "https://streetcarsolution.com/",
+        "name": "Street Car Solution"
+      },
+      {
+        "@type": "AutoRental",
+        "@id": "https://streetcarsolution.com/#agence",
+        "name": "Street Car Solution",
+        "url": "https://streetcarsolution.com/",
+        "logo": "https://streetcarsolution.com/assets/logo.png",
+        "telephone": "+52 984 182 6316",
+        "email": "reservation@streetcarsolution.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Blvd. Luis Donaldo Colosio KM 13, Local 11",
+          "postalCode": "77565",
+          "addressLocality": "Cancún",
+          "addressRegion": "Quintana Roo",
+          "addressCountry": "MX"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="font-sans bg-gray-50 text-gray-800">
+<body class="page">
 
-  <!-- Language / currency bar -->
-  <div class="fixed top-0 left-0 right-0 bg-mexican-red text-white py-2 px-4 flex justify-between items-center z-50">
-    <!-- Languages -->
-    <div class="language-selector relative">
-      <button class="flex items-center" aria-haspopup="true" aria-expanded="false">
-        <span class="fi fi-us mr-2"></span>
-        English
-        <i class="fas fa-chevron-down ml-2 text-xs"></i>
-      </button>
-      <div class="language-dropdown hidden absolute bg-white text-gray-800 mt-1 rounded shadow-lg z-50 w-40">
-        <a href="../privacy.html" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-fr mr-2"></span> Français
-        </a>
-        <a href="privacy.html" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-us mr-2"></span> English
-        </a>
-        <a href="../es/privacy.html" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-mx mr-2"></span> Español
-        </a>
-      </div>
-    </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
 
-    <!-- Currency (visual only here) -->
-    <div class="currency-selector relative">
-      <button id="currencyBtn" class="flex items-center" aria-haspopup="true" aria-expanded="false">
-        <span id="currencyLabel">$ USD</span>
-        <i class="fas fa-chevron-down ml-2 text-xs"></i>
-      </button>
-      <div class="currency-dropdown hidden absolute bg-white text-gray-800 mt-1 rounded shadow-lg z-50 right-0 w-32">
-        <a href="#" data-currency="EUR" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">€ EUR</a>
-        <a href="#" data-currency="USD" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ USD</a>
-        <a href="#" data-currency="CAD" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ CAD</a>
-        <a href="#" data-currency="MXN" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ MXN</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- NAV -->
-  <nav class="bg-white shadow-md sticky top-10 z-40">
-    <div class="container mx-auto px-4 py-3">
-      <div class="flex items-center justify-between">
-        <a href="index.html" class="flex items-center">
-          <img src="/assets/logo-192.webp" width="64" height="64" alt="Street Car Solution Logo" class="h-16 mr-2">
-          <span class="text-2xl font-bold">
-            <span class="text-mexican-orange">Street</span>
-            <span class="text-caribbean-blue">Car</span>
-            <span class="text-mexican-green">Solution</span>
-          </span>
-        </a>
-
-        <div class="hidden md:flex space-x-8">
-          <a href="index.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Home</a>
-          <a href="vehicles.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Vehicles</a>
-          <a href="services.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Services</a>
-          <a href="testimonials.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Testimonials</a>
-          <a href="index.html#contact" class="text-gray-800 hover:text-caribbean-blue font-medium">Contact</a>
-        </div>
-
-        <button id="mobileMenuBtn" class="md:hidden text-gray-800" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
-          <i class="fas fa-bars text-2xl"></i>
-        </button>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Mobile menu -->
-  <div id="mobileMenu" class="md:hidden hidden fixed top-32 inset-x-0 z-30 max-h-[calc(100vh-8rem)] overflow-y-auto bg-white shadow-md border-t">
-    <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
-      <a href="index.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Home</a>
-      <a href="vehicles.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Vehicles</a>
-      <a href="services.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Services</a>
-      <a href="testimonials.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Testimonials</a>
-      <a href="index.html#contact" class="text-gray-800 hover:text-caribbean-blue font-medium">Contact</a>
-    </div>
-  </div>
-
-  <!-- Header -->
-  <header class="bg-gradient-to-r from-caribbean-blue to-caribbean-green text-white">
-    <div class="container mx-auto px-4 pt-16 pb-6 min-h-[160px] md:min-h-[200px] flex flex-col justify-center py-6">
-      <h1 class="text-3xl md:text-4xl font-bold">Privacy Policy</h1>
-      <p class="mt-2 text-white/90">How we collect, use, and protect your data.</p>
+  <header class="nav" id="nav">
+    <a class="brand" href="./" aria-label="Street Car Solution, back to home">
+      <img id="nav-logo" src="../img/logo-360.webp" width="46" height="46" alt="Street Car Solution logo">
+      <span class="wm"><b class="c-o">Street</b> <b class="c-b">Car</b> <b class="c-g">Solution</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Main menu">
+      <a href="./#flotte">Vehicles</a>
+      <a href="services.html">Services</a>
+      <a href="./#atouts">Why Us</a>
+      <a href="./#route">The Road</a>
+      <a href="./#avis">Testimonials</a>
+      <a href="./#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <span class="langs" aria-label="Languages"><a href="../privacy.html" hreflang="fr" lang="fr">FR</a><b aria-current="true">EN</b><a href="../es/privacy.html" hreflang="es" lang="es">ES</a></span>
+      <a class="btn btn-orange" href="./#reservation">Get a Quote</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
     </div>
   </header>
 
-  <!-- Legal content -->
-  <main class="container mx-auto px-4 py-10 prose prose-lg max-w-4xl legal">
-    <p><strong>Last updated:</strong> 2025-09-15</p>
+  <div class="menu" id="menu" hidden>
+    <a href="./"><small>01</small>Home</a>
+    <a href="./#flotte"><small>02</small>Vehicles</a>
+    <a href="services.html"><small>03</small>Services</a>
+    <a href="./#avis"><small>04</small>Testimonials</a>
+    <a href="./#contact"><small>05</small>Contact</a>
+    <div class="menu-langs" role="group" aria-label="Languages"><a href="../privacy.html" hreflang="fr" lang="fr">FR</a><b aria-current="true">EN</b><a href="../es/privacy.html" hreflang="es" lang="es">ES</a></div>
+  </div>
 
-    <p>This policy explains what data we collect, for what purposes, how long we keep it, and your rights. It applies to all services offered by <strong>Street Car Solution</strong> (Cancún, Quintana Roo, Mexico).</p>
+  <main id="top">
 
-    <h2><strong>1. Data controller</strong></h2>
-    <ul>
-      <li><strong>Street Car Solution</strong> – Cancún, Quintana Roo, Mexico<br>
-      Email: reservation@streetcarsolution.com</li>
+    <!-- En-tête de la page -->
+    <section class="legal-head">
+      <div class="hero-bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i></div>
+      <div class="legal-head-in">
+        <p class="eyebrow"><i></i>Information</p>
+        <h1>Privacy Policy</h1>
+        <p class="legal-sub">How we collect, use and protect your data.</p>
+      </div>
+    </section>
+
+    <!-- Le texte de la page, tel qu'il est sur l'ancien site -->
+    <div class="legal">
+      <div class="legal-wrap">
+        <nav class="legal-toc" aria-label="Contents">
+          <p>Contents</p>
+          <ol>
+            <li><a href="#s1">1. Data Controller</a></li>
+            <li><a href="#s2">2. Data We Collect</a></li>
+            <li><a href="#s3">3. Purposes</a></li>
+            <li><a href="#s4">4. Legal Bases</a></li>
+            <li><a href="#s5">5. Retention Periods</a></li>
+            <li><a href="#s6">6. Recipients &amp; Transfers</a></li>
+            <li><a href="#cookies">7. Cookies &amp; Trackers</a></li>
+            <li><a href="#s8">8. Your Rights</a></li>
+            <li><a href="#s9">9. Security</a></li>
+            <li><a href="#s10">10. Minors</a></li>
+            <li><a href="#s11">11. Changes to This Policy</a></li>
+          </ol>
+        </nav>
+        <div class="legal-doc">
+          <p class="legal-date"><strong>Last updated:</strong> 2026-11-18</p>
+          <p class="legal-lead">This policy explains what data we collect, for what purposes, how long we keep it and the rights you have. It applies to all services offered by <strong>Street Car Solution</strong> (Cancún, Quintana Roo, Mexico).</p>
+          <section class="legal-sec" id="s1" aria-labelledby="s1-t">
+            <h2 id="s1-t"><span class="n">1.</span> Data Controller</h2>
+            <ul>
+      <li><strong>Yoan Crémona</strong>, professional operator of the car rental agency <strong>Street Car Solution</strong><br>
+    Address: Blvd. Luis Donaldo Colosio KM 13, Local 11, 77565 Cancún, Quintana Roo, Mexico<br>
+    Email: <a href="mailto:reservation@streetcarsolution.com">reservation@streetcarsolution.com</a></li>
     </ul>
-
-    <h2><strong>2. Data we collect</strong></h2>
-    <ul>
-      <li>Identification & contact data: first/last name, date of birth, email, phone, address, country.</li>
+          </section>
+          <section class="legal-sec" id="s2" aria-labelledby="s2-t">
+            <h2 id="s2-t"><span class="n">2.</span> Data We Collect</h2>
+            <ul>
+      <li>Identification and contact data: last name, first name, email, phone, country.</li>
       <li>Booking data: dates, pick-up/return locations, vehicle category, selected options.</li>
-      <li>Website forms (e.g., testimonials): rating, message, video, publication consent.</li>
-      <li>Technical/navigation data (logs) and preferences (language, currency). Cookies detailed below.</li>
-      <li>Billing: amounts and payment status. <em>We do not store card numbers on our site.</em></li>
-      <li>ID documents (where applicable): copy/photo of an official document (passport and driver’s license — number, issuing country, expiry date). Collected solely for identity verification, contract issuance, and legal/insurance compliance; strictly limited access; retained only as necessary then securely deleted.</li>
+      <li>Documents you upload yourself, through a personal and secure link sent by the agency: a copy of the passport and driver's license of each driver (including the date of birth shown on them), a copy of the round-trip flight tickets, and proof of payment (bank transfer or card payment) when a down payment or a security deposit is requested.</li>
+      <li>Messages and exchanges with us: WhatsApp, email, website forms and conversations with Julie, our virtual assistant.</li>
+      <li>Data from website forms (e.g. testimonials): rating, message, consent to publication.</li>
+      <li>Technical browsing data (logs) and preferences (language, currency). Cookies are detailed below.</li>
+      <li>Billing: amounts and payment status. <em>We never ask for a bank card number on our website.</em></li>
     </ul>
-
-    <h2><strong>3. Purposes</strong></h2>
-    <ul>
-      <li>Handle inquiries, quotes, bookings, and the rental agreement.</li>
-      <li>Provide support (before, during, after rental).</li>
-      <li>Send useful information (pre-booking, reminders, return instructions).</li>
-      <li>Publish testimonials with your consent.</li>
-      <li>Improve the site, prevent fraud, and ensure security.</li>
-      <li>Comply with legal obligations (accounting, invoicing, responses to authorities).</li>
+          </section>
+          <section class="legal-sec" id="s3" aria-labelledby="s3-t">
+            <h2 id="s3-t"><span class="n">3.</span> Purposes</h2>
+            <ul>
+      <li>Manage requests, quotes, bookings and the rental contract.</li>
+      <li>Verify your identity and your right to drive from the uploaded documents, and organize the delivery and collection of the vehicle (flight tickets).</li>
+      <li>Provide assistance (before, during and after the rental).</li>
+      <li>Reply to your messages (WhatsApp, email) and your questions, including through Julie, our virtual assistant (artificial intelligence).</li>
+      <li>Send useful information (pre-booking, reminder, vehicle return).</li>
+      <li>Publish certain testimonials, with your consent.</li>
+      <li>Improve the website, prevent fraud and ensure security.</li>
+      <li>Comply with legal obligations (accounting, billing, responses to the competent authorities).</li>
     </ul>
-
-    <h2><strong>4. Legal bases</strong></h2>
-    <ul>
-      <li><strong>Contract performance</strong>: necessary to manage your request and rental.</li>
-      <li><strong>Legitimate interests</strong>: security, service improvement, fraud prevention.</li>
-      <li><strong>Legal obligation</strong>: accounting retention, responses to competent authorities.</li>
-      <li><strong>Consent</strong>: publishing testimonials, using non-essential cookies.</li>
+          </section>
+          <section class="legal-sec" id="s4" aria-labelledby="s4-t">
+            <h2 id="s4-t"><span class="n">4.</span> Legal Bases</h2>
+            <ul>
+      <li><strong>Contract performance:</strong><br class="br-m"> processing necessary to manage your request and your rental.</li>
+      <li><strong>Legitimate interest:</strong><br class="br-m"> security, improvement of our services, fraud prevention.</li>
+      <li><strong>Legal obligation:</strong><br class="br-m"> accounting records retention, responses to authorities.</li>
+      <li><strong>Consent:</strong><br class="br-m"> publication of testimonials, use of non-essential cookies.</li>
     </ul>
-
-    <h2><strong>5. Retention periods</strong></h2>
-    <ul>
-      <li>Booking/contract files: duration of the relationship + applicable statutory periods.</li>
-      <li>Accounting/invoicing: per applicable regulations.</li>
-      <li>Published testimonials: until you withdraw consent.</li>
-      <li>Cookies: see durations in “Cookies & trackers”.</li>
+          </section>
+          <section class="legal-sec" id="s5" aria-labelledby="s5-t">
+            <h2 id="s5-t"><span class="n">5.</span> Retention Periods</h2>
+            <ul>
+      <li>Booking/contract records: duration of the relationship + applicable legal periods.</li>
+      <li>Uploaded documents (passport, license, flight tickets, proof of payment): kept for the legally permitted period, notably to make your future rentals easier.</li>
+      <li>Messages and conversations (WhatsApp, email, Julie): kept to follow up on your file, within the legally permitted period.</li>
+      <li>Accounting/billing: according to the regulations in force.</li>
+      <li>Published testimonials: until you withdraw your consent.</li>
+      <li>Cookies: see the durations in the “Cookies &amp; Trackers” section.</li>
     </ul>
-
-    <h2><strong>6. Recipients & transfers</strong></h2>
-    <ul>
-      <li>Our operations team (reservations, support, billing).</li>
-      <li>Technical providers and usual tools for hosting, email, and forms (e.g., site host, Google services such as Gmail/Sheets, CDN/icons), strictly to deliver the service.</li>
-      <li>Competent authorities when required by law (fines, offenses, disputes).</li>
-      <li>Some providers may be located outside your country. We strive to use reputable vendors and appropriate safeguards (standard contractual clauses, internal policies) where required.</li>
+          </section>
+          <section class="legal-sec" id="s6" aria-labelledby="s6-t">
+            <h2 id="s6-t"><span class="n">6.</span> Recipients &amp; Transfers</h2>
+            <ul>
+      <li>Our operations team (bookings, support, billing).</li>
+      <li>Technical providers and usual tools for hosting, email, messaging and forms (e.g. website host, Google services such as Gmail/Sheets/Drive, WhatsApp, CDN/icons), strictly to provide the service.</li>
+      <li>Our booking management tool and its private space, where your documents are stored: they are hosted by secure database and hosting providers (e.g. Supabase, Vercel). Only the agency's team has access to it.</li>
+      <li>Julie, our virtual assistant, works with an artificial intelligence model provider: your messages are sent to it so that it can reply to you. Never write a bank card number or a copy of a document there.</li>
+      <li>Competent authorities if required by law (fines, violations, disputes).</li>
+    
+      <li>As some providers may be located outside your country of residence, we take care to use reputable providers and appropriate mechanisms (standard contractual clauses, internal policies) where required.</li>
     </ul>
-
-    <h2 id="cookies"><strong>7. Cookies & trackers</strong></h2>
-    <ul>
+          </section>
+          <section class="legal-sec" id="cookies" aria-labelledby="cookies-t">
+            <h2 id="cookies-t"><span class="n">7.</span> Cookies &amp; Trackers</h2>
+            <ul>
       <li>We use cookies/trackers for:</li>
-      <li><strong>Technical/necessary</strong> (e.g., remember language/currency, site security). Essential for operation.</li>
-      <li><strong>Analytics</strong> (if enabled): understand usage to improve the site. Subject to consent where required.</li>
-      <li><strong>External content</strong> (Facebook videos, Google Maps map, Google Translate): loaded only after you agree, because these services may set their own cookies. You can change your mind at any time with the “Manage cookies” link at the bottom of the page.</li>
-      <li>You can manage preferences in your browser (block/delete) and, where available, via our banner/preferences center. Refusing some cookies may affect your experience.</li>
+    
+      <li><strong>Technical/necessary</strong><br class="br-m"> (e.g. remembering language and currency, site security). Essential for the site to work.</li>
+      <li><strong>Audience measurement</strong> (if enabled):<br class="br-m"> to understand how the site is used in order to improve it. Subject to your consent where required.</li>
+      <li><strong>External content</strong> (Facebook videos, Google Maps, Google Translate):<br class="br-m"> they are only loaded after your consent, because these services may set their own cookies. You can change your mind at any time using the “Manage cookies” link at the bottom of the page.</li>
+    
+      <li>You can manage your preferences from your browser settings (blocking, deletion) and, where applicable, through our banner/preference center. Refusing some cookies may degrade your experience.</li>
     </ul>
-
-    <h2><strong>8. Your rights</strong></h2>
-    <ul>
-      <li><strong>Access</strong>: obtain a copy of your data.</li>
-      <li><strong>Rectification</strong>: correct inaccurate data.</li>
-      <li><strong>Erasure</strong>: request deletion where permitted by law.</li>
-      <li><strong>Restriction</strong> & <strong>Objection</strong>: under legal conditions.</li>
-      <li><strong>Withdraw consent</strong>: at any time for consent-based processing (e.g., published testimonial).</li>
-      <li><strong>Portability</strong>: receive your data in a structured format where applicable.</li>
-      <li>To exercise your rights: <strong>reservation@streetcarsolution.com</strong> (include proof of identity if needed). You may also lodge a complaint with your local data protection authority.</li>
+          </section>
+          <section class="legal-sec" id="s8" aria-labelledby="s8-t">
+            <h2 id="s8-t"><span class="n">8.</span> Your Rights</h2>
+            <ul>
+      <li><strong>ARCO rights</strong> (Mexican personal data protection law, LFPDPPP):<br class="br-m"> Access, Rectification, Cancellation (deletion) and Opposition. They correspond to the rights below.</li>
+      <li><strong>Access:</strong><br class="br-m"> obtain a copy of your data.</li>
+      <li><strong>Rectification:</strong><br class="br-m"> correct inaccurate data.</li>
+      <li><strong>Deletion:</strong><br class="br-m"> request erasure where the law allows it.</li>
+      <li><strong>Restriction</strong> &amp; <strong>Objection:</strong><br class="br-m"> under the legal conditions.</li>
+      <li><strong>Withdrawal of consent:</strong><br class="br-m"> at any time for the processing concerned (e.g. a published testimonial).</li>
+      <li><strong>Portability:</strong><br class="br-m"> receive your data in a structured format where applicable.</li>
+    
+      <li>To exercise your rights: <strong><a href="mailto:reservation@streetcarsolution.com">reservation@streetcarsolution.com</a></strong> (attach proof of identity if necessary). You also have the right to lodge a complaint with your local data protection authority.</li>
     </ul>
-
-    <h2><strong>9. Security</strong></h2>
-    <ul>
-      <li>We implement reasonable technical and organizational measures (access controls, backups, good hosting practices). No system is infallible; please remain cautious when sharing information online.</li>
+          </section>
+          <section class="legal-sec" id="s9" aria-labelledby="s9-t">
+            <h2 id="s9-t"><span class="n">9.</span> Security</h2>
+            <ul>
+      <li>The documents you upload are stored in a private space: you send them through a personal, unique link that closes at the end of the rental, and only the agency's team can view them.</li>
+      <li>We implement reasonable technical and organizational measures (access controls, backups, good hosting practices). However, no system is infallible: we recommend that you stay vigilant when sharing information online.</li>
     </ul>
-
-    <h2><strong>10. Minors</strong></h2>
-    <ul>
-      <li>Our services are not directed to unaccompanied minors. Any booking requires a driver meeting age and license conditions.</li>
+          </section>
+          <section class="legal-sec" id="s10" aria-labelledby="s10-t">
+            <h2 id="s10-t"><span class="n">10.</span> Minors</h2>
+            <ul>
+      <li>Our services are not intended for unaccompanied minors. Every booking requires a driver who meets the age and license requirements.</li>
     </ul>
-
-    <h2><strong>11. Changes to this policy</strong></h2>
-    <ul>
-      <li>We may update this policy to reflect legal or technical changes. The “last updated” date will be adjusted. In case of major changes, we may notify you by email or on the site.</li>
+          </section>
+          <section class="legal-sec" id="s11" aria-labelledby="s11-t">
+            <h2 id="s11-t"><span class="n">11.</span> Changes to This Policy</h2>
+            <ul>
+      <li>We may update this policy to reflect legal or technical developments. The update date will be changed accordingly. In the event of a major change, we may inform you by email or through the website.</li>
     </ul>
-
-    <div class="mt-8 p-4 bg-blue-50 rounded-lg">
-      <p>Questions about data protection?<br>
-      <strong>Street Car Solution – reservation@streetcarsolution.com</strong><br>
-      See also our <a href="terms.html" class="text-caribbean-blue underline">Terms & Conditions</a>.</p>
+          </section>
+          <div class="legal-box">
+    <p>For any question about data protection:<br>
+    <strong>Street Car Solution: <a href="mailto:reservation@streetcarsolution.com">reservation@streetcarsolution.com</a></strong><br>    
+    See also our <a href="terms.html">Terms &amp; Conditions</a>.</p></div>
+        </div>
+      </div>
     </div>
   </main>
 
-  <!-- Footer -->
-  <footer class="bg-gray-900 text-white py-12">
-    <div class="container mx-auto px-4">
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-        <div>
-          <h3 class="text-xl font-bold mb-4">Street Car Solution</h3>
-          <p class="text-gray-400">Your trusted partner for car rentals in Cancún and across the Yucatán Peninsula.</p>
-          <div class="flex space-x-4 mt-4">
-            <a href="https://www.facebook.com/streetcarsolution" class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="https://www.instagram.com/streetcarsolution_rentcars/?igsh=M21nMWk3Z2ltdXpo&utm_source=qr#" class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://www.tiktok.com/@yoancremona" class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-            <a href="https://www.youtube.com/@StreetCarSolution" class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="Street Car Solution YouTube"><i class="fab fa-youtube"></i></a>
-          </div>
-        </div>
-
-        <div>
-          <h3 class="text-xl font-bold mb-4">Useful Links</h3>
-          <ul class="space-y-2">
-            <li><a href="/en/index.html" class="text-gray-400 hover:text-white">Home</a></li>
-            <li><a href="/en/vehicles.html" class="text-gray-400 hover:text-white">Vehicles</a></li>
-            <li><a href="/en/services.html" class="text-gray-400 hover:text-white">Services</a></li>
-            <li><a href="/en/testimonials.html" class="text-gray-400 hover:text-white">Testimonials</a></li>
-            <li><a href="/en/index.html#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+  <!-- Pied de page : les informations et les liens de l'ancien site, au style du nouveau -->
+  <footer class="foot">
+    <div class="foot-in">
+      <div class="foot-grid">
+        <div class="foot-brand" data-reveal>
+          <a class="foot-logo" href="./" aria-label="Street Car Solution, back to home"><img src="../img/logo-360.webp" width="150" height="150" loading="lazy" alt="Street Car Solution logo"></a>
+          <p class="foot-pitch">Your trusted partner for car rental in Cancún and across the Yucatán Peninsula.</p>
+          <ul class="foot-social" aria-label="Street Car Solution on social media">
+            <li><a href="https://www.tiktok.com/@yoancremona" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.1 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.4-2.5 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.4 2.8-5.9 6.3-5.6v3.2c-1.6-.4-3.1.7-3.1 2.4 0 1.4 1.1 2.5 2.4 2.5 1.6 0 2.5-1.1 2.5-2.9V3z"/></svg></a></li>
+            <li><a href="https://www.facebook.com/streetcarsolution" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-7h2.4l.4-3H14V9.2c0-.9.3-1.4 1.5-1.4H17V5.1c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.3-3.8 3.8V11H8.6v3H11v7z"/></svg></a></li>
+            <li><a href="https://www.instagram.com/streetcarsolution_rentcars/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="ln" x="3.5" y="3.5" width="17" height="17" rx="5"/><circle class="ln" cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.2"/></svg></a></li>
+            <li><a href="https://www.youtube.com/@StreetCarSolution" target="_blank" rel="noopener noreferrer" aria-label="Street Car Solution YouTube channel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.8A27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15.2V8.8l5.4 3.2z" fill-rule="evenodd"/></svg></a></li>
           </ul>
         </div>
 
-        <div>
-          <h3 class="text-xl font-bold mb-4">Information</h3>
-          <ul class="space-y-2">
-            <li><a href="/en/terms.html" class="text-gray-400 hover:text-white">Terms & Conditions</a></li>
-            <li><a href="/en/privacy.html" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
-            <li><a href="/en/faq.html" class="text-gray-400 hover:text-white">FAQ</a></li>
-            <li><a href="/blog.html?lang=en" class="text-gray-400 hover:text-white">Blog</a></li>
+        <nav class="foot-col" aria-labelledby="f-liens" data-reveal>
+          <h2 id="f-liens">Useful links</h2>
+          <ul>
+            <li><a href="./">Home</a></li>
+            <li><a href="./#flotte">Our vehicles</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="./#avis">Customer testimonials</a></li>
+            <li><a href="./#contact">Contact</a></li>
+            <li><a href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer">Agency</a></li>
+            <li><a href="./#reservation">Get a Quote</a></li>
           </ul>
-        </div>
+        </nav>
 
-        <div>
-          <h3 class="text-xl font-bold mb-4">Newsletter</h3>
-          <p class="text-gray-400 mb-4">Subscribe to receive special offers.</p>
-          <form data-newsletter data-lang="en" class="flex items-stretch gap-0">
-            <input type="email" placeholder="Your email" class="w-full px-4 py-3 rounded-l-lg text-gray-800" required />
-            <button type="submit" class="px-4 py-3 rounded-r-lg bg-mexican-orange hover:bg-mexican-red" aria-label="Subscribe to the newsletter">
-              <i class="fas fa-paper-plane"></i>
-            </button>
+        <nav class="foot-col" aria-labelledby="f-infos" data-reveal>
+          <h2 id="f-infos">Information</h2>
+          <ul>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="privacy.html" aria-current="page">Privacy Policy</a></li>
+            <li><button type="button" class="scs-gerer" data-gerer-cookies>Manage cookies</button></li>
+            <li><a href="/en/faq.html">FAQ</a></li>
+            <li><a href="/blog.html?lang=en">Blog</a></li>
+            <li><a href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer">Our Google reviews</a></li>
+            <li><a href="https://www.tripadvisor.fr/Attraction_Review-g14977043-d34001470-Reviews-Street_Car_Solution-Benito_Juarez_Municipality_Yucatan_Peninsula.html" target="_blank" rel="noopener noreferrer">Our Tripadvisor reviews</a></li>
+            <li><a href="https://www.petitfute.com/v37424-cancun/c1122-voyage-transports/c1083-location-de-vehicules/c1084-voiture/2181279-street-car-solution.html" target="_blank" rel="noopener noreferrer">Our Le Petit Futé reviews</a></li>
+          </ul>
+        </nav>
+
+        <div class="foot-col foot-reach" data-reveal>
+          <h2>Contact</h2>
+          <address class="foot-contact">
+            <a class="foot-line" href="https://wa.me/529841826316" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg><span><small>WhatsApp Yoan</small>+52 984 182 6316</span></a>
+            <a class="foot-line" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg><span><small>WhatsApp Lisa, advisor</small>+32 477 81 32 05</span></a>
+            <a class="foot-line" href="mailto:reservation@streetcarsolution.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 6 8-6"/></svg><span><small>Email</small>reservation@<wbr>streetcarsolution.com</span></a>
+            <a class="foot-line" href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.6"/></svg><span><small>Agency · replies and delivery 24/7</small>Blvd. Luis Donaldo Colosio KM 13, Local 11, 77565 Cancún, Q.R., Mexico</span></a>
+          </address>
+        </div>
+      </div>
+
+      <div class="foot-news" data-reveal>
+        <p class="nl-txt"><strong>Newsletter</strong> · Subscribe to receive our special offers.</p>
+        <div class="foot-news-form">
+          <form class="nl-form" data-newsletter data-lang="en">
+            <input class="in" type="email" name="email" placeholder="Your email" required autocomplete="email" aria-label="Your email">
+            <button class="nl-send" type="submit" aria-label="Subscribe to the newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.2 2.8L13 21z"/><path d="M21 3L10.2 13.3"/></svg></button>
           </form>
-          <p class="newsletter-msg mt-2 text-sm min-h-[1.25rem]"></p>
+          <p class="newsletter-msg" role="status"></p>
         </div>
+      </div>
 
-        <div class="col-span-full border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; 2026 Street Car Solution. All rights reserved.</p>
-        </div>
+      <!-- Une petite voiture roule sur la route quand on arrive en bas de page -->
+      <div class="foot-road" aria-hidden="true">
+        <svg class="foot-car" viewBox="-36 -20 108 40">
+          <defs><linearGradient id="foot-beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FDCB6E" stop-opacity=".8"/><stop offset="1" stop-color="#FDCB6E" stop-opacity="0"/></linearGradient></defs>
+          <g transform="rotate(90)">
+            <path d="M-9 -30 L-22 -68 L22 -68 L9 -30Z" fill="url(#foot-beam)"/>
+            <rect x="-15" y="-32" width="30" height="64" rx="11" fill="#fff"/>
+            <rect x="-19" y="-13" width="5" height="7" rx="2" fill="#fff"/><rect x="14" y="-13" width="5" height="7" rx="2" fill="#fff"/>
+            <path d="M-11 -13 Q0 -19 11 -13 L9 -3 H-9Z" fill="#0B2239"/>
+            <rect x="-10" y="-1" width="20" height="15" rx="3" fill="#DCEEF7"/>
+            <path d="M-9 16 H9 L10.5 23 Q0 26 -10.5 23Z" fill="#0B2239"/>
+            <rect x="-12" y="-32" width="7" height="4" rx="2" fill="#FDCB6E"/><rect x="5" y="-32" width="7" height="4" rx="2" fill="#FDCB6E"/>
+            <rect x="-12" y="28.5" width="7" height="3" rx="1.5" fill="#E63946"/><rect x="5" y="28.5" width="7" height="3" rx="1.5" fill="#E63946"/>
+          </g>
+        </svg>
+      </div>
+      <p class="foot-wm" aria-hidden="true"><b class="c-o">Street</b> <b class="c-b">Car</b> <b class="c-g">Solution</b></p>
+
+      <div class="foot-bottom">
+        <p>© 2026 Street Car Solution. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script>
-    const burgerBtn = document.getElementById('mobileMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    if (burgerBtn && mobileMenu) {
-      const icon = burgerBtn.querySelector('i');
-      const closeMenu = () => { mobileMenu.classList.add('hidden'); document.body.classList.remove('overflow-hidden'); burgerBtn.setAttribute('aria-expanded','false'); icon?.classList.remove('fa-times'); icon?.classList.add('fa-bars'); };
-      const openMenu  = () => { mobileMenu.classList.remove('hidden'); document.body.classList.add('overflow-hidden'); burgerBtn.setAttribute('aria-expanded','true'); icon?.classList.remove('fa-bars'); icon?.classList.add('fa-times'); };
-      burgerBtn.addEventListener('click', () => mobileMenu.classList.contains('hidden') ? openMenu() : closeMenu());
-      document.addEventListener('keydown', e => { if (e.key==='Escape') closeMenu(); });
-      window.addEventListener('resize', () => { if (window.innerWidth>=768) closeMenu(); });
-    }
-    const langSel=document.querySelector('.language-selector'), langDrop=document.querySelector('.language-dropdown');
-    const curSel=document.querySelector('.currency-selector'), curDrop=document.querySelector('.currency-dropdown');
-    const isDesktop=window.matchMedia('(hover: hover) and (pointer: fine)');
-    function setupDropdown(trigger,panel){
-      if(!trigger||!panel) return; panel.classList.add('hidden'); let hideTimer=null;
-      const btn=trigger.querySelector('button');
-      const open=()=>{ if(hideTimer) clearTimeout(hideTimer); panel.classList.remove('hidden'); btn?.setAttribute('aria-expanded','true'); };
-      const close=()=>{ hideTimer=setTimeout(()=>{ panel.classList.add('hidden'); btn?.setAttribute('aria-expanded','false'); },120); };
-      const toggle=e=>{ e.stopPropagation(); const show=panel.classList.contains('hidden');
-        if(panel!==langDrop) langDrop?.classList.add('hidden');
-        if(panel!==curDrop) curDrop?.classList.add('hidden');
-        if(show){ panel.classList.remove('hidden'); btn?.setAttribute('aria-expanded','true'); }
-        else{ panel.classList.add('hidden'); btn?.setAttribute('aria-expanded','false'); } };
-      if(isDesktop.matches){ trigger.addEventListener('mouseenter',open); trigger.addEventListener('mouseleave',close); panel.addEventListener('mouseenter',open); panel.addEventListener('mouseleave',close); btn?.addEventListener('focus',open); btn?.addEventListener('blur',close); }
-      else{ trigger.addEventListener('click',toggle); }
-      panel.addEventListener('click',e=>e.stopPropagation());
-    }
-    setupDropdown(langSel,langDrop); setupDropdown(curSel,curDrop);
-    document.querySelectorAll('.currency-dropdown [data-currency]').forEach(a=>{
-      a.addEventListener('click',e=>{ e.preventDefault(); e.stopPropagation();
-        const map={EUR:'€ EUR',USD:'$ USD',CAD:'$ CAD',MXN:'$ MXN'};
-        document.getElementById('currencyLabel').textContent=map[a.dataset.currency]||'$ USD';
-        curDrop?.classList.add('hidden');
-      });
-    });
-    document.addEventListener('click',()=>{ langDrop?.classList.add('hidden'); curDrop?.classList.add('hidden'); });
-    document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ langDrop?.classList.add('hidden'); curDrop?.classList.add('hidden'); }});
-    window.addEventListener('resize',()=>{ langDrop?.classList.add('hidden'); curDrop?.classList.add('hidden'); });
-  </script>
+  <!-- Julie, l'agent virtuel du site : toujours à portée de main -->
+  <button class="fab" id="fab" type="button" aria-label="Ask Julie, the virtual agent, a question" aria-controls="julie" aria-expanded="false">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-7l-6 5v-5.300A4 4 0 0 1 6 17z"/><path d="M11.500 12.500h9"/></svg><i></i>
+  </button>
+  <div class="julie" id="julie" role="dialog" aria-label="Julie, virtual agent" hidden data-lenis-prevent>
+    <div class="chat-top julie-top">
+      <img src="../img/logo-360.webp" width="44" height="44" loading="lazy" alt="Street Car Solution logo">
+      <div><b>Julie</b><span><i></i>Virtual agent · 24/7</span></div>
+      <button type="button" id="julie-x" aria-label="Close the chat">×</button>
+    </div>
+    <div class="julie-log" id="julie-log" aria-live="polite"></div>
+    <form class="julie-form" id="julie-form">
+      <input id="julie-in" placeholder="Your question…" autocomplete="off" aria-label="Your question">
+      <button type="submit" aria-label="Send">→</button>
+    </form>
+  </div>
 
+  <script src="/assets/vendor/gsap/gsap-3.12.5.min.js"></script>
+  <script src="/assets/vendor/gsap/ScrollTrigger-3.12.5.min.js"></script>
+  <script src="/assets/vendor/lenis/lenis-1.1.14.min.js"></script>
+  <script src="../site.js?v=34"></script>
   <script defer src="/assets/js/newsletter.js"></script>
-<script defer src="/assets/js/consentement.js?v=1"></script>
+  <script defer src="../consentement.js?v=2"></script>
 </body>
 </html>

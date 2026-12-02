@@ -1,340 +1,412 @@
-<!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<!doctype html>
+<html lang="es-MX">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="robots" content="index, follow">
-  <title>Términos y Condiciones – Street Car Solution</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Términos y condiciones de renta | Street Car Solution</title>
+  <meta name="description" content="Condiciones de renta de Street Car Solution en Cancún: reserva, edad y licencia, pago, garantía, seguros, combustible, devoluciones, multas y cancelación.">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind = window.tailwind || {};
-    tailwind.config = {
-      theme: {
-        fontSize:{
-          sm:'0.95rem', base:'1.05rem', lg:'1.20rem', xl:'1.35rem',
-          '2xl':'1.65rem', '3xl':'2rem', '4xl':'2.5rem', '5xl':'3rem'
-        },
-        extend:{
-          colors:{
-            caribbean:{blue:'#1DA1F2', green:'#00B894', yellow:'#FDCB6E', orange:'#E17055'},
-            mexican:{red:'#E63946', yellow:'#F1C40F', green:'#2ECC71', blue:'#3498DB', orange:'#E67E22'}
-          },
-          fontFamily:{
-            sans:['Montserrat','system-ui','-apple-system','Segoe UI','Roboto','Helvetica','Arial','sans-serif'],
-            heading:['"Fredoka One"','cursive']
-          }
-        }
-      }
-    };
-  </script>
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
-
-  <!-- Favicons -->
-    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#ffffff">
-
-  <!-- SEO -->
+  <!-- Adresses définitives du site, et la même page dans les trois langues -->
   <link rel="canonical" href="https://streetcarsolution.com/es/terms.html">
   <link rel="alternate" hreflang="fr" href="https://streetcarsolution.com/terms.html">
   <link rel="alternate" hreflang="en" href="https://streetcarsolution.com/en/terms.html">
   <link rel="alternate" hreflang="es" href="https://streetcarsolution.com/es/terms.html">
   <link rel="alternate" hreflang="x-default" href="https://streetcarsolution.com/terms.html">
-  <meta name="description" content="Términos de alquiler de Street Car Solution en Cancún, México: reservas, pago, depósito, seguros, combustible, kilometraje, devoluciones, cancelaciones.">
-  <meta property="og:site_name" content="Street Car Solution">
+
+  <!-- Partage sur les réseaux (WhatsApp, Facebook, X…) -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Términos y Condiciones – Street Car Solution">
-  <meta property="og:description" content="Todo sobre nuestras condiciones de alquiler en Cancún y la Riviera Maya.">
-  <meta property="og:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
+  <meta property="og:site_name" content="Street Car Solution">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://streetcarsolution.com/es/terms.html">
+  <meta property="og:title" content="Términos y condiciones de renta · Street Car Solution">
+  <meta property="og:description" content="Todo lo que debe saber sobre nuestras condiciones de renta en Cancún y en la Riviera Maya.">
+  <meta property="og:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Renta de autos por Yoan Crémona: un Renault Kwid y un sedán blanco frente a una pirámide maya, al atardecer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Términos y condiciones de renta · Street Car Solution">
+  <meta name="twitter:description" content="Todo lo que debe saber sobre nuestras condiciones de renta en Cancún y en la Riviera Maya.">
+  <meta name="twitter:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
 
-  <link rel="icon" href="/assets/logo.png" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/logo.png">
+  <meta name="theme-color" content="#1DA1F2">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="preload" href="../fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../site.css?v=51">
+  <link rel="stylesheet" href="../consentement.css?v=1">
 
-  <style>
-    .legal h2{ margin-top:1.25rem; font-weight:700; font-size:1.125rem; line-height:1.4; }
-    .legal h2:first-of-type{ margin-top:.5rem; }
-    .legal p, .legal ul{ margin-top:.5rem; }
-    .legal ul{ padding-left:1.25rem; }
-  </style>
+  <!-- Pour Google et les assistants IA : la page, reliée à l'agence -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://streetcarsolution.com/es/terms.html#page",
+        "url": "https://streetcarsolution.com/es/terms.html",
+        "name": "Términos y condiciones de renta | Street Car Solution",
+        "description": "Condiciones de renta de Street Car Solution en Cancún: reserva, edad y licencia, pago, garantía, seguros, combustible, devoluciones, multas y cancelación.",
+        "inLanguage": "es-MX",
+        "dateModified": "2026-12-01",
+        "isPartOf": {
+          "@id": "https://streetcarsolution.com/#site"
+        },
+        "about": {
+          "@id": "https://streetcarsolution.com/#agence"
+        },
+        "publisher": {
+          "@id": "https://streetcarsolution.com/#agence"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://streetcarsolution.com/#site",
+        "url": "https://streetcarsolution.com/",
+        "name": "Street Car Solution"
+      },
+      {
+        "@type": "AutoRental",
+        "@id": "https://streetcarsolution.com/#agence",
+        "name": "Street Car Solution",
+        "url": "https://streetcarsolution.com/",
+        "logo": "https://streetcarsolution.com/assets/logo.png",
+        "telephone": "+52 984 182 6316",
+        "email": "reservation@streetcarsolution.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Blvd. Luis Donaldo Colosio KM 13, Local 11",
+          "postalCode": "77565",
+          "addressLocality": "Cancún",
+          "addressRegion": "Quintana Roo",
+          "addressCountry": "MX"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="font-sans bg-gray-50 text-gray-800">
+<body class="page">
 
-  <!-- Barra de idioma/moneda -->
-  <div class="fixed top-0 left-0 right-0 bg-mexican-red text-white py-2 px-4 flex justify-between items-center z-50">
-    <div class="language-selector relative">
-      <button class="flex items-center" aria-haspopup="true" aria-expanded="false">
-        <span class="fi fi-mx mr-2"></span>
-        Español
-        <i class="fas fa-chevron-down ml-2 text-xs"></i>
-      </button>
-      <div class="language-dropdown hidden absolute bg-white text-gray-800 mt-1 rounded shadow-lg z-50 w-44">
-        <a href="/terms.html"    class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-fr mr-2"></span> Français
-        </a>
-        <a href="/en/terms.html" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-us mr-2"></span> English
-        </a>
-        <a href="/es/terms.html" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-mx mr-2"></span> Español
-        </a>
-      </div>
-    </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
 
-    <div class="currency-selector relative">
-      <button id="currencyBtn" class="flex items-center" aria-haspopup="true" aria-expanded="false">
-        <span id="currencyLabel">$ MXN</span>
-        <i class="fas fa-chevron-down ml-2 text-xs"></i>
-      </button>
-      <div class="currency-dropdown hidden absolute bg-white text-gray-800 mt-1 rounded shadow-lg z-50 right-0 w-32">
-        <a href="#" data-currency="EUR" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">€ EUR</a>
-        <a href="#" data-currency="USD" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ USD</a>
-        <a href="#" data-currency="CAD" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ CAD</a>
-        <a href="#" data-currency="MXN" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ MXN</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- NAV -->
-  <nav class="bg-white shadow-md sticky top-10 z-40">
-    <div class="container mx-auto px-4 py-3">
-      <div class="flex items-center justify-between">
-        <a href="/es/index.html" class="flex items-center">
-          <img src="/assets/logo-192.webp" width="64" height="64" alt="Logo Street Car Solution" class="h-16 mr-2">
-          <span class="text-2xl font-bold">
-            <span class="text-mexican-orange">Street</span>
-            <span class="text-caribbean-blue">Car</span>
-            <span class="text-mexican-green">Solution</span>
-          </span>
-        </a>
-
-        <div class="hidden md:flex space-x-8">
-          <a href="/es/index.html"        class="text-gray-800 hover:text-caribbean-blue font-medium">Inicio</a>
-          <a href="/es/vehicles.html"     class="text-gray-800 hover:text-caribbean-blue font-medium">Vehículos</a>
-          <a href="/es/services.html"     class="text-gray-800 hover:text-caribbean-blue font-medium">Servicios</a>
-          <a href="/es/testimonials.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Testimonios</a>
-          <a href="/es/index.html#contact" class="text-gray-800 hover:text-caribbean-blue font-medium">Contacto</a>
-        </div>
-
-        <button id="mobileMenuBtn" class="md:hidden text-gray-800" aria-label="Abrir menú" aria-controls="mobileMenu" aria-expanded="false">
-          <i class="fas fa-bars text-2xl"></i>
-        </button>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Menú móvil -->
-  <div id="mobileMenu" class="md:hidden hidden fixed top-32 inset-x-0 z-30 max-h-[calc(100vh-8rem)] overflow-y-auto bg-white shadow-md border-t">
-    <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
-      <a href="/es/index.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Inicio</a>
-      <a href="/es/vehicles.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Vehículos</a>
-      <a href="/es/services.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Servicios</a>
-      <a href="/es/testimonials.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Testimonios</a>
-      <a href="/es/index.html#contact" class="text-gray-800 hover:text-caribbean-blue font-medium">Contacto</a>
-    </div>
-  </div>
-
-  <!-- Encabezado -->
-  <header class="bg-gradient-to-r from-caribbean-blue to-caribbean-green text-white">
-    <div class="container mx-auto px-4 py-10">
-      <h1 class="text-3xl md:text-4xl font-bold">Términos y Condiciones de Alquiler</h1>
-      <p class="mt-2 text-white/90">Aplicables a los alquileres de Street Car Solution en Cancún y la Riviera Maya.</p>
+  <header class="nav" id="nav">
+    <a class="brand" href="./" aria-label="Street Car Solution, volver al inicio">
+      <img id="nav-logo" src="../img/logo-360.webp" width="46" height="46" alt="Logotipo de Street Car Solution">
+      <span class="wm"><b class="c-o">Street</b> <b class="c-b">Car</b> <b class="c-g">Solution</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Menú principal">
+      <a href="./#flotte">Vehículos</a>
+      <a href="services.html">Servicios</a>
+      <a href="./#atouts">Por qué elegirnos</a>
+      <a href="./#route">La ruta</a>
+      <a href="./#avis">Testimonios</a>
+      <a href="./#contact">Contacto</a>
+    </nav>
+    <div class="nav-right">
+      <span class="langs" aria-label="Idiomas"><a href="../terms.html" hreflang="fr" lang="fr">FR</a><a href="../en/terms.html" hreflang="en" lang="en">EN</a><b aria-current="true">ES</b></span>
+      <a class="btn btn-orange" href="./#reservation">Cotizar</a>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
     </div>
   </header>
 
-  <!-- Contenido legal -->
-  <main class="container mx-auto px-4 py-10 prose prose-lg max-w-4xl legal">
-    <p><strong>Última actualización:</strong> 15/09/2025</p>
+  <div class="menu" id="menu" hidden>
+    <a href="./"><small>01</small>Inicio</a>
+    <a href="./#flotte"><small>02</small>Vehículos</a>
+    <a href="services.html"><small>03</small>Servicios</a>
+    <a href="./#avis"><small>04</small>Testimonios</a>
+    <a href="./#contact"><small>05</small>Contacto</a>
+    <div class="menu-langs" role="group" aria-label="Idiomas"><a href="../terms.html" hreflang="fr" lang="fr">FR</a><a href="../en/terms.html" hreflang="en" lang="en">EN</a><b aria-current="true">ES</b></div>
+  </div>
 
-    <h2><strong>1. Objeto</strong></h2>
-    <ul>
-      <li>Estos términos regulan la reserva y el alquiler de vehículos ofrecidos por <strong>Street Car Solution</strong> (Cancún, Quintana Roo, México). Cualquier reserva implica la aceptación sin reservas de estos términos.</li>
+  <main id="top">
+
+    <!-- En-tête de la page -->
+    <section class="legal-head">
+      <div class="hero-bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i></div>
+      <div class="legal-head-in">
+        <p class="eyebrow"><i></i>Información</p>
+        <h1>Términos y Condiciones de Renta</h1>
+        <p class="legal-sub">Aplicables a las rentas de Street Car Solution en Cancún y en la Riviera Maya.</p>
+      </div>
+    </section>
+
+    <!-- Le texte de la page, tel qu'il est sur l'ancien site -->
+    <div class="legal">
+      <div class="legal-wrap">
+        <nav class="legal-toc" aria-label="Contenido">
+          <p>Contenido</p>
+          <ol>
+            <li><a href="#s1">1. Objeto</a></li>
+            <li><a href="#s2">2. Reserva y contrato</a></li>
+            <li><a href="#s3">3. Conductor, edad y documentos</a></li>
+            <li><a href="#s4">4. Tarifas, pago y garantía</a></li>
+            <li><a href="#s5">5. Seguros y responsabilidad</a></li>
+            <li><a href="#s6">6. Combustible</a></li>
+            <li><a href="#s7">7. Entrega, devoluciones y retraso</a></li>
+            <li><a href="#s8">8. Uso del vehículo</a></li>
+            <li><a href="#s9">9. Multas, daños e inmovilización</a></li>
+            <li><a href="#s10">10. Cancelación y no presentación (no-show)</a></li>
+            <li><a href="#s11">11. Fuerza mayor</a></li>
+            <li><a href="#s12">12. Vehículos de agencias asociadas</a></li>
+            <li><a href="#s13">13. Ley aplicable y controversias</a></li>
+            <li><a href="#s14">14. Datos personales</a></li>
+          </ol>
+        </nav>
+        <div class="legal-doc">
+          <p class="legal-date"><strong>Última actualización:</strong> 01/12/2026</p>
+          <section class="legal-sec" id="s1" aria-labelledby="s1-t">
+            <h2 id="s1-t"><span class="n">1.</span> Objeto</h2>
+            <ul>
+      <li>Estos términos regulan la reserva y la renta de vehículos ofrecidos por <strong>Street Car Solution</strong> (Cancún, Quintana Roo, México).</li>
+      <li>Cualquier reserva implica la aceptación sin reservas de estos términos.</li>
     </ul>
-
-    <h2><strong>2. Reserva y contrato</strong></h2>
-    <ul>
-      <li>La solicitud en línea constituye una petición de reserva; se confirma por mensaje (WhatsApp / Email) y/o mediante el pago de un anticipo si se requiere.</li>
-      <li>El contrato se firma al entregar el vehículo, previa verificación de los documentos oficiales (licencia de conducir + pasaporte o INE) del conductor o conductores.</li>
-      <li>Según disponibilidad, puede entregarse un vehículo “similar”.</li>
+          </section>
+          <section class="legal-sec" id="s2" aria-labelledby="s2-t">
+            <h2 id="s2-t"><span class="n">2.</span> Reserva y contrato</h2>
+            <ul>
+      <li>La reserva en línea constituye una solicitud; se confirma por mensaje de WhatsApp y/o mediante el pago de un anticipo, si se solicita.</li>
+      <li>El contrato se firma al momento de la entrega del vehículo, previa verificación de los documentos (licencia de conducir, pasaporte/identificación) del o de los conductores.</li>
+      <li>Según la disponibilidad, puede entregarse un vehículo “similar”.</li>
+      <li>Duración mínima de la renta: 5 días. Una renta de 3 o 4 días es posible cuando la entrega y la devolución se realizan en Cancún, según la disponibilidad.</li>
     </ul>
-
-    <h2><strong>3. Conductor, edad y documentos</strong></h2>
-    <ul>
-      <li>Edad mínima: 21 años, o 25 para ciertos modelos. Licencia válida con al menos 2 años de antigüedad.</li>
-      <li>* Posible alquiler a conductores jóvenes con cargo adicional.</li>
-      <li>Documentos de identidad requeridos: licencia de conducir + pasaporte o INE.</li>
-      <li>Conductor adicional posible (ver página Servicios).</li>
+          </section>
+          <section class="legal-sec" id="s3" aria-labelledby="s3-t">
+            <h2 id="s3-t"><span class="n">3.</span> Conductor, edad y documentos</h2>
+            <ul>
+      <li>La renta es posible a partir de los 18 años, con una licencia de conducir vigente.</li>
+      <li>Se aplica un cargo por conductor joven a los conductores menores de 21 años (25 años para ciertos modelos) o cuya licencia tenga menos de 2 años de antigüedad.</li>
+      <li>Documentos requeridos: licencia de conducir, pasaporte.</li>
+      <li>También solicitamos una copia de los boletos de avión de ida y vuelta.</li>
+      <li>Es posible agregar un conductor adicional (ver la página de Servicios).</li>
     </ul>
-
-    <h2><strong>4. Tarifas, pago y depósito</strong></h2>
-    <ul>
-      <li>Las tarifas incluyen seguro y kilometraje ilimitado, a menos que se indique lo contrario.</li>
-      <li>Medios de pago aceptados: efectivo o tarjeta de débito/crédito (aplica 5% de comisión bancaria para pagos con tarjeta).</li>
-      <li>Las tarifas se fijan en Pesos Mexicanos (MXN). Se aceptan divisas extranjeras al tipo de cambio del día de la entrega del vehículo.</li>
-      <li>Se requiere un depósito de garantía en la entrega; se devuelve tras la devolución, descontando posibles cargos (combustible faltante, multas, daños, lavado, retrasos, etc.).</li>
+          </section>
+          <section class="legal-sec" id="s4" aria-labelledby="s4-t">
+            <h2 id="s4-t"><span class="n">4.</span> Tarifas, pago y garantía</h2>
+            <ul>
+      <li>Las tarifas incluyen los seguros y el kilometraje ilimitado, salvo indicación contraria.</li>
+      <li>El pago se realiza en efectivo o con tarjeta bancaria (débito o crédito). Se agrega una comisión bancaria del 5&nbsp;% a todo pago con tarjeta o mediante enlace de pago. El pago en efectivo no tiene cargo.</li>
+      <li>También aceptamos transferencias bancarias y podemos enviar enlaces de pago.</li>
+      <li>El saldo de la renta se paga al momento de la entrega de las llaves. Se puede solicitar un anticipo para confirmar la reserva.</li>
+      <li>Las tarifas se fijan en pesos mexicanos (MXN). Se aceptan divisas extranjeras al tipo de cambio del día de la entrega del vehículo, según el tipo de cambio de la agencia.</li>
+      <li>Se exige una garantía al momento de la entrega del vehículo. Se devuelve tras la devolución del vehículo, descontando los posibles cargos (combustible faltante, multas, daños, lavado, retrasos, etc.). Si dichos cargos superan el monto de la garantía, la diferencia queda a cargo del arrendatario.</li>
     </ul>
-
-    <h2><strong>5. Seguros y responsabilidad</strong></h2>
-    <ul>
-      <li>La tarifa de alquiler incluye el seguro de colisión (CDW) y el seguro de robo (TP) con deducible del 10% del valor del vehículo. Se pueden ofrecer opciones adicionales.</li>
-      <li>La cobertura incluye responsabilidad civil a terceros (RC) y gastos médicos de los ocupantes.</li>
-      <li>Se aplican las exclusiones habituales (conducir bajo los efectos, fuera de las carreteras autorizadas, negligencia, uso no autorizado, etc).</li>
-      <li>En caso de accidente, robo o siniestro, los inquilinos deben notificar de inmediato a Street Car Solution.</li>
-      <li>Bajo ninguna circunstancia Street Car Solution es responsable del robo de los efectos personales de los inquilinos en los vehículos.</li>
+          </section>
+          <section class="legal-sec" id="s5" aria-labelledby="s5-t">
+            <h2 id="s5-t"><span class="n">5.</span> Seguros y responsabilidad</h2>
+            <ul>
+      <li>El nivel de cobertura incluye la responsabilidad civil (RC / TPL), que cubre los daños causados a terceros, y los gastos médicos de los ocupantes. El seguro de colisión (CDW) y el seguro contra robo (TP) se aplican con un deducible: el arrendatario paga los costos reales hasta el 10 % del valor del vehículo. La rotura de cristales está cubierta con un deducible del 20 % del monto total de la factura de reemplazo (refacciones y mano de obra).</li>
+      <li>Exclusiones: los seguros no se aplican, y todos los gastos corren entonces por cuenta del arrendatario, en los siguientes casos:
+        <ul class="legal-list">
+          <li>conducción por una persona sin licencia de conducir vigente, o no declarada en el contrato;</li>
+          <li>conducción en estado de ebriedad o bajo los efectos de drogas no prescritas médicamente;</li>
+          <li>acto intencional, negligencia grave o riña provocada por el conductor;</li>
+          <li>uso no autorizado del vehículo: carreras o pruebas de velocidad, enseñanza de manejo, transporte de personas o mercancías a cambio de una remuneración, remolque;</li>
+          <li>conducción fuera de las carreteras o zonas autorizadas, o fuera de México (ver el punto 8);</li>
+          <li>vehículo utilizado durante disturbios graves, una guerra, una confiscación por parte de las autoridades o cualquier acto ilícito.</li>
+        </ul>
+        <span class="legal-excl">Los perjuicios indirectos, como la privación del uso del vehículo, nunca están cubiertos. En responsabilidad civil, los bienes y objetos dejados en el vehículo no están cubiertos.</span>
+      </li>
+      <li>Si usted no es responsable del accidente y no se aplica ninguna exclusión, no tiene nada que pagar.</li>
+      <li>En caso de accidente, robo o siniestro, el arrendatario debe notificar de inmediato a Street Car Solution.</li>
+      <li>La asistencia en caso de accidente o de problema con el vehículo es gratuita. El traslado de nuestro equipo se cobra cuando el problema es responsabilidad del arrendatario (batería descargada, luces encendidas, llaves perdidas, etc.), según las tarifas de entrega del lugar.</li>
+      <li>Bajo ninguna circunstancia Street Car Solution es responsable del robo de los efectos personales de los arrendatarios en los vehículos.</li>
     </ul>
-
-    <h2><strong>6. Gasolina</strong></h2>
-    <ul>
-    <li>El vehículo se entrega con un nivel de gasolina determinado y debe devolverse con el mismo nivel. En caso contrario, se aplicarán cargos de repostaje. El excedente de gasolina no es reembolsable.</li>
+          </section>
+          <section class="legal-sec" id="s6" aria-labelledby="s6-t">
+            <h2 id="s6-t"><span class="n">6.</span> Combustible</h2>
+            <ul>
+      <li>El vehículo se entrega con un nivel de combustible determinado y debe devolverse con el mismo nivel. De lo contrario, se aplicarán cargos por recarga de combustible. El combustible excedente no se reembolsa.</li>
     </ul>
-
-    <h2><strong>7. Entrega, devoluciones y retraso</strong></h2>
-    <ul>
-      <li>Los lugares de entrega y devolución (aeropuerto, hotel, etc.) se acuerda al momento de la reserva.</li>
-      <li>La entrega y/o devolución del vehículo entre las 21:00 y las 9:00 genera cargos adicionales.</li>
+          </section>
+          <section class="legal-sec" id="s7" aria-labelledby="s7-t">
+            <h2 id="s7-t"><span class="n">7.</span> Entrega, devoluciones y retraso</h2>
+            <ul>
+      <li>Los lugares de entrega y devolución (aeropuerto, hotel, etc.) se acuerdan al momento de la reserva.</li>
+      <li>La entrega y/o devolución del vehículo entre las 20:00 y las 9:00 genera cargos adicionales.</li>
       <li>Cualquier retraso genera cargos adicionales según la tarifa vigente.</li>
-      <li>Se realizan inspecciones del vehículo (al inicio y al final); cualquier anomalía no reportada al inicio puede ser facturada.</li>
+      <li>Se realiza una inspección del vehículo (entrega/devolución); cualquier anomalía no reportada al inicio podrá ser facturada.</li>
     </ul>
-
-    <h2><strong>8. Uso del vehículo</strong></h2>
-    <ul>
-      <li>El vehículo debe ser utilizado de acuerdo con el código de tránsito mexicano.</li>
-      <li>El vehículo debe ser devuelto después de un lavado en un autolavado, de lo contrario se aplicarán cargos de lavado.</li>
-      <li>Los viajes fuera de la zonas autorizadas requieren aprobación previa. Está prohibido salir del país con el vehículo.</li>
+          </section>
+          <section class="legal-sec" id="s8" aria-labelledby="s8-t">
+            <h2 id="s8-t"><span class="n">8.</span> Uso del vehículo</h2>
+            <ul>
+      <li>El vehículo debe utilizarse de acuerdo con el reglamento de tránsito mexicano.</li>
+      <li>Los vehículos deben devolverse después de un lavado en un autolavado; de lo contrario, se aplicarán cargos de lavado.</li>
+      <li>Quintana Roo, Yucatán y Campeche son zonas autorizadas sin cargo adicional.</li>
+      <li>Chiapas es una zona autorizada siempre que se valide previamente, y se cobrará un suplemento.</li>
+      <li>Todas las demás zonas no están autorizadas.</li>
+      <li>Está prohibido sacar el vehículo del país.</li>
+      <li>Toda salida de las zonas autorizadas, o del país, constituye un uso no autorizado del vehículo: los seguros no se aplican, el arrendatario es el único responsable de todos los gastos (daños, robo, remolque, repatriación del vehículo), puede facturarse un suplemento, y Street Car Solution puede dar por terminada la renta y recuperar el vehículo por cuenta del arrendatario.</li>
     </ul>
-
-    <h2><strong>9. Multas, daños e inmovilización</strong></h2>
-    <ul>
-      <li>Las multas, peajes e infracciones durante el periodo de alquiler son responsabilidad del arrendatario.</li>
-      <li>En caso de daños, se podrán cobrar gastos de reparación y/o inmovilización según las condiciones del seguro.</li>
+          </section>
+          <section class="legal-sec" id="s9" aria-labelledby="s9-t">
+            <h2 id="s9-t"><span class="n">9.</span> Multas, daños e inmovilización</h2>
+            <ul>
+      <li>Las multas, peajes e infracciones durante la renta son responsabilidad del arrendatario.</li>
+      <li>En caso de daños, podrán cobrarse los gastos de reparación y/o inmovilización según las condiciones del seguro contratado.</li>
+      <li>Los daños menores (rayones, rozaduras, faldones laterales, defensas, puertas, techo, interior, etc.) se descuentan de la garantía. Si su costo supera el monto de la garantía, el arrendatario paga la diferencia: todos los gastos quedan a su cargo.</li>
+      <li>Las ponchaduras de llantas son responsabilidad del arrendatario.</li>
+      <li>La pérdida de las llaves, de la tarjeta de circulación o de las placas es responsabilidad del arrendatario: reposición y, si es necesario, traslado de nuestro equipo.</li>
     </ul>
-
-    <h2><strong>10. Cancelación y no presentarse (no-show)</strong></h2>
-    <ul>
-      <li>El cliente debe notificar a Street Car Solution lo antes posible sobre cualquier modificación de fechas o cancelación.</li>
+          </section>
+          <section class="legal-sec" id="s10" aria-labelledby="s10-t">
+            <h2 id="s10-t"><span class="n">10.</span> Cancelación y no presentación (no-show)</h2>
+            <ul>
+      <li>El cliente debe avisar a Street Car Solution lo antes posible de cualquier modificación de fechas o cancelación.</li>
+      <li>Todo anticipo pagado antes del día de la entrega no es reembolsable.</li>
+      <li>Única excepción: un caso de fuerza mayor ajeno al cliente (desastres naturales, restricciones gubernamentales, hospitalización grave o fallecimiento), previa presentación de comprobantes. Únicamente en ese caso se emitirá un saldo a favor para cambiar la fecha de la reserva, o podrá efectuarse un reembolso bajo ciertas condiciones.</li>
     </ul>
-
-    <h2><strong>11. Fuerza mayor</strong></h2>
-    <ul>
-      <li>Street Car Solution no será responsable por la falta de cumplimiento o retraso debido a fuerza mayor (circunstancias externas imprevisibles, desastre natural, destrucción del vehículo reservado, etc.).</li>
+          </section>
+          <section class="legal-sec" id="s11" aria-labelledby="s11-t">
+            <h2 id="s11-t"><span class="n">11.</span> Fuerza mayor</h2>
+            <ul>
+      <li>Street Car Solution no será responsable por el incumplimiento o el retraso atribuible a un caso de fuerza mayor (evento externo imprevisible, desastre natural, destrucción del vehículo reservado, etc.).</li>
     </ul>
-
-    <h2><strong>12. Datos personales</strong></h2>
-    <ul>
-      <li>Sus datos se tratan conforme a nuestra <a href="/es/privacy.html" class="text-caribbean-blue underline">Política de Privacidad</a>.</li>
+          </section>
+          <section class="legal-sec" id="s12" aria-labelledby="s12-t">
+            <h2 id="s12-t"><span class="n">12.</span> Vehículos de agencias asociadas</h2>
+            <ul>
+      <li>Según la disponibilidad y el destino, el vehículo reservado puede pertenecer a una agencia asociada de Street Car Solution y ser entregado por ella.</li>
+      <li>En ese caso, el contrato de renta y la inspección del vehículo se establecen con la agencia asociada al momento de la entrega del vehículo, y es ella quien conserva la garantía. Su nombre figura en el contrato.</li>
+      <li>Street Car Solution sigue siendo su interlocutor para la reserva, la asistencia y cualquier reporte de accidente.</li>
+      <li>En ese caso, Street Car Solution actúa como intermediario: la agencia asociada sigue siendo responsable del estado de su vehículo, de su entrega y de su recepción.</li>
+      <li>En caso de retraso, indisponibilidad o problema del vehículo atribuible a la agencia asociada, Street Car Solution se compromete a buscar sin demora una solución (vehículo equivalente, nueva entrega u otro arreglo), pero no puede ser considerada responsable de ello, dentro de los límites previstos por la ley.</li>
     </ul>
-
-    <h2><strong>13. Ley aplicable y disputas</strong></h2>
-    <ul>
-      <li>Estos términos están sujetos a la ley mexicana. A falta de un acuerdo amistoso, los litigios serán resueltos por los tribunales competentes de Cancún, Quintana Roo.</li>
+          </section>
+          <section class="legal-sec" id="s13" aria-labelledby="s13-t">
+            <h2 id="s13-t"><span class="n">13.</span> Ley aplicable y controversias</h2>
+            <ul>
+      <li>Estos términos se rigen por la ley mexicana. A falta de un acuerdo amistoso, cualquier disputa será resuelta por los tribunales competentes de Cancún, Quintana Roo.</li>
     </ul>
-
-    <p class="text-sm text-gray-500">Esta información se proporciona a título informativo y no constituye un asesoramiento legal. Por favor, verifique los términos exactos de su contrato al momento de la entrega del vehículo.</p>
-
-    <div class="mt-8 p-4 bg-blue-50 rounded-lg">
-      <p><strong>Contacto:</strong> Street Car Solution – E-mail: <a href="mailto:reservation@streetcarsolution.com" class="underline">reservation@streetcarsolution.com</a></p>
+          </section>
+          <section class="legal-sec" id="s14" aria-labelledby="s14-t">
+            <h2 id="s14-t"><span class="n">14.</span> Datos personales</h2>
+            <ul>
+      <li>Sus datos se tratan conforme a nuestra <a href="privacy.html">Política de Privacidad</a>.</li>
+    </ul>
+          </section>
+          <p class="legal-note">Esta información se proporciona a título informativo y no constituye asesoría legal. Por favor, verifique los términos exactos de su contrato al momento de la entrega del vehículo.</p>
+          <div class="legal-box">
+      <p><strong>Contacto:</strong> Street Car Solution, E-mail: <a href="mailto:reservation@streetcarsolution.com">reservation@streetcarsolution.com</a></p>
+    </div>
+        </div>
+      </div>
     </div>
   </main>
 
-  <!-- Pie de página -->
-  <footer class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen bg-gray-900 text-white">
-    <div class="container mx-auto px-4 py-12">
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-        <div>
-          <h3 class="text-xl font-bold mb-4">Street Car Solution</h3>
-          <p class="text-gray-400">Tu socio de confianza para alquilar coche en Cancún y en toda la península de Yucatán.</p>
-          <div class="flex space-x-4 mt-4">
-            <a href="https://www.facebook.com/streetcarsolution" class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="https://www.instagram.com/streetcarsolution_rentcars/?igsh=M21nMWk3Z2ltdXpo&utm_source=qr#" class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://www.tiktok.com/@yoancremona" class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-            <a href="https://www.youtube.com/@StreetCarSolution" class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="Canal YouTube Street Car Solution"><i class="fab fa-youtube"></i></a>
-          </div>
-        </div>
-
-        <div>
-          <h3 class="text-xl font-bold mb-4">Enlaces útiles</h3>
-          <ul class="space-y-2">
-            <li><a href="/es/index.html" class="text-gray-400 hover:text-white">Inicio</a></li>
-            <li><a href="/es/vehicles.html" class="text-gray-400 hover:text-white">Nuestros Vehículos</a></li>
-            <li><a href="/es/services.html" class="text-gray-400 hover:text-white">Servicios</a></li>
-            <li><a href="/es/testimonials.html" class="text-gray-400 hover:text-white">Testimonios</a></li>
-            <li><a href="index.html#contact" class="text-gray-400 hover:text-white">Contacto</a></li>
+  <!-- Pied de page : les informations et les liens de l'ancien site, au style du nouveau -->
+  <footer class="foot">
+    <div class="foot-in">
+      <div class="foot-grid">
+        <div class="foot-brand" data-reveal>
+          <a class="foot-logo" href="./" aria-label="Street Car Solution, volver al inicio"><img src="../img/logo-360.webp" width="150" height="150" loading="lazy" alt="Logotipo de Street Car Solution"></a>
+          <p class="foot-pitch">Su socio de confianza para la renta de autos en Cancún y en toda la península de Yucatán.</p>
+          <ul class="foot-social" aria-label="Street Car Solution en redes sociales">
+            <li><a href="https://www.tiktok.com/@yoancremona" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.1 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.4-2.5 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.4 2.8-5.9 6.3-5.6v3.2c-1.6-.4-3.1.7-3.1 2.4 0 1.4 1.1 2.5 2.4 2.5 1.6 0 2.5-1.1 2.5-2.9V3z"/></svg></a></li>
+            <li><a href="https://www.facebook.com/streetcarsolution" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-7h2.4l.4-3H14V9.2c0-.9.3-1.4 1.5-1.4H17V5.1c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.3-3.8 3.8V11H8.6v3H11v7z"/></svg></a></li>
+            <li><a href="https://www.instagram.com/streetcarsolution_rentcars/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="ln" x="3.5" y="3.5" width="17" height="17" rx="5"/><circle class="ln" cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.2"/></svg></a></li>
+            <li><a href="https://www.youtube.com/@StreetCarSolution" target="_blank" rel="noopener noreferrer" aria-label="Canal de YouTube de Street Car Solution"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.8A27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15.2V8.8l5.4 3.2z" fill-rule="evenodd"/></svg></a></li>
           </ul>
         </div>
 
-        <div>
-          <h3 class="text-xl font-bold mb-4">Información</h3>
-          <ul class="space-y-2">
-            <li><a href="/es/terms.html" class="text-gray-400 hover:text-white">Términos y Condiciones</a></li>
-            <li><a href="/es/privacy.html" class="text-gray-400 hover:text-white">Política de Privacidad</a></li>
-            <li><a href="/es/faq.html" class="text-gray-400 hover:text-white">FAQ</a></li>
-            <li><a href="/blog.html?lang=es" class="text-gray-400 hover:text-white">Blog</a></li>
+        <nav class="foot-col" aria-labelledby="f-liens" data-reveal>
+          <h2 id="f-liens">Enlaces útiles</h2>
+          <ul>
+            <li><a href="./">Inicio</a></li>
+            <li><a href="./#flotte">Nuestros vehículos</a></li>
+            <li><a href="services.html">Servicios</a></li>
+            <li><a href="./#avis">Testimonios de clientes</a></li>
+            <li><a href="./#contact">Contacto</a></li>
+            <li><a href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer">Agencia</a></li>
+            <li><a href="./#reservation">Cotizar</a></li>
           </ul>
-        </div>
+        </nav>
 
-        <div>
-          <h3 class="text-xl font-bold mb-4">Newsletter</h3>
-          <p class="text-gray-400 mb-4">Suscríbete para recibir nuestras ofertas.</p>
-          <form data-newsletter data-lang="es" class="flex items-stretch gap-0">
-            <input type="email" placeholder="Tu correo" class="w-full px-4 py-3 rounded-l-lg text-gray-800" required />
-            <button type="submit" class="px-4 py-3 rounded-r-lg bg-mexican-orange hover:bg-mexican-red" aria-label="Suscribirse al boletín">
-              <i class="fas fa-paper-plane"></i>
-            </button>
+        <nav class="foot-col" aria-labelledby="f-infos" data-reveal>
+          <h2 id="f-infos">Información</h2>
+          <ul>
+            <li><a href="terms.html" aria-current="page">Términos y condiciones</a></li>
+            <li><a href="privacy.html">Política de privacidad</a></li>
+            <li><button type="button" class="scs-gerer" data-gerer-cookies>Administrar cookies</button></li>
+            <li><a href="/es/faq.html">FAQ</a></li>
+            <li><a href="/blog.html?lang=es">Blog</a></li>
+            <li><a href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer">Nuestras opiniones en Google</a></li>
+            <li><a href="https://www.tripadvisor.fr/Attraction_Review-g14977043-d34001470-Reviews-Street_Car_Solution-Benito_Juarez_Municipality_Yucatan_Peninsula.html" target="_blank" rel="noopener noreferrer">Nuestras opiniones en Tripadvisor</a></li>
+            <li><a href="https://www.petitfute.com/v37424-cancun/c1122-voyage-transports/c1083-location-de-vehicules/c1084-voiture/2181279-street-car-solution.html" target="_blank" rel="noopener noreferrer">Nuestras opiniones en Le Petit Futé</a></li>
+          </ul>
+        </nav>
+
+        <div class="foot-col foot-reach" data-reveal>
+          <h2>Contacto</h2>
+          <address class="foot-contact">
+            <a class="foot-line" href="https://wa.me/529841826316" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg><span><small>WhatsApp Yoan</small>+52 984 182 6316</span></a>
+            <a class="foot-line" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg><span><small>WhatsApp Lisa, asesora</small>+32 477 81 32 05</span></a>
+            <a class="foot-line" href="mailto:reservation@streetcarsolution.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 6 8-6"/></svg><span><small>Email</small>reservation@<wbr>streetcarsolution.com</span></a>
+            <a class="foot-line" href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.6"/></svg><span><small>Agencia · respuesta y entrega las 24 horas</small>Blvd. Luis Donaldo Colosio KM 13, Local 11, 77565 Cancún, Q.R., México</span></a>
+          </address>
+        </div>
+      </div>
+
+      <div class="foot-news" data-reveal>
+        <p class="nl-txt"><strong>Newsletter</strong> · Suscríbase para recibir nuestras ofertas especiales.</p>
+        <div class="foot-news-form">
+          <form class="nl-form" data-newsletter data-lang="es">
+            <input class="in" type="email" name="email" placeholder="Su correo" required autocomplete="email" aria-label="Su correo">
+            <button class="nl-send" type="submit" aria-label="Suscribirse al boletín"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.2 2.8L13 21z"/><path d="M21 3L10.2 13.3"/></svg></button>
           </form>
-          <p class="newsletter-msg mt-2 text-sm min-h-[1.25rem]"></p>
+          <p class="newsletter-msg" role="status"></p>
         </div>
+      </div>
 
-        <div class="col-span-full border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; 2026 Street Car Solution. Todos los derechos reservados.</p>
-        </div>
+      <!-- Une petite voiture roule sur la route quand on arrive en bas de page -->
+      <div class="foot-road" aria-hidden="true">
+        <svg class="foot-car" viewBox="-36 -20 108 40">
+          <defs><linearGradient id="foot-beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FDCB6E" stop-opacity=".8"/><stop offset="1" stop-color="#FDCB6E" stop-opacity="0"/></linearGradient></defs>
+          <g transform="rotate(90)">
+            <path d="M-9 -30 L-22 -68 L22 -68 L9 -30Z" fill="url(#foot-beam)"/>
+            <rect x="-15" y="-32" width="30" height="64" rx="11" fill="#fff"/>
+            <rect x="-19" y="-13" width="5" height="7" rx="2" fill="#fff"/><rect x="14" y="-13" width="5" height="7" rx="2" fill="#fff"/>
+            <path d="M-11 -13 Q0 -19 11 -13 L9 -3 H-9Z" fill="#0B2239"/>
+            <rect x="-10" y="-1" width="20" height="15" rx="3" fill="#DCEEF7"/>
+            <path d="M-9 16 H9 L10.5 23 Q0 26 -10.5 23Z" fill="#0B2239"/>
+            <rect x="-12" y="-32" width="7" height="4" rx="2" fill="#FDCB6E"/><rect x="5" y="-32" width="7" height="4" rx="2" fill="#FDCB6E"/>
+            <rect x="-12" y="28.5" width="7" height="3" rx="1.5" fill="#E63946"/><rect x="5" y="28.5" width="7" height="3" rx="1.5" fill="#E63946"/>
+          </g>
+        </svg>
+      </div>
+      <p class="foot-wm" aria-hidden="true"><b class="c-o">Street</b> <b class="c-b">Car</b> <b class="c-g">Solution</b></p>
+
+      <div class="foot-bottom">
+        <p>© 2026 Street Car Solution. Todos los derechos reservados.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script>
-    const burgerBtn=document.getElementById('mobileMenuBtn');
-    const mobileMenu=document.getElementById('mobileMenu');
-    if(burgerBtn&&mobileMenu){
-      const icon=burgerBtn.querySelector('i');
-      const closeMenu=()=>{mobileMenu.classList.add('hidden');document.body.classList.remove('overflow-hidden');burgerBtn.setAttribute('aria-expanded','false');if(icon){icon.classList.remove('fa-times');icon.classList.add('fa-bars');}};
-      const openMenu =()=>{mobileMenu.classList.remove('hidden');document.body.classList.add('overflow-hidden');burgerBtn.setAttribute('aria-expanded','true');if(icon){icon.classList.remove('fa-bars');icon.classList.add('fa-times');}};
-      burgerBtn.addEventListener('click',()=>{mobileMenu.classList.contains('hidden')?openMenu():closeMenu();});
-      document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
-      window.addEventListener('resize',()=>{if(window.innerWidth>=768)closeMenu();});
-    }
-    const langSel=document.querySelector('.language-selector');
-    const langDrop=document.querySelector('.language-dropdown');
-    const curSel=document.querySelector('.currency-selector');
-    const curDrop=document.querySelector('.currency-dropdown');
-    const isDesktop=window.matchMedia('(hover:hover) and (pointer:fine)');
-    function setupDropdown(trigger,panel){
-      if(!trigger||!panel)return;
-      panel.classList.add('hidden');
-      let t=null; const btn=trigger.querySelector('button');
-      const open =()=>{ if(t)clearTimeout(t); panel.classList.remove('hidden'); btn?.setAttribute('aria-expanded','true'); };
-      const close=()=>{ t=setTimeout(()=>{panel.classList.add('hidden'); btn?.setAttribute('aria-expanded','false');},120); };
-      const toggle=e=>{ e.stopPropagation(); const show=panel.classList.contains('hidden'); if(panel!==langDrop)langDrop?.classList.add('hidden'); if(panel!==curDrop)curDrop?.classList.add('hidden'); show?open():close(); };
-      if(isDesktop.matches){ trigger.addEventListener('mouseenter',open); trigger.addEventListener('mouseleave',close); panel.addEventListener('mouseenter',open); panel.addEventListener('mouseleave',close); btn?.addEventListener('focus',open); btn?.addEventListener('blur',close); }
-      else trigger.addEventListener('click',toggle);
-      panel.addEventListener('click',e=>e.stopPropagation());
-    }
-    setupDropdown(langSel,langDrop); setupDropdown(curSel,curDrop);
-    document.querySelectorAll('.currency-dropdown [data-currency]').forEach(a=>{
-      a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const map={EUR:'€ EUR',USD:'$ USD',CAD:'$ CAD',MXN:'$ MXN'};document.getElementById('currencyLabel').textContent=map[a.dataset.currency]||'$ MXN';curDrop?.classList.add('hidden');});
-    });
-    document.addEventListener('click',()=>{langDrop?.classList.add('hidden');curDrop?.classList.add('hidden');});
-    document.addEventListener('keydown',e=>{if(e.key==='Escape'){langDrop?.classList.add('hidden');curDrop?.classList.add('hidden');}});
-    window.addEventListener('resize',()=>{langDrop?.classList.add('hidden');curDrop?.classList.add('hidden');});
-  </script>
+  <!-- Julie, l'agent virtuel du site : toujours à portée de main -->
+  <button class="fab" id="fab" type="button" aria-label="Hacerle una pregunta a Julie, la agente virtual" aria-controls="julie" aria-expanded="false">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-7l-6 5v-5.300A4 4 0 0 1 6 17z"/><path d="M11.500 12.500h9"/></svg><i></i>
+  </button>
+  <div class="julie" id="julie" role="dialog" aria-label="Julie, agente virtual" hidden data-lenis-prevent>
+    <div class="chat-top julie-top">
+      <img src="../img/logo-360.webp" width="44" height="44" loading="lazy" alt="Logotipo de Street Car Solution">
+      <div><b>Julie</b><span><i></i>Agente virtual · 24 horas, los 7 días de la semana</span></div>
+      <button type="button" id="julie-x" aria-label="Cerrar el chat">×</button>
+    </div>
+    <div class="julie-log" id="julie-log" aria-live="polite"></div>
+    <form class="julie-form" id="julie-form">
+      <input id="julie-in" placeholder="Su pregunta…" autocomplete="off" aria-label="Su pregunta">
+      <button type="submit" aria-label="Enviar">→</button>
+    </form>
+  </div>
 
+  <script src="/assets/vendor/gsap/gsap-3.12.5.min.js"></script>
+  <script src="/assets/vendor/gsap/ScrollTrigger-3.12.5.min.js"></script>
+  <script src="/assets/vendor/lenis/lenis-1.1.14.min.js"></script>
+  <script src="../site.js?v=34"></script>
   <script defer src="/assets/js/newsletter.js"></script>
-<script defer src="/assets/js/consentement.js?v=1"></script>
+  <script defer src="../consentement.js?v=2"></script>
 </body>
 </html>
