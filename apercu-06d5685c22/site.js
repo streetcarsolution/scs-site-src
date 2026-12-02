@@ -874,6 +874,12 @@
   }
 
   /* ---------- 6. Avis ---------- */
+  /* La carte du Petit Futé monte, le guide se pose dessus, puis les trois notes arrivent l'une après l'autre */
+  if (document.querySelector('.trust')) {
+  gsap.from('.pf', { y: 70, opacity: 0, duration: 1, ease: 'power3.out', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.pf', start: 'top 86%' } });
+  gsap.from('.pf-book', { y: 70, rotation: -9, opacity: 0, duration: 1.1, delay: .3, ease: 'back.out(1.5)', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.pf', start: 'top 86%' } });
+  gsap.from('.score', { y: 50, opacity: 0, duration: .8, stagger: .12, ease: 'back.out(1.3)', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.scores', start: 'top 92%' } });
+  }
   if (document.querySelector('.quotes')) {
   gsap.from('.quote', { y: 90, opacity: 0, duration: 1, stagger: .14, ease: 'back.out(1.3)', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.quotes', start: 'top 84%' } });
   }

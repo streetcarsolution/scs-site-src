@@ -291,11 +291,38 @@ html:not(.anim) .road-wrap::before { content: ''; position: absolute; left: 22px
 /* ---------- 6. Avis ---------- */
 .reviews { max-width: 1200px; margin: 0 auto; padding: 84px var(--pad); }
 .quotes { display: grid; gap: 16px; margin-top: 34px; }
-.rating { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 14px; color: var(--soft); font-size: 16px; }
-.rating .stars { color: var(--sun); font-size: 20px; letter-spacing: 2px; }
-.rating a { color: inherit; text-decoration: underline; text-underline-offset: 4px; font-weight: 600; }
-.rating a:hover { color: #0d7fca; }
-.rating b { font-family: var(--display); font-weight: 700; font-size: 22px; color: #0B2239; }
+/* La recommandation du Petit Futé : une carte bleu nuit, le badge blanc aux lauriers, le guide qui dépasse de la carte */
+.trust { margin-top: 74px; }
+.pf { position: relative; display: grid; gap: 22px; padding: 0 20px 28px; border-radius: 32px; color: #fff; background: radial-gradient(90% 120% at 100% 0%, rgba(29, 161, 242, .5), transparent 60%), radial-gradient(70% 90% at 0% 100%, rgba(0, 184, 148, .24), transparent 65%), linear-gradient(160deg, #17446E, #0B2239); box-shadow: 0 34px 60px -38px rgba(11, 34, 57, .85); }
+.pf-book { position: relative; order: -1; justify-self: center; width: 136px; margin-top: -44px; border-radius: 4px 9px 9px 4px; overflow: hidden; transform: rotate(5deg); box-shadow: 0 26px 40px -16px rgba(3, 12, 24, .8), 0 2px 6px rgba(3, 12, 24, .35); transition: transform .7s var(--e); }
+.pf-book::after { content: ''; position: absolute; inset: 0 auto 0 0; width: 9%; background: linear-gradient(90deg, rgba(11, 34, 57, .22), rgba(255, 255, 255, .28) 45%, rgba(255, 255, 255, 0)); }
+.pf-book img { width: 100%; }
+.pf:hover .pf-book { transform: rotate(1.5deg) translateY(-8px) scale(1.03); }
+.pf-txt { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+.pf-badge { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; padding: 13px 18px 11px; border-radius: 26px; background: #fff; box-shadow: 0 20px 36px -20px rgba(3, 12, 24, .85); }
+.pf-who { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px 12px; }
+.pf-by { font-style: italic; font-weight: 800; font-size: 16px; letter-spacing: -.01em; color: #173F73; white-space: nowrap; }
+.pf-badge img { width: auto; height: 36px; }
+.pf-year { display: inline-flex; align-items: center; gap: 5px; color: #C99A2E; }
+.pf-year svg { flex: none; width: 25px; height: 51px; }
+.pf-year svg:last-child { transform: scaleX(-1); }
+.pf-year b { font-family: var(--display); font-weight: 700; font-size: 25px; line-height: 1; color: #E2001A; white-space: nowrap; }
+.pf h3 { font-size: clamp(27px, 3.3vw, 40px); line-height: 1.1; text-wrap: balance; }
+.pf-p { max-width: 33em; color: rgba(255, 255, 255, .84); font-size: 16px; }
+.pf .btn { margin-top: 2px; white-space: normal; text-align: center; text-wrap: balance; }
+/* Les notes : une tuile par plateforme, son logo au-dessus, les étoiles remplies à la hauteur de la note (--n) */
+.scores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.score { display: flex; flex-direction: column; align-items: center; gap: 5px; height: 100%; padding: 16px 6px 14px; border: 1px solid var(--line); border-radius: 22px; background: #fff; box-shadow: 0 22px 36px -30px rgba(11, 34, 57, .6); color: var(--soft); text-align: center; transition: transform .5s var(--e), box-shadow .5s var(--e), border-color .3s; }
+.score:hover { transform: translateY(-6px); border-color: rgba(29, 161, 242, .5); box-shadow: 0 32px 46px -28px rgba(11, 34, 57, .65); }
+.score-logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 30px; }
+.score-logo img { width: auto; max-width: 100%; object-fit: contain; }
+.lg-google { height: 25px; } .lg-trip { height: 21px; } .lg-pf { height: 29px; }
+.score-n { font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+.score-n b { margin-right: 2px; font-family: var(--display); font-weight: 700; font-size: 32px; line-height: 1; color: var(--night); }
+.score .stars { font-size: 15px; line-height: 1; letter-spacing: 1px; background: linear-gradient(90deg, #F5B01F calc(var(--n) * 20%), #D5DEE7 0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.score-c { font-size: 12.5px; line-height: 1.25; text-wrap: balance; }
+.score-c b { color: var(--night); }
+@media (max-width: 379px) { .pf .btn { padding: 13px 18px; font-size: 15px; } }
 .reviews-more { display: flex; justify-content: center; margin-top: 34px; }
 .reviews-more .btn { white-space: normal; text-align: center; }
 .quote { position: relative; display: flex; flex-direction: column; min-height: 230px; padding: 26px 26px 24px; border-radius: 32px; color: #fff; overflow: hidden; transition: transform .5s var(--e), box-shadow .5s var(--e); }
@@ -765,6 +792,17 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
   .hero .hero-cta .btn { flex: 0 0 auto; padding-left: 26px; padding-right: 26px; }
   .stats { grid-template-columns: repeat(3, 1fr); }
   .quotes { grid-template-columns: repeat(3, 1fr); }
+  .trust { margin-top: 78px; }
+  .pf { padding: 0 34px 36px; }
+  .pf-book { width: 160px; margin-top: -52px; }
+  .scores { gap: 16px; margin-top: 16px; }
+  .score { gap: 7px; padding: 24px 14px 22px; border-radius: 28px; }
+  .score-logo { height: 44px; }
+  .lg-google { height: 34px; } .lg-trip { height: 29px; } .lg-pf { height: 40px; }
+  .score-n { font-size: 15px; }
+  .score-n b { font-size: 44px; }
+  .score .stars { font-size: 19px; letter-spacing: 2px; }
+  .score-c { font-size: 15px; }
   .foot-news { justify-content: flex-end; gap: 12px 18px; }
   .nl-txt { text-align: right; }
   .foot-bottom { grid-template-columns: auto minmax(0, 1fr); gap: 8px 30px; padding-right: 84px; }
@@ -787,6 +825,13 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 }
 
 /* ---------- Ordinateur ---------- */
+/* Carte du Petit Futé : le texte à gauche et le guide à droite dès qu'il y a la place */
+@media (min-width: 760px) {
+  .pf { grid-template-columns: 1fr auto; align-items: center; gap: 30px; padding: 36px 40px 36px 36px; }
+  .pf-txt { align-items: flex-start; text-align: left; }
+  .pf-book { order: 0; width: 178px; margin: -64px 0 -20px; }
+}
+
 @media (min-width: 980px) {
   :root { --pad: 5vw; }
   body { font-size: 18px; }
@@ -840,6 +885,21 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
   .perks svg { width: 70px; height: 70px; padding: 16px; border-radius: 22px; }
 
   .reviews { padding: 130px var(--pad); }
+  .trust { margin-top: 96px; }
+  .pf { gap: 40px; padding: 44px 52px 44px 44px; border-radius: 40px; }
+  .pf-txt { gap: 20px; }
+  .pf-badge { flex-direction: row; gap: 16px; padding: 14px 24px 12px 22px; border-radius: 40px; }
+  .pf-who, .pf-year { flex: none; }
+  .pf-p { font-size: 18px; }
+  .pf-book { width: 206px; margin: -80px 0 -30px; }
+  .scores { gap: 24px; margin-top: 24px; }
+  .score { gap: 8px; padding: 32px 20px 28px; border-radius: 32px; }
+  .score-logo { height: 54px; }
+  .lg-google { height: 42px; } .lg-trip { height: 38px; } .lg-pf { height: 50px; }
+  .score-n { font-size: 17px; }
+  .score-n b { font-size: 56px; }
+  .score .stars { font-size: 23px; letter-spacing: 3px; }
+  .score-c { font-size: 16.5px; }
   .quotes { gap: 24px; margin-top: 50px; }
   .quote { min-height: 320px; padding: 34px; }
   .cta { padding-top: 130px; }
@@ -917,6 +977,15 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 
 /* ---------- Grand écran : le billet reste à côté du formulaire ---------- */
 @media (min-width: 1180px) {
+  .pf { padding: 50px 64px 50px 58px; }
+  .pf-badge { gap: 14px; padding: 13px 30px 11px 28px; border-radius: 48px; }
+  .pf-who { gap: 14px; }
+  .pf-by { font-size: 20px; }
+  .pf-badge img { height: 50px; }
+  .pf-year { gap: 6px; }
+  .pf-year svg { width: 32px; height: 65px; }
+  .pf-year b { font-size: 30px; }
+  .pf-book { width: 252px; margin: -88px 0 -34px; }
   .nav-links { display: flex; }
   .nav-links a { padding: 10px 14px; }
   .langs { display: flex; }
