@@ -1,3 +1,6 @@
+# Tous les robots peuvent lire tout le site : les moteurs de recherche (Google, Bing)
+# comme les assistants IA (ChatGPT, Claude, Perplexity, Gemini). C'est ce qui permet
+# au site d'être trouvé, puis cité dans leurs réponses.
 User-agent: *
 Allow: /
 
