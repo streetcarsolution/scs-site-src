@@ -37,7 +37,7 @@ ul { padding: 0; list-style: none; }
 main { overflow-x: clip; }
 h2 { font-family: var(--display); font-weight: 600; font-size: clamp(31px, 5.2vw, 62px); line-height: 1.06; letter-spacing: -.01em; text-wrap: balance; }
 /* Titre coupé à la virgule (<br>) : la partie en couleur forme son propre bloc, équilibré (pas de mot seul en bas) */
-h2 br + span { display: block; }
+h2 br + span { display: block; padding: .12em 0 .18em; margin: -.12em 0 -.18em; } /* marge peinte : le dégradé couvre aussi le bas des p, g, q (sinon rognés) */
 h3 { font-family: var(--display); font-weight: 600; }
 :focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 8px; }
 
@@ -156,7 +156,7 @@ h3 { font-family: var(--display); font-weight: 600; }
 .sticker { position: absolute; right: 12px; top: 0; z-index: 4; display: grid; place-content: center; justify-items: center; width: 88px; aspect-ratio: 1; border-radius: 50%; background: #fff; color: var(--night); box-shadow: 0 16px 30px -12px rgba(6, 40, 60, .55); text-align: center; line-height: 1; transform: rotate(9deg); animation: pop .8s cubic-bezier(.34, 1.56, .64, 1) calc(var(--t0) + 1.3s) backwards; }
 .sticker::before { content: ''; position: absolute; inset: 5px; border-radius: 50%; border: 2px dashed var(--blue); opacity: .55; animation: spin 26s linear infinite; }
 .sticker small { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--soft); }
-.sticker b { margin: 3px 0; font-family: var(--display); font-weight: 700; font-size: 25px; background: var(--grad-bg); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sticker b { margin: calc(3px - .15em) 0; padding: .15em 0; font-family: var(--display); font-weight: 700; font-size: 25px; background: var(--grad-bg); -webkit-background-clip: text; background-clip: text; color: transparent; }
 @keyframes pop { from { opacity: 0; transform: scale(.2) rotate(-40deg); } to { opacity: 1; transform: rotate(9deg); } }
 @keyframes spin { to { transform: rotate(360deg); } }
 
@@ -175,7 +175,7 @@ h3 { font-family: var(--display); font-weight: 600; }
 .mani-text { font-family: var(--display); font-weight: 500; font-size: clamp(27px, 4.7vw, 54px); line-height: 1.16; letter-spacing: -.01em; text-align: justify; text-align-last: center; }
 .stats { display: grid; gap: 14px; margin-top: 46px; }
 .stats > div { padding: 22px 24px; border-radius: 26px; background: var(--paper); border: 1px solid rgba(29, 161, 242, .16); }
-.stats strong { display: block; font-family: var(--display); font-weight: 700; font-size: clamp(46px, 7vw, 76px); line-height: 1; background: var(--grad-bg); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.stats strong { display: block; margin: -.12em 0; padding: .12em 0; font-family: var(--display); font-weight: 700; font-size: clamp(46px, 7vw, 76px); line-height: 1; background: var(--grad-bg); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .stats strong span { background: inherit; -webkit-background-clip: text; background-clip: text; }
 .stats > div > span { display: block; margin-top: 6px; color: var(--soft); font-weight: 500; }
 
@@ -264,14 +264,18 @@ html:not(.anim) .road-wrap::before { content: ''; position: absolute; left: 22px
 .why { padding: 84px var(--pad); background: var(--paper); }
 .why-head { max-width: 1160px; margin: 0 auto 40px; }
 .why-grid { display: grid; gap: 40px; max-width: 1160px; margin: 0 auto; }
-.chat { overflow: hidden; border-radius: 32px; background: #fff; box-shadow: 0 40px 70px -40px rgba(11, 34, 57, .5), 0 0 0 1px rgba(11, 34, 57, .05); }
+/* Carte de discussion en forme d'écran de téléphone (en hauteur), avec une barre de saisie dessinée en bas (simple décor) */
+.chat { position: relative; display: flex; flex-direction: column; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; margin: 0 auto; border-radius: 38px; background: #fff; box-shadow: 0 40px 70px -40px rgba(11, 34, 57, .5), 0 0 0 1px rgba(11, 34, 57, .05); }
+.chat > .chat-top { border-radius: 38px 38px 0 0; } /* coins arrondis portés par l'en-tête et le fond : la carte s'allonge si le texte le demande */
 .chat-top { display: flex; align-items: center; gap: 12px; padding: 16px 18px; background: var(--grad-bg); color: #fff; }
 .chat-top img { width: 44px; height: 44px; border-radius: 50%; background: #fff; }
 .chat-top b { display: block; font-family: var(--display); font-weight: 600; font-size: 18px; line-height: 1.2; }
 .chat-top span { display: flex; align-items: center; gap: 6px; font-size: 13px; opacity: .95; }
 .chat-top span i { width: 8px; height: 8px; border-radius: 50%; background: #B8FFD9; box-shadow: 0 0 0 0 rgba(184, 255, 217, .9); animation: pulse-g 2s ease-out infinite; }
 @keyframes pulse-g { to { box-shadow: 0 0 0 9px rgba(184, 255, 217, 0); } }
-.chat-body { display: flex; flex-direction: column; gap: 10px; padding: 20px 16px 18px; background: linear-gradient(180deg, #EAF6FB, #E9F8F3); }
+.chat-body { flex: 1 1 auto; display: flex; flex-direction: column; gap: 10px; padding: 20px 16px 16px; border-radius: 0 0 38px 38px; background: linear-gradient(180deg, #EAF6FB, #E9F8F3); }
+.chat-body::after { content: ''; flex: none; height: 46px; margin: auto 54px 0 0; border-radius: 999px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238696A0' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M8.5 14.5c1.8 2 5.2 2 7 0'/%3E%3Cpath d='M9 9.5h.01M15 9.5h.01' stroke-width='2.6'/%3E%3C/svg%3E") 13px 50% / 22px no-repeat; box-shadow: 0 6px 14px -10px rgba(11, 34, 57, .5); }
+.chat::after { content: ''; position: absolute; right: 16px; bottom: 16px; width: 46px; height: 46px; border-radius: 50%; background: #00A884 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='9' y='3' width='6' height='11' rx='3'/%3E%3Cpath d='M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21'/%3E%3C/svg%3E") 50% 50% / 22px no-repeat; box-shadow: 0 8px 16px -10px rgba(0, 110, 80, .8); }
 .msg { max-width: 84%; padding: 11px 15px; font-size: 15.5px; line-height: 1.4; box-shadow: 0 6px 14px -10px rgba(11, 34, 57, .5); }
 .msg.me { align-self: flex-end; border-radius: 20px 20px 5px 20px; background: #D5F7E6; transform-origin: 100% 100%; }
 .msg.them { align-self: flex-start; border-radius: 20px 20px 20px 5px; background: #fff; transform-origin: 0 100%; }
@@ -534,7 +538,7 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 .advisor:hover { background: rgba(255, 255, 255, .3); transform: translateY(-3px); }
 .advisor > i { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 50%; background: #fff; color: #00957a; font-family: var(--display); font-style: normal; font-weight: 700; font-size: 22px; }
 .advisor span { flex: 1 1 auto; min-width: 0; font-size: 13.5px; font-weight: 500; line-height: 1.35; }
-.advisor b { display: block; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; opacity: .92; }
+.advisor b { display: block; font-size: 19px; font-weight: 700; line-height: 1.25; letter-spacing: .12em; text-transform: uppercase; opacity: .92; }
 .advisor strong { display: block; font-family: var(--display); font-weight: 600; font-size: clamp(19px, 5.3vw, 24px); line-height: 1.2; white-space: nowrap; }
 @media (max-width: 399px) { .advisor em { display: none; } }
 .advisor em { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: #fff; color: var(--night); font-style: normal; font-weight: 700; }
@@ -823,8 +827,8 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 
   .why { padding: 130px var(--pad); }
   .why-head { margin-bottom: 64px; }
-  .why-grid { grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 80px; align-items: start; }
-  .chat { position: sticky; top: 120px; }
+  .why-grid { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 100px; align-items: start; }
+  .chat { position: sticky; top: max(96px, calc(50svh - 320px)); } /* téléphone centré dans la hauteur de l'écran pendant le défilement */
   .perks li { padding: 30px 0; gap: 26px; }
   .perks h3 { font-size: 28px; }
   .perks p { font-size: 18px; }
@@ -902,6 +906,9 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
   .fab { right: 24px; bottom: 24px; width: 66px; height: 66px; }
   .julie { right: 24px; bottom: 104px; }
 }
+
+/* Écran d'ordinateur peu haut : le téléphone garde la hauteur de son contenu pour rester entier à l'écran */
+@media (min-width: 980px) and (max-height: 759px) { .chat { aspect-ratio: auto; } }
 
 /* ---------- Grand écran : le billet reste à côté du formulaire ---------- */
 @media (min-width: 1180px) {
