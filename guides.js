@@ -99,20 +99,50 @@
     var liens = {};
     tous('a', barre).forEach(function (a) { liens[a.getAttribute('href').slice(1)] = a; });
     var vues = {};
+    var actif = null;
+    /* Sur téléphone, la barre défile toute seule pour garder la pastille allumée à l'écran */
+    var centrer = function (doux) {
+      if (!actif || barre.scrollWidth <= barre.clientWidth) return;
+      var a = liens[actif];
+      barre.scrollTo({ left: Math.max(0, a.offsetLeft - (barre.clientWidth - a.offsetWidth) / 2), behavior: doux && !calme ? 'smooth' : 'auto' });
+    };
     var guetteur = new IntersectionObserver(function (entrees) {
       entrees.forEach(function (en) { vues[en.target.id] = en.isIntersecting; });
-      var actif = null;
+      actif = null;
       tous('.faq-sec').forEach(function (s) { if (!actif && vues[s.id]) actif = s.id; });
       Object.keys(liens).forEach(function (id) {
         if (id === actif) liens[id].setAttribute('aria-current', 'true'); else liens[id].removeAttribute('aria-current');
       });
-      /* Sur téléphone, la barre défile toute seule pour garder la pastille allumée à l'écran */
-      if (actif && barre.scrollWidth > barre.clientWidth) {
-        var a = liens[actif];
-        barre.scrollTo({ left: Math.max(0, a.offsetLeft - (barre.clientWidth - a.offsetWidth) / 2), behavior: calme ? 'auto' : 'smooth' });
-      }
+      centrer(true);
     }, { rootMargin: '-35% 0px -55% 0px' });
     tous('.faq-sec').forEach(function (s) { guetteur.observe(s); });
+
+    /* Sur téléphone, les 6 sections sont d'abord toutes visibles sous la recherche. Dès qu'on les a
+       dépassées, elles deviennent la barre qui suit la lecture ; elles reprennent leur place en remontant.
+       La marge --reste garde la même hauteur dans la page, pour que le texte ne saute pas. */
+    var cadre = barre.parentNode;
+    var etroit = window.matchMedia('(max-width: 979px)');
+    var hauteur = 0, marge = 0, prevu = 0;
+    var mesurer = function () {
+      var etait = barre.classList.contains('is-barre');
+      barre.classList.remove('is-barre');
+      hauteur = barre.offsetHeight;
+      marge = parseFloat(window.getComputedStyle(barre).marginTop) || 0;
+      if (etait) barre.classList.add('is-barre');
+      barre.style.setProperty('--reste', Math.max(0, hauteur - 52) + 'px');
+    };
+    var suivre = function () {
+      prevu = 0;
+      var enBarre = etroit.matches && cadre.getBoundingClientRect().top + marge + hauteur < 0;
+      if (enBarre === barre.classList.contains('is-barre')) return;
+      barre.classList.toggle('is-barre', enBarre);
+      if (enBarre) centrer(false); else barre.scrollLeft = 0;
+    };
+    var demander = function () { if (!prevu) prevu = window.requestAnimationFrame(suivre); };
+    mesurer(); suivre();
+    window.addEventListener('scroll', demander, { passive: true });
+    window.addEventListener('resize', function () { mesurer(); demander(); });
+    window.addEventListener('load', function () { mesurer(); demander(); });
   }
 
   /* ---------- Blog : le filtre par thème ---------- */

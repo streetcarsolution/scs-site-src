@@ -24,10 +24,8 @@
 .faq-found { max-width: 1160px; margin: 14px auto 0; padding: 0 20px; color: var(--soft); font-size: 15px; font-weight: 700; }
 
 /* ---------- FAQ : les 6 sections (pastilles sur téléphone, colonne sur ordinateur) ---------- */
-.faq-wrap { display: grid; grid-template-columns: minmax(0, 1fr); max-width: 1160px; margin: 0 auto; }
-.faq-nav { position: sticky; top: 10px; z-index: 30; display: flex; gap: 4px; margin-top: 18px; padding: 6px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 999px; background: rgba(255, 255, 255, .94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 14px 40px -18px rgba(11, 34, 57, .5), 0 0 0 1px rgba(11, 34, 57, .06); transition: top .5s var(--e); }
-.faq-nav::-webkit-scrollbar { display: none; }
-.nav:not(.is-hidden) ~ main .faq-nav { top: 80px; }
+.faq-wrap { max-width: 1160px; margin: 0 auto; }
+.faq-nav { position: relative; z-index: 30; margin-top: 18px; background: rgba(255, 255, 255, .94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 14px 40px -18px rgba(11, 34, 57, .5), 0 0 0 1px rgba(11, 34, 57, .06); }
 .faq-nav p { display: none; }
 /* Une couleur par section (Sabrina, 14/12/2026) : elles suivent le dégradé de l'agence, du bleu à l'orange */
 [data-c="1"] { --c: #1DA1F2; --c-ink: #0b74bb; --c-bg: rgba(29, 161, 242, .14); }
@@ -36,14 +34,30 @@
 [data-c="4"] { --c: #6FBF5E; --c-ink: #3a822b; --c-bg: rgba(111, 191, 94, .18); }
 [data-c="5"] { --c: #F2A93B; --c-ink: #a86a00; --c-bg: rgba(242, 169, 59, .2); }
 [data-c="6"] { --c: #E67E22; --c-ink: #b85408; --c-bg: rgba(230, 126, 34, .16); }
-.faq-nav a { display: inline-flex; align-items: center; flex: none; gap: 7px; padding: 10px 14px 10px 11px; border-radius: 999px; color: var(--c-ink, var(--soft)); font-size: 14.500px; font-weight: 700; line-height: 1.15; white-space: nowrap; transition: background-color .25s, color .25s; }
+.faq-nav a { display: flex; align-items: center; gap: 7px; color: var(--c-ink, var(--soft)); font-size: 14.500px; font-weight: 700; line-height: 1.15; transition: background-color .25s, color .25s; }
 .faq-nav .ico { flex: none; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.200; stroke-linecap: round; stroke-linejoin: round; }
 .faq-nav small { display: none; }
 .faq-nav a:hover { background: var(--c-bg); }
 .faq-nav a[aria-current], .faq-nav a[aria-current]:hover { background: linear-gradient(140deg, #1DA1F2, #00B894); color: #fff; }
+/* Téléphone (Sabrina, 14/12/2026) : les 6 sections sont toutes visibles sous la recherche.
+   Une fois qu'on les a dépassées, guides.js en fait la barre qui suit la lecture (.is-barre) ;
+   la marge --reste garde alors la même place dans la page, pour que rien ne saute. */
+@media (max-width: 979px) {
+  .faq-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; padding: 8px; border-radius: 30px; }
+  .faq-nav a { min-height: 48px; padding: 7px 10px 7px 11px; border-radius: 22px; background: var(--c-bg); text-wrap: balance; }
+  .faq-nav.is-barre { position: sticky; top: 10px; display: flex; gap: 4px; height: 52px; margin-bottom: var(--reste, 0px); padding: 6px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; border-radius: 999px; transition: top .5s var(--e); animation: faq-barre .45s var(--e) both; }
+  .faq-nav.is-barre::-webkit-scrollbar { display: none; }
+  .nav:not(.is-hidden) ~ main .faq-nav.is-barre { top: 80px; }
+  .faq-nav.is-barre a { flex: none; min-height: 0; padding: 10px 14px 10px 11px; border-radius: 999px; background: none; white-space: nowrap; }
+  .faq-nav.is-barre a[aria-current] { background: linear-gradient(140deg, #1DA1F2, #00B894); }
+}
+@media (min-width: 620px) and (max-width: 979px) {
+  .faq-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@keyframes faq-barre { from { opacity: 0; transform: translateY(-18px); } }
 
 /* ---------- FAQ : une section, ses questions ---------- */
-.faq-doc { min-width: 0; }
+.faq-doc { display: flow-root; min-width: 0; }
 .faq-sec { margin-top: 38px; scroll-margin-top: 150px; }
 .faq-sec:first-child { margin-top: 28px; }
 .faq-sec[hidden] { display: none; }
@@ -55,10 +69,12 @@
 .faq-list { display: grid; gap: 10px; }
 
 .qa { border: 1.500px solid rgba(11, 34, 57, .1); border-radius: 24px; background: #fff; box-shadow: 0 30px 50px -40px rgba(11, 34, 57, .45); scroll-margin-top: 150px; transition: border-color .3s, box-shadow .3s; }
-.qa summary { display: flex; align-items: center; gap: 14px; padding: 15px 14px 15px 20px; border-radius: 24px; cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; }
+.qa summary { display: flex; align-items: center; gap: 10px; padding: 14px 12px 14px 18px; border-radius: 24px; cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; }
 .qa summary::-webkit-details-marker { display: none; }
-.qa h3 { flex: 1 1 auto; min-width: 0; font-size: 19px; line-height: 1.25; text-wrap: balance; }
-.qa summary i { position: relative; flex: none; width: 40px; height: 40px; border: 1.500px solid var(--c-bg, rgba(11, 34, 57, .18)); background: var(--c-bg, transparent); border-radius: 50%; transition: transform .5s var(--e), background-color .3s, border-color .3s; }
+/* Titres des questions (Sabrina, 14/12/2026) : les lignes se remplissent normalement, un mot composé (dois-je, a-t-il) ne se coupe pas */
+.qa h3 { flex: 1 1 auto; min-width: 0; font-size: clamp(17px, 4.800vw, 19px); line-height: 1.25; text-wrap: pretty; }
+.qa h3 .nb { white-space: nowrap; }
+.qa summary i { position: relative; flex: none; width: 38px; height: 38px; border: 1.500px solid var(--c-bg, rgba(11, 34, 57, .18)); background: var(--c-bg, transparent); border-radius: 50%; transition: transform .5s var(--e), background-color .3s, border-color .3s; }
 .qa summary i::before, .qa summary i::after { content: ''; position: absolute; left: 50%; top: 50%; width: 14px; height: 2.400px; margin: -1.200px 0 0 -7px; border-radius: 2px; background: var(--c-ink, var(--soft)); transition: transform .5s var(--e), background-color .3s; }
 .qa summary i::after { transform: rotate(90deg); }
 .qa summary:hover i { border-color: transparent; background: linear-gradient(140deg, #1DA1F2, #00B894); }
@@ -68,10 +84,17 @@
 .qa[open]:not(.is-closing) summary i::before, .qa[open]:not(.is-closing) summary i::after { background: #fff; }
 .qa[open]:not(.is-closing) summary i::after { transform: rotate(0deg); }
 .qa-a { overflow: hidden; }
-.qa-in { padding: 0 20px 20px; color: #24384c; }
+.qa-in { padding: 0 18px 18px; color: #24384c; }
 .qa-in p + p, .qa-in p + ul, .qa-in ul + p { margin-top: 10px; }
-.qa-in ul { display: grid; gap: 7px; padding: 14px 16px; border-radius: 18px; background: rgba(29, 161, 242, .07); }
-.qa-in li { position: relative; padding-left: 18px; }
+/* Réponses en texte justifié, comme les guides et les conditions (Sabrina, 14/12/2026) */
+.qa-in p, .qa-in li { text-align: justify; text-justify: inter-word; hyphens: manual; -webkit-hyphens: manual; }
+/* Sur téléphone la colonne est étroite : un mot long peut se couper en fin de ligne, sinon le texte justifié laisse de grands blancs */
+@media (max-width: 619px) {
+  .qa-in { font-size: 16.500px; }
+  .qa-in p, .qa-in li { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 6 3 3; -webkit-hyphenate-limit-before: 3; -webkit-hyphenate-limit-after: 3; }
+}
+.qa-in ul { display: grid; gap: 7px; padding: 13px 13px; border-radius: 18px; background: rgba(29, 161, 242, .07); }
+.qa-in li { position: relative; padding-left: 16px; }
 .qa-in li::before { content: ''; position: absolute; left: 1px; top: .64em; width: 6px; height: 6px; border-radius: 50%; background: var(--c, var(--blue)); }
 .qa-in a, .faq-doc .legal-note a { color: #0d7fca; text-decoration: underline; text-underline-offset: 3px; }
 .qa.is-cible { border-color: var(--sun); box-shadow: 0 0 0 4px rgba(253, 203, 110, .55), 0 30px 50px -34px rgba(0, 110, 150, .6); }
@@ -239,9 +262,12 @@
 /* ---------- Écrans moyens ---------- */
 @media (min-width: 620px) {
   .faq-search { height: 68px; margin-top: -34px; padding-left: 26px; }
-  .qa summary { padding: 18px 18px 18px 26px; }
+  .qa summary { gap: 14px; padding: 18px 18px 18px 26px; }
   .qa h3 { font-size: 21px; }
+  .qa summary i { width: 40px; height: 40px; }
   .qa-in { padding: 0 26px 24px; }
+  .qa-in ul { padding: 14px 16px; }
+  .qa-in li { padding-left: 18px; }
   .post-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
   .post-feat-txt { padding: 34px 34px 10px; }
   .spots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -269,9 +295,8 @@
 @media (min-width: 980px) {
   .g-head { padding-bottom: 92px; }
   .faq { padding-bottom: 100px; }
-  .faq-wrap { grid-template-columns: 270px minmax(0, 1fr); gap: 52px; align-items: start; margin-top: 34px; }
-  .faq-nav, .nav:not(.is-hidden) ~ main .faq-nav { top: 96px; }
-  .faq-nav { display: grid; gap: 3px; margin-top: 0; padding: 20px 14px; overflow: visible; border: 1.500px solid rgba(11, 34, 57, .1); border-radius: 28px; background: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+  .faq-wrap { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 52px; align-items: start; margin-top: 34px; }
+  .faq-nav { position: sticky; top: 96px; display: grid; gap: 3px; margin-top: 0; padding: 20px 14px; border: 1.500px solid rgba(11, 34, 57, .1); border-radius: 28px; background: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; transition: top .5s var(--e); }
   .faq-nav p { display: block; margin-bottom: 8px; padding: 0 12px; color: var(--soft); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
   .faq-nav a { gap: 10px; padding: 11px 12px; border-radius: 16px; white-space: normal; }
   .faq-nav small { display: grid; place-items: center; min-width: 26px; height: 22px; margin-left: auto; padding: 0 7px; border-radius: 999px; background: var(--c-bg, rgba(11, 34, 57, .07)); color: inherit; font-size: 12px; font-weight: 700; }
@@ -303,6 +328,6 @@
 
 /* ---------- Moins de mouvement, à la demande du visiteur ---------- */
 @media (prefers-reduced-motion: reduce) {
-  .g-mark, .faq-pop, .crumbs ol, .art-meta, .art-fig, .g-word, .g-word > div { animation: none; }
+  .g-mark, .faq-pop, .faq-nav.is-barre, .crumbs ol, .art-meta, .art-fig, .g-word, .g-word > div { animation: none; }
   .post, .post-feat, .post-img img, .post-feat-art img, .spot, .qa summary i { transition: none; }
 }
