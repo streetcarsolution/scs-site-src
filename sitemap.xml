@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://streetcarsolution.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://streetcarsolution.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://streetcarsolution.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://streetcarsolution.com/es/"/>
@@ -51,6 +51,7 @@
   </url>
   <url>
     <loc>https://streetcarsolution.com/faq.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://streetcarsolution.com/faq.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://streetcarsolution.com/en/faq.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://streetcarsolution.com/es/faq.html"/>
@@ -120,5 +121,26 @@
   </url>
   <url>
     <loc>https://streetcarsolution.com/blog.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://streetcarsolution.com/blog/louer-voiture-aeroport-cancun.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://streetcarsolution.com/blog/conduire-riviera-maya.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://streetcarsolution.com/blog/week-end-playa-del-carmen.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://streetcarsolution.com/blog/cenotes-en-voiture.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://streetcarsolution.com/blog/vacances-en-famille.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>

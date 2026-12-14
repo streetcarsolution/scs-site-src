@@ -1,1034 +1,974 @@
-<!DOCTYPE html>
-<html lang="fr" class="scroll-smooth">
+<!doctype html>
+<html lang="fr" data-racine="">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="robots" content="index, follow">
-  <title>FAQ – Street Car Solution</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ location de voiture à Cancún | Street Car Solution</title>
+  <meta name="description" content="Réservation, assurances, caution, paiement, zones autorisées, ferries et livraison : les réponses de Street Car Solution pour louer une voiture à Cancún.">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Tailwind config AVANT le CDN -->
-  <script>
-    tailwind = window.tailwind || {};
-    tailwind.config = {
-      theme: {
-        fontSize: {
-          sm: '0.95rem', base: '1.05rem', lg: '1.20rem', xl: '1.35rem',
-          '2xl': '1.65rem', '3xl': '2rem', '4xl': '2.5rem', '5xl': '3rem'
-        },
-        extend: {
-          colors: {
-            caribbean: { blue:'#1DA1F2', green:'#00B894', yellow:'#FDCB6E', orange:'#E17055' },
-            mexican:   { red:'#E63946', yellow:'#F1C40F', green:'#2ECC71', blue:'#3498DB', orange:'#E67E22' }
-          },
-          fontFamily: {
-            sans: ['Montserrat','system-ui','-apple-system','Segoe UI','Roboto','Helvetica','Arial','sans-serif'],
-            heading: ['"Fredoka One"','cursive']
-          }
-        }
-      }
-    };
-  </script>
-  
-  <!-- Icônes / drapeaux -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
-
-  <!-- SEO -->
+  <!-- Adresses définitives du site -->
   <link rel="canonical" href="https://streetcarsolution.com/faq.html">
   <link rel="alternate" hreflang="fr" href="https://streetcarsolution.com/faq.html">
   <link rel="alternate" hreflang="en" href="https://streetcarsolution.com/en/faq.html">
   <link rel="alternate" hreflang="es" href="https://streetcarsolution.com/es/faq.html">
   <link rel="alternate" hreflang="x-default" href="https://streetcarsolution.com/faq.html">
-  <meta name="description" content="Questions fréquentes sur Street Car Solution : réservation, dépôt de garantie, assurance, kilométrage, livraison/retour, amendes et assistance 24/7.">
-  <meta property="og:site_name" content="Street Car Solution">
+
+  <!-- Partage sur les réseaux (WhatsApp, Facebook, X…) -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="FAQ – Street Car Solution">
-  <meta property="og:description" content="Toutes les réponses à vos questions pour louer une voiture sereinement à Cancún et sur la Riviera Maya.">
-  <meta property="og:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
+  <meta property="og:site_name" content="Street Car Solution">
+  <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://streetcarsolution.com/faq.html">
+  <meta property="og:title" content="FAQ · Street Car Solution">
+  <meta property="og:description" content="Toutes les réponses pour louer une voiture à Cancún l&#x27;esprit tranquille.">
+  <meta property="og:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Location voiture par Yoan Crémona : une Renault Kwid et une berline blanche devant une pyramide maya, au coucher du soleil">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FAQ · Street Car Solution">
+  <meta name="twitter:description" content="Toutes les réponses pour louer une voiture à Cancún l&#x27;esprit tranquille.">
+  <meta name="twitter:image" content="https://streetcarsolution.com/assets/og-yoan-rectangle.jpg">
 
-  <!-- Favicons -->
-    <link rel="icon" href="/favicon.ico?v=3" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#1DA1F2">
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css?v=52">
+  <link rel="stylesheet" href="consentement.css?v=1">
+  <link rel="stylesheet" href="guides.css?v=3">
 
-  <!-- Styles FAQ -->
-  <style>
-    details summary { list-style: none; }
-    details summary::-webkit-details-marker { display: none; }
-    details[open] summary .chev { transform: rotate(180deg); }
-    .faq-card { transition: box-shadow .2s, transform .2s; }
-    .faq-card:hover { box-shadow: 0 10px 25px rgba(0,0,0,.08); transform: translateY(-1px); }
-  </style>
-
-  <!-- JSON-LD FAQPage (extrait) -->
+  <!-- Pour Google et les assistants IA : la page, reliée à l'agence -->
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"FAQPage",
-    "mainEntity":[
-      {"@type":"Question","name":"Comment réserver ?","acceptedAnswer":{"@type":"Answer","text":"Choisissez un véhicule, vos dates et validez la pré-réservation depuis le site. Nous confirmons ensuite par WhatsApp/email et, si nécessaire, un acompte peut être demandé."}},
-      {"@type":"Question","name":"Quel est le dépôt de garantie ?","acceptedAnswer":{"@type":"Answer","text":"Un dépôt (caution) est demandé au départ du véhicule. Son montant varie selon la catégorie; il est débloqué au retour après vérifications."}},
-      {"@type":"Question","name":"Le kilométrage est-il illimité ?","acceptedAnswer":{"@type":"Answer","text":"Oui, le kilométrage illimité est inclus sur toutes les catégories, sauf mention contraire dans l'offre."}},
-      {"@type":"Question","name":"Assistance en cas de panne ou d'accident ?","acceptedAnswer":{"@type":"Answer","text":"Assistance 24/7. Contactez-nous immédiatement; nous coordonnons le dépannage, le remplacement ou le remorquage selon les cas."}},
-      {"@type":"Question","name":"Puis-je ajouter un conducteur ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Un conducteur additionnel peut être ajouté gratuitement; d'autres conducteurs supplémentaires sont possibles avec un petit coût par conducteur."}},
-      {"@type":"Question","name":"Politique carburant","acceptedAnswer":{"@type":"Answer","text":"Plein à la prise, plein au retour. Des frais peuvent s'appliquer si le niveau de carburant est inférieur."}}
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "@id": "https://streetcarsolution.com/faq.html#faq",
+        "url": "https://streetcarsolution.com/faq.html",
+        "name": "FAQ location de voiture à Cancún | Street Car Solution",
+        "description": "Réservation, assurances, caution, paiement, zones autorisées, ferries et livraison : les réponses de Street Car Solution pour louer une voiture à Cancún.",
+        "inLanguage": "fr",
+        "dateModified": "2026-12-14",
+        "isPartOf": {
+          "@id": "https://streetcarsolution.com/#site"
+        },
+        "about": {
+          "@id": "https://streetcarsolution.com/#agence"
+        },
+        "publisher": {
+          "@id": "https://streetcarsolution.com/#agence"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Comment réserver ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Remplissez la demande de devis : deux minutes, gratuit et sans engagement. Un conseiller vous répond rapidement par WhatsApp pour confirmer les détails et vous attribuer votre véhicule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quels documents dois-je fournir ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le permis de conduire et le passeport de chaque conducteur, ainsi qu'une copie des billets de vol aller et retour. Les résidents mexicains présentent leur permis de conduire et leur carte INE."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ai-je besoin d'un permis de conduire international ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Quelle que soit votre nationalité, le permis international n'est pas obligatoire. En cas de doute, le site de votre consulat au Mexique vous le confirmera."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est l'âge minimum ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La location est possible à partir de 18 ans, avec un permis de conduire valide. Des frais jeune conducteur s'appliquent aux conducteurs de moins de 21 ans (25 ans pour certains modèles) ou dont le permis a moins de 2 ans."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Combien de jours au minimum ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La durée minimum de location est de 5 jours. Une location de 3 ou 4 jours est possible lorsque la livraison et le retour se font à Cancún, selon les disponibilités."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dans quelle langue est le contrat ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En espagnol, comme l'exige la loi mexicaine. Un conseiller vous le traduit si besoin au moment de la remise du véhicule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment ma réservation est-elle confirmée ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Par WhatsApp uniquement : c'est par ce canal que nous échangeons avec vous, du devis jusqu'au retour du véhicule. Un acompte peut être demandé pour confirmer la réservation. Une fois le message de confirmation de votre conseiller reçu, votre véhicule vous est réservé."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je modifier ou annuler ma réservation ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prévenez-nous au plus tôt : les modifications dépendent des disponibilités. Un acompte payé avant le jour de la livraison n'est pas remboursable. Seule exception : un cas de force majeure indépendant de vous (catastrophe naturelle, restriction gouvernementale, hospitalisation grave ou décès), sur présentation de justificatifs. Dans ce cas uniquement, nous établissons un avoir pour changer la date, ou un remboursement peut être effectué sous certaines conditions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quelles assurances sont incluses ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le prix inclut la responsabilité civile (RC / TPL), qui couvre les dommages causés aux tiers, et les frais médicaux des occupants. L'assurance collision (CDW) et l'assurance vol (TP) s'appliquent avec une franchise : vous payez les frais réels jusqu'à 10 % de la valeur du véhicule. Le bris de glace est couvert avec une franchise de 20 % de la facture de remplacement (pièces et main-d'œuvre)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Et si je ne suis pas responsable de l'accident ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Si vous n'êtes pas responsable de l'accident et qu'aucune exclusion ne s'applique, vous n'avez rien à payer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dans quels cas les assurances ne s'appliquent-elles pas ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les assurances ne s'appliquent pas, et tous les frais sont alors à votre charge, dans les cas suivants : conduite par une personne sans permis valide, ou non déclarée au contrat ; conduite en état d'ivresse ou sous l'effet de drogues non prescrites médicalement ; acte intentionnel, négligence grave ou rixe provoquée par le conducteur ; usage non autorisé du véhicule : course, apprentissage de la conduite, transport rémunéré, remorquage ; conduite hors des routes ou des zones autorisées, ou hors du Mexique. La liste complète figure au point 5 de nos conditions générales."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Y a-t-il une caution ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Une caution est demandée à la remise du véhicule. Elle est restituée après le retour, déduction faite des éventuels frais (carburant manquant, amendes, dommages, lavage, retard). Si ces frais dépassent le montant de la caution, la différence reste à votre charge."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quels moyens de paiement acceptez-vous ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les espèces, la carte bancaire (débit ou crédit), le virement bancaire et le lien de paiement. La carte de crédit n'est pas obligatoire. Des frais bancaires de 5 % s'ajoutent à tout paiement par carte ou par lien de paiement. Le paiement en espèces est sans frais. Nous ne demandons jamais de numéro de carte bancaire sur notre site."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "En quelle monnaie sont fixés les tarifs ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En pesos mexicains (MXN). Les devises étrangères sont acceptées au taux de l'agence, le jour de la prise en charge du véhicule. Les prix en euros affichés sur le site sont donnés à titre indicatif."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dois-je payer à l'avance ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le solde de la location se paie à la remise des clés. Un acompte peut être demandé pour confirmer la réservation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Et si mon véhicule vient d'une agence partenaire ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Selon les disponibilités et la destination, le véhicule peut appartenir à une agence partenaire et être livré par elle. Elle établit alors le contrat et l'état des lieux, et c'est elle qui garde la caution ; son nom figure sur le contrat. Street Car Solution reste votre interlocuteur pour la réservation, l'assistance et toute déclaration d'accident."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Le kilométrage est-il illimité ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, dans les États du Quintana Roo, du Yucatán et du Campeche."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je ajouter un conducteur ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Le deuxième conducteur est gratuit ; chaque conducteur supplémentaire coûte 7,50 € (150 pesos). Chaque conducteur présente son permis et son passeport, et doit être déclaré au contrat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Que faire en cas de panne ou d'accident ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Appelez-nous immédiatement, à toute heure : assistance téléphonique en français, intervention sur place (mécanicien ou changement de véhicule) et démarches avec les assurances mexicaines. L'assistance est gratuite. Le déplacement de notre équipe est facturé seulement lorsque le problème relève de votre responsabilité (batterie déchargée, feux laissés allumés, clés perdues), selon les tarifs de livraison du lieu."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Et en cas de contrôle de police ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Restez calme et courtois, et gardez avec vous votre permis de conduire original et le contrat de location. Avec l'option « Assistance contrôle de Police » (25 €), un numéro d'urgence 24/7 vous est communiqué pour tout contrôle de Police, afin de vous accompagner dans les situations compliquées sur toute la Riviera Maya et de vous permettre de poursuivre votre voyage en toute sérénité."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Les crevaisons sont-elles couvertes ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non, les crevaisons sont à la charge du locataire. Tous nos véhicules ont une roue de secours et le matériel pour la changer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dois-je rendre le véhicule lavé et avec le même niveau de carburant ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Le véhicule est rendu au même niveau de carburant qu'au départ : sinon, des frais de réapprovisionnement s'appliquent, et le surplus n'est pas remboursé. Il est aussi rendu lavé : sinon, des frais de lavage s'appliquent. L'option lavage (25 €) vous évite le passage au carwash."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qui paie les amendes et les péages ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les amendes, les péages et les infractions pendant la location sont à la charge du locataire."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Une photocopie de mon permis suffit-elle pour conduire ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Un policier peut exiger le document original : gardez votre permis de conduire avec vous pour éviter une amende ou des complications."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Les animaux sont-ils acceptés ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, les animaux sont les bienvenus. Nous vous demandons simplement de prendre soin du véhicule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Où puis-je aller avec le véhicule ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Partout dans le Quintana Roo, le Yucatán et le Campeche, sans frais. Le Chiapas est possible sur validation préalable, avec un supplément. Toutes les autres zones ne sont pas autorisées. Hors des zones autorisées, les assurances ne s'appliquent pas et tous les frais sont à votre charge."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je aller à Palenque, dans le Chiapas ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, à condition de nous prévenir avant : le Chiapas doit être validé au préalable, et un supplément est demandé."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je passer la frontière, vers le Belize ou le Guatemala ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Il est interdit de sortir le véhicule du Mexique : hors du pays, les assurances ne s'appliquent pas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je prendre le ferry pour Cozumel avec la voiture ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, vous pouvez vous rendre à Cozumel avec le véhicule par le ferry, et vous y restez couvert par les assurances. Les tarifs de la traversée dépendent de la compagnie."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je aller à Holbox avec la voiture ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Il n'y a pas de ferry pour les véhicules. Vous laissez la voiture dans l'un des parkings de Chiquilá, près de l'embarcadère, avant de monter à bord. Important : gardez votre clé avec vous."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je aller à Punta Allen ou dans la réserve de Sian Ka'an ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non. Ce sont des pistes, hors des routes autorisées : les assurances ne couvrent ni les dommages ni les accidents."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Y a-t-il des parkings près des ferries ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Les embarcadères de Chiquilá, de Cancún et de Playa del Carmen ont des parkings sécurisés, payants."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Suis-je en sécurité au Mexique ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La péninsule du Yucatán accueille des millions de vacanciers chaque année. Comme partout, quelques réflexes suffisent : ne rien laisser de visible dans la voiture, respecter les limitations et nous appeler au moindre doute, à toute heure."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je rouler le soir ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Les grands axes sont en général bien éclairés. Sur les petites routes, restez vigilant : piétons, cyclistes, animaux et véhicules peu visibles sont fréquents."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Y a-t-il beaucoup de vols de véhicules ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "À ce jour, nous n'avons pas connu un seul vol de véhicule. Ne laissez toutefois rien de visible dans l'habitacle : les effets personnels laissés dans le véhicule ne sont pas couverts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Le siège auto est-il obligatoire pour un enfant ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, le siège auto est obligatoire pour les enfants. Nous louons des sièges bébé et des réhausseurs (2,50 € par jour), installés par nos soins à la remise du véhicule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dans quel état sont les routes ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les axes principaux sont en bon état. Sur les routes secondaires et dans les villages, attention aux trous et aux « topes », les dos d'âne mexicains, parfois peu signalés."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quel temps fait-il dans le Quintana Roo et le Yucatán ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Beau, chaud et humide la plupart du temps. La saison des pluies va à peu près d'août à octobre ; de novembre à février, le temps est plus doux, puis les fortes chaleurs reviennent. Les pluies tropicales tombent fort pendant quelques minutes, puis le soleil revient et sèche vite les routes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Où récupérer et rendre le véhicule ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "À votre arrivée à l'aéroport de Cancún, un chauffeur vous accueille à la sortie du terminal et vous conduit à notre agence : pas d'attente une fois sur place. Nous livrons aussi à votre hôtel ou à l'adresse de votre choix. Les lieux de prise en charge et de retour sont convenus à la réservation : indiquez votre vol et votre lieu dans la demande de devis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Combien de temps dure la remise du véhicule ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Environ 20 minutes : signature du contrat, paiement et état des lieux. Le retour prend environ 10 minutes si tout est en ordre."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment se passe l'état des lieux ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nous faisons le tour du véhicule avec vous, au départ comme au retour. Signalez tout ce que vous voyez avant de partir : une anomalie non signalée au départ pourra être facturée."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je prendre ou rendre le véhicule la nuit ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Une prise en charge ou un retour entre 20 h et 9 h entraîne des frais supplémentaires."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mon vol est retardé ou annulé, que faire ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prévenez-nous au plus tôt par WhatsApp. Nous ajustons l'heure ou la date selon les disponibilités ; des frais supplémentaires peuvent s'appliquer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Que se passe-t-il si je rends le véhicule en retard ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prévenez-nous dès que possible. Une tolérance d'une heure peut s'appliquer selon les disponibilités ; au-delà, des frais supplémentaires s'appliquent selon la grille en vigueur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je rendre le véhicule plus tôt que prévu ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui, mais les jours non utilisés ne sont pas remboursés."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://streetcarsolution.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "FAQ",
+            "item": "https://streetcarsolution.com/faq.html"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://streetcarsolution.com/#site",
+        "url": "https://streetcarsolution.com/",
+        "name": "Street Car Solution"
+      },
+      {
+        "@type": "AutoRental",
+        "@id": "https://streetcarsolution.com/#agence",
+        "name": "Street Car Solution",
+        "url": "https://streetcarsolution.com/",
+        "logo": "https://streetcarsolution.com/assets/logo.png",
+        "telephone": "+52 984 182 6316",
+        "email": "reservation@streetcarsolution.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Blvd. Luis Donaldo Colosio KM 13, Local 11",
+          "postalCode": "77565",
+          "addressLocality": "Cancún",
+          "addressRegion": "Quintana Roo",
+          "addressCountry": "MX"
+        }
+      }
     ]
   }
   </script>
 </head>
-<body class="font-sans bg-gray-50 text-gray-800 overflow-x-hidden">
+<body class="page p-faq">
 
-  <!-- Barre langue/devise -->
-  <div class="fixed top-0 left-0 right-0 bg-mexican-red text-white py-2 px-4 flex justify-between items-center z-50">
-    <!-- Langues -->
-    <div class="language-selector relative">
-      <button class="flex items-center" aria-haspopup="true" aria-expanded="false">
-        <span class="fi fi-fr mr-2"></span>
-        Français
-        <i class="fas fa-chevron-down ml-2 text-xs"></i>
-      </button>
-      <div class="language-dropdown hidden absolute bg-white text-gray-800 mt-1 rounded shadow-lg z-50 w-40">
-        <a href="faq.html" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-fr mr-2"></span> Français
-        </a>
-        <a href="en/faq.html" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-us mr-2"></span> English
-        </a>
-        <a href="es/faq.html" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white flex items-center">
-          <span class="fi fi-mx mr-2"></span> Español
-        </a>
-      </div>
-    </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
 
-    <!-- Devise (visuel) -->
-    <div class="currency-selector relative">
-      <button id="currencyBtn" class="flex items-center" aria-haspopup="true" aria-expanded="false">
-        <span id="currencyLabel">€ EUR</span>
-        <i class="fas fa-chevron-down ml-2 text-xs"></i>
-      </button>
-      <div class="currency-dropdown hidden absolute bg-white text-gray-800 mt-1 rounded shadow-lg z-50 right-0 w-32">
-        <a href="#" data-currency="EUR" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">€ EUR</a>
-        <a href="#" data-currency="USD" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ USD</a>
-        <a href="#" data-currency="CAD" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ CAD</a>
-        <a href="#" data-currency="MXN" class="block px-4 py-2 hover:bg-caribbean-blue hover:text-white">$ MXN</a>
-      </div>
+  <header class="nav" id="nav">
+    <a class="brand" href="./" aria-label="Street Car Solution, retour à l'accueil">
+      <img id="nav-logo" src="img/logo-360.webp" width="46" height="46" alt="Logo Street Car Solution">
+      <span class="wm"><b class="c-o">Street</b> <b class="c-b">Car</b> <b class="c-g">Solution</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Menu principal">
+      <a href="./#flotte">Véhicules</a>
+      <a href="services.html">Services</a>
+      <a href="./#atouts">Pourquoi nous</a>
+      <a href="./#route">La route</a>
+      <a href="./#avis">Témoignages</a>
+      <a href="faq.html" aria-current="page">FAQ</a>
+      <a href="./#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <span class="langs" aria-label="Langues"><b aria-current="true">FR</b><a href="en/faq.html" hreflang="en" lang="en">EN</a><a href="es/faq.html" hreflang="es" lang="es">ES</a></span>
+      <a class="btn btn-orange" href="./#reservation">Devis</a>
+      <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
     </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <a href="./"><small>01</small>Accueil</a>
+    <a href="./#flotte"><small>02</small>Véhicules</a>
+    <a href="services.html"><small>03</small>Services</a>
+    <a href="./#avis"><small>04</small>Témoignages</a>
+    <a href="faq.html"><small>05</small>FAQ</a>
+    <a href="./#contact"><small>06</small>Contact</a>
+    <div class="menu-langs" role="group" aria-label="Langues"><b aria-current="true">FR</b><a href="en/faq.html" hreflang="en" lang="en">EN</a><a href="es/faq.html" hreflang="es" lang="es">ES</a></div>
   </div>
 
-  <!-- NAV -->
-  <nav class="bg-white shadow-md sticky top-10 z-40">
-    <div class="container mx-auto px-4 py-3">
-      <div class="flex items-center justify-between">
-        <a href="index.html" class="flex items-center">
-          <img src="/assets/logo-192.webp" width="64" height="64" alt="Street Car Solution Logo" class="h-16 mr-2">
-          <span class="text-2xl font-bold">
-            <span class="text-mexican-orange">Street</span>
-            <span class="text-caribbean-blue">Car</span>
-            <span class="text-mexican-green">Solution</span>
-          </span>
+  <main id="top">
+
+    <!-- En-tête de la FAQ -->
+    <section class="legal-head g-head faq-head">
+      <div class="hero-bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><b class="g-mark">?</b></div>
+      <div class="legal-head-in">
+        <p class="eyebrow"><i></i>Questions fréquentes</p>
+        <h1>Toutes les réponses, <em>avant de prendre la route</em></h1>
+        <p class="legal-sub">45 réponses courtes et claires sur la réservation, les assurances, la caution, les zones autorisées et la livraison de votre voiture à Cancún.</p>
+        <div class="faq-pop">
+          <p>Les plus demandées</p>
+          <ul><li><a href="#q-caution">La caution</a></li><li><a href="#q-assurances">Les assurances incluses</a></li><li><a href="#q-age">L'âge minimum</a></li><li><a href="#q-paiement">Les moyens de paiement</a></li><li><a href="#q-zones">Où puis-je aller&nbsp;?</a></li><li><a href="#q-lieux">À l'aéroport</a></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="faq">
+      <!-- La recherche : elle filtre les questions au fil de la frappe -->
+      <form class="faq-search" id="faq-search" role="search" aria-label="Chercher dans la FAQ">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></svg>
+        <input type="search" id="faq-q" placeholder="Un mot : caution, permis, Holbox…" autocomplete="off" enterkeyhint="search" aria-label="Chercher un mot dans la FAQ">
+        <button type="button" id="faq-x" aria-label="Effacer la recherche" hidden>×</button>
+      </form>
+      <p class="faq-found" id="faq-found" role="status" hidden></p>
+
+      <div class="faq-wrap">
+        <!-- Les 6 sections : une barre de pastilles sur téléphone, une colonne sur ordinateur -->
+        <nav class="faq-nav" id="faq-nav" aria-label="Sections de la FAQ">
+          <p>Sections</p>
+          <a href="#resa" data-c="1"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M6 8h20v18H6z"/><path pathLength="1" d="M6 13.500h20"/><path pathLength="1" d="M11 5v6"/><path pathLength="1" d="M21 5v6"/><path pathLength="1" d="M12 19.500l3 3 5-5.500"/></svg><span>Réservation</span><small>8</small></a>
+          <a href="#assurance" data-c="2"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M16 4l10 4v7c0 6.500-4.300 11.300-10 14C10.300 26.300 6 21.500 6 15V8z"/><path pathLength="1" d="M11.500 16l3.200 3.200 6-6.400"/></svg><span>Assurances et paiement</span><small>8</small></a>
+          <a href="#utilisation" data-c="3"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M4 19v-3.500l3-1 2.500-5h10l4 5 4.500 1.500v3z"/><path pathLength="1" d="M11.500 21a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0z"/><path pathLength="1" d="M25.500 21a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0z"/><path pathLength="1" d="M11.500 21h9"/></svg><span>Utilisation</span><small>9</small></a>
+          <a href="#ferry" data-c="4"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M4 20h24l-3 6H7z"/><path pathLength="1" d="M16 4v16"/><path pathLength="1" d="M16 6l8 11h-8z"/><path pathLength="1" d="M3 30c2-1.500 4-1.500 6 0s4 1.500 6 0 4-1.500 6 0 4 1.500 6 0"/></svg><span>Ferry et zones</span><small>7</small></a>
+          <a href="#securite" data-c="5"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M21.500 16a5.500 5.500 0 1 1-11 0 5.500 5.500 0 0 1 11 0z"/><path pathLength="1" d="M16 3.500v3.500"/><path pathLength="1" d="M16 25v3.500"/><path pathLength="1" d="M3.500 16H7"/><path pathLength="1" d="M25 16h3.500"/><path pathLength="1" d="M7.200 7.200l2.400 2.400"/><path pathLength="1" d="M22.400 22.400l2.400 2.400"/><path pathLength="1" d="M7.200 24.800l2.400-2.400"/><path pathLength="1" d="M22.400 9.600l2.400-2.400"/></svg><span>Sécurité et routes</span><small>6</small></a>
+          <a href="#logistique" data-c="6"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M16 29s9-8.300 9-15.500a9 9 0 1 0-18 0C7 20.700 16 29 16 29z"/><path pathLength="1" d="M19.500 13.500a3.500 3.500 0 1 1-7 0 3.500 3.500 0 0 1 7 0z"/></svg><span>Livraison et retour</span><small>7</small></a>
+        </nav>
+
+        <div class="faq-doc">
+          <section class="faq-sec" data-c="1" data-ancre="resa"><a class="ancre" name="resa" tabindex="-1" aria-hidden="true"></a aria-labelledby="resa-t">
+            <header class="faq-sec-head" data-reveal>
+              <svg class="draw" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M6 8h20v18H6z"/><path pathLength="1" d="M6 13.500h20"/><path pathLength="1" d="M11 5v6"/><path pathLength="1" d="M21 5v6"/><path pathLength="1" d="M12 19.500l3 3 5-5.500"/></svg>
+              <div><p class="faq-n">01 · 8 questions</p><h2 id="resa-t">Réservation</h2></div>
+            </header>
+            <div class="faq-list" data-reveal>
+            <details class="qa" id="q-reserver">
+              <summary><h3>Comment réserver&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Remplissez la <a href="./#reservation">demande de devis</a>&nbsp;: deux minutes, gratuit et sans engagement. Un conseiller vous répond rapidement par WhatsApp pour confirmer les détails et vous attribuer votre véhicule.</p></div></div>
+            </details>
+            <details class="qa" id="q-documents">
+              <summary><h3>Quels documents dois-je fournir&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Le permis de conduire et le passeport de chaque conducteur, ainsi qu'une copie des billets de vol aller et retour.</p><p>Les résidents mexicains présentent leur permis de conduire et leur carte INE.</p></div></div>
+            </details>
+            <details class="qa" id="q-permis-international">
+              <summary><h3>Ai-je besoin d'un permis de conduire international&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Non. Quelle que soit votre nationalité, le permis international n'est pas obligatoire. En cas de doute, le site de votre consulat au Mexique vous le confirmera.</p></div></div>
+            </details>
+            <details class="qa" id="q-age">
+              <summary><h3>Quel est l'âge minimum&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>La location est possible à partir de 18 ans, avec un permis de conduire valide.</p><p>Des frais jeune conducteur s'appliquent aux conducteurs de moins de 21 ans (25 ans pour certains modèles) ou dont le permis a moins de 2 ans.</p></div></div>
+            </details>
+            <details class="qa" id="q-duree">
+              <summary><h3>Combien de jours au minimum&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>La durée minimum de location est de 5 jours. Une location de 3 ou 4 jours est possible lorsque la livraison et le retour se font à Cancún, selon les disponibilités.</p></div></div>
+            </details>
+            <details class="qa" id="q-contrat">
+              <summary><h3>Dans quelle langue est le contrat&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>En espagnol, comme l'exige la loi mexicaine. Un conseiller vous le traduit si besoin au moment de la remise du véhicule.</p></div></div>
+            </details>
+            <details class="qa" id="q-confirmation">
+              <summary><h3>Comment ma réservation est-elle confirmée&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Par WhatsApp uniquement&nbsp;: c'est par ce canal que nous échangeons avec vous, du devis jusqu'au retour du véhicule. Un acompte peut être demandé pour confirmer la réservation.</p><p>Une fois le message de confirmation de votre conseiller reçu, votre véhicule vous est réservé.</p></div></div>
+            </details>
+            <details class="qa" id="q-annulation">
+              <summary><h3>Puis-je modifier ou annuler ma réservation&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Prévenez-nous au plus tôt&nbsp;: les modifications dépendent des disponibilités.</p><p>Un acompte payé avant le jour de la livraison n'est pas remboursable. Seule exception&nbsp;: un cas de force majeure indépendant de vous (catastrophe naturelle, restriction gouvernementale, hospitalisation grave ou décès), sur présentation de justificatifs. Dans ce cas uniquement, nous établissons un avoir pour changer la date, ou un remboursement peut être effectué sous certaines conditions.</p></div></div>
+            </details>
+            </div>
+          </section>
+          <section class="faq-sec" data-c="2" id="assurance" aria-labelledby="assurance-t">
+            <header class="faq-sec-head" data-reveal>
+              <svg class="draw" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M16 4l10 4v7c0 6.500-4.300 11.300-10 14C10.300 26.300 6 21.500 6 15V8z"/><path pathLength="1" d="M11.500 16l3.200 3.200 6-6.400"/></svg>
+              <div><p class="faq-n">02 · 8 questions</p><h2 id="assurance-t">Assurances et paiement</h2></div>
+            </header>
+            <div class="faq-list" data-reveal>
+            <details class="qa" id="q-assurances">
+              <summary><h3>Quelles assurances sont incluses&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Le prix inclut la responsabilité civile (RC / TPL), qui couvre les dommages causés aux tiers, et les frais médicaux des occupants.</p><p>L'assurance collision (CDW) et l'assurance vol (TP) s'appliquent avec une franchise&nbsp;: vous payez les frais réels jusqu'à 10&nbsp;% de la valeur du véhicule. Le bris de glace est couvert avec une franchise de 20&nbsp;% de la facture de remplacement (pièces et main-d'œuvre).</p></div></div>
+            </details>
+            <details class="qa" id="q-non-responsable">
+              <summary><h3>Et si je ne suis pas responsable de l'accident&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Si vous n'êtes pas responsable de l'accident et qu'aucune exclusion ne s'applique, vous n'avez rien à payer.</p></div></div>
+            </details>
+            <details class="qa" id="q-exclusions">
+              <summary><h3>Dans quels cas les assurances ne s'appliquent-elles pas&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Les assurances ne s'appliquent pas, et tous les frais sont alors à votre charge, dans les cas suivants&nbsp;:</p><ul><li>conduite par une personne sans permis valide, ou non déclarée au contrat&nbsp;;</li><li>conduite en état d'ivresse ou sous l'effet de drogues non prescrites médicalement&nbsp;;</li><li>acte intentionnel, négligence grave ou rixe provoquée par le conducteur&nbsp;;</li><li>usage non autorisé du véhicule&nbsp;: course, apprentissage de la conduite, transport rémunéré, remorquage&nbsp;;</li><li>conduite hors des routes ou des zones autorisées, ou hors du Mexique.</li></ul><p>La liste complète figure au point 5 de nos <a href="terms.html#s5">conditions générales</a>.</p></div></div>
+            </details>
+            <details class="qa" id="q-caution">
+              <summary><h3>Y a-t-il une caution&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui. Une caution est demandée à la remise du véhicule. Elle est restituée après le retour, déduction faite des éventuels frais (carburant manquant, amendes, dommages, lavage, retard).</p><p>Si ces frais dépassent le montant de la caution, la différence reste à votre charge.</p></div></div>
+            </details>
+            <details class="qa" id="q-paiement">
+              <summary><h3>Quels moyens de paiement acceptez-vous&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Les espèces, la carte bancaire (débit ou crédit), le virement bancaire et le lien de paiement. La carte de crédit n'est pas obligatoire.</p><p>Des frais bancaires de 5&nbsp;% s'ajoutent à tout paiement par carte ou par lien de paiement. Le paiement en espèces est sans frais.</p><p>Nous ne demandons jamais de numéro de carte bancaire sur notre site.</p></div></div>
+            </details>
+            <details class="qa" id="q-devises">
+              <summary><h3>En quelle monnaie sont fixés les tarifs&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>En pesos mexicains (MXN). Les devises étrangères sont acceptées au taux de l'agence, le jour de la prise en charge du véhicule. Les prix en euros affichés sur le site sont donnés à titre indicatif.</p></div></div>
+            </details>
+            <details class="qa" id="q-avance">
+              <summary><h3>Dois-je payer à l'avance&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Le solde de la location se paie à la remise des clés. Un acompte peut être demandé pour confirmer la réservation.</p></div></div>
+            </details>
+            <details class="qa" id="q-partenaire">
+              <summary><h3>Et si mon véhicule vient d'une agence partenaire&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Selon les disponibilités et la destination, le véhicule peut appartenir à une agence partenaire et être livré par elle. Elle établit alors le contrat et l'état des lieux, et c'est elle qui garde la caution&nbsp;; son nom figure sur le contrat.</p><p>Street Car Solution reste votre interlocuteur pour la réservation, l'assistance et toute déclaration d'accident.</p></div></div>
+            </details>
+            </div>
+          </section>
+          <section class="faq-sec" data-c="3" id="utilisation" aria-labelledby="utilisation-t">
+            <header class="faq-sec-head" data-reveal>
+              <svg class="draw" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M4 19v-3.500l3-1 2.500-5h10l4 5 4.500 1.500v3z"/><path pathLength="1" d="M11.500 21a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0z"/><path pathLength="1" d="M25.500 21a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0z"/><path pathLength="1" d="M11.500 21h9"/></svg>
+              <div><p class="faq-n">03 · 9 questions</p><h2 id="utilisation-t">Utilisation du véhicule</h2></div>
+            </header>
+            <div class="faq-list" data-reveal>
+            <details class="qa" id="q-kilometrage">
+              <summary><h3>Le kilométrage est-il illimité&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui, dans les États du Quintana Roo, du Yucatán et du Campeche.</p></div></div>
+            </details>
+            <details class="qa" id="q-conducteur">
+              <summary><h3>Puis-je ajouter un conducteur&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui. Le deuxième conducteur est gratuit&nbsp;; chaque conducteur supplémentaire coûte 7,50&nbsp;€ (150 pesos). Chaque conducteur présente son permis et son passeport, et doit être déclaré au contrat.</p></div></div>
+            </details>
+            <details class="qa" id="q-panne">
+              <summary><h3>Que faire en cas de panne ou d'accident&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Appelez-nous immédiatement, à toute heure&nbsp;: assistance téléphonique en français, intervention sur place (mécanicien ou changement de véhicule) et démarches avec les assurances mexicaines.</p><p>L'assistance est gratuite. Le déplacement de notre équipe est facturé seulement lorsque le problème relève de votre responsabilité (batterie déchargée, feux laissés allumés, clés perdues), selon les tarifs de livraison du lieu.</p></div></div>
+            </details>
+            <details class="qa" id="q-police">
+              <summary><h3>Et en cas de contrôle de police&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Restez calme et courtois, et gardez avec vous votre permis de conduire original et le contrat de location.</p><p>Avec l'option «&nbsp;Assistance contrôle de Police&nbsp;» (25&nbsp;€), un numéro d'urgence 24/7 vous est communiqué pour tout contrôle de Police, afin de vous accompagner dans les situations compliquées sur toute la Riviera Maya et de vous permettre de poursuivre votre voyage en toute sérénité.</p></div></div>
+            </details>
+            <details class="qa" id="q-crevaison">
+              <summary><h3>Les crevaisons sont-elles couvertes&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Non, les crevaisons sont à la charge du locataire. Tous nos véhicules ont une roue de secours et le matériel pour la changer.</p></div></div>
+            </details>
+            <details class="qa" id="q-carburant">
+              <summary><h3>Dois-je rendre le véhicule lavé et avec le même niveau de carburant&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui. Le véhicule est rendu au même niveau de carburant qu'au départ&nbsp;: sinon, des frais de réapprovisionnement s'appliquent, et le surplus n'est pas remboursé.</p><p>Il est aussi rendu lavé&nbsp;: sinon, des frais de lavage s'appliquent. L'option lavage (25&nbsp;€) vous évite le passage au carwash.</p></div></div>
+            </details>
+            <details class="qa" id="q-amendes">
+              <summary><h3>Qui paie les amendes et les péages&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Les amendes, les péages et les infractions pendant la location sont à la charge du locataire.</p></div></div>
+            </details>
+            <details class="qa" id="q-permis-original">
+              <summary><h3>Une photocopie de mon permis suffit-elle pour conduire&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Non. Un policier peut exiger le document original&nbsp;: gardez votre permis de conduire avec vous pour éviter une amende ou des complications.</p></div></div>
+            </details>
+            <details class="qa" id="q-animaux">
+              <summary><h3>Les animaux sont-ils acceptés&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui, les animaux sont les bienvenus. Nous vous demandons simplement de prendre soin du véhicule.</p></div></div>
+            </details>
+            </div>
+          </section>
+          <section class="faq-sec" data-c="4" id="ferry" aria-labelledby="ferry-t">
+            <header class="faq-sec-head" data-reveal>
+              <svg class="draw" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M4 20h24l-3 6H7z"/><path pathLength="1" d="M16 4v16"/><path pathLength="1" d="M16 6l8 11h-8z"/><path pathLength="1" d="M3 30c2-1.500 4-1.500 6 0s4 1.500 6 0 4-1.500 6 0 4 1.500 6 0"/></svg>
+              <div><p class="faq-n">04 · 7 questions</p><h2 id="ferry-t">Ferry, frontières et zones interdites</h2></div>
+            </header>
+            <div class="faq-list" data-reveal>
+            <details class="qa" id="q-zones">
+              <summary><h3>Où puis-je aller avec le véhicule&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Partout dans le Quintana Roo, le Yucatán et le Campeche, sans frais. Le Chiapas est possible sur validation préalable, avec un supplément. Toutes les autres zones ne sont pas autorisées.</p><p>Hors des zones autorisées, les assurances ne s'appliquent pas et tous les frais sont à votre charge.</p></div></div>
+            </details>
+            <details class="qa" id="q-chiapas">
+              <summary><h3>Puis-je aller à Palenque, dans le Chiapas&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui, à condition de nous prévenir avant&nbsp;: le Chiapas doit être validé au préalable, et un supplément est demandé.</p></div></div>
+            </details>
+            <details class="qa" id="q-frontiere">
+              <summary><h3>Puis-je passer la frontière, vers le Belize ou le Guatemala&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Non. Il est interdit de sortir le véhicule du Mexique&nbsp;: hors du pays, les assurances ne s'appliquent pas.</p></div></div>
+            </details>
+            <details class="qa" id="q-cozumel">
+              <summary><h3>Puis-je prendre le ferry pour Cozumel avec la voiture&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui, vous pouvez vous rendre à Cozumel avec le véhicule par le ferry, et vous y restez couvert par les assurances. Les tarifs de la traversée dépendent de la compagnie.</p></div></div>
+            </details>
+            <details class="qa" id="q-holbox">
+              <summary><h3>Puis-je aller à Holbox avec la voiture&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Il n'y a pas de ferry pour les véhicules. Vous laissez la voiture dans l'un des parkings de Chiquilá, près de l'embarcadère, avant de monter à bord.</p><p>Important&nbsp;: gardez votre clé avec vous.</p></div></div>
+            </details>
+            <details class="qa" id="q-punta-allen">
+              <summary><h3>Puis-je aller à Punta Allen ou dans la réserve de Sian Ka'an&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Non. Ce sont des pistes, hors des routes autorisées&nbsp;: les assurances ne couvrent ni les dommages ni les accidents.</p></div></div>
+            </details>
+            <details class="qa" id="q-parkings">
+              <summary><h3>Y a-t-il des parkings près des ferries&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui. Les embarcadères de Chiquilá, de Cancún et de Playa del Carmen ont des parkings sécurisés, payants.</p></div></div>
+            </details>
+            </div>
+          </section>
+          <section class="faq-sec" data-c="5" id="securite" aria-labelledby="securite-t">
+            <header class="faq-sec-head" data-reveal>
+              <svg class="draw" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M21.500 16a5.500 5.500 0 1 1-11 0 5.500 5.500 0 0 1 11 0z"/><path pathLength="1" d="M16 3.500v3.500"/><path pathLength="1" d="M16 25v3.500"/><path pathLength="1" d="M3.500 16H7"/><path pathLength="1" d="M25 16h3.500"/><path pathLength="1" d="M7.200 7.200l2.400 2.400"/><path pathLength="1" d="M22.400 22.400l2.400 2.400"/><path pathLength="1" d="M7.200 24.800l2.400-2.400"/><path pathLength="1" d="M22.400 9.600l2.400-2.400"/></svg>
+              <div><p class="faq-n">05 · 6 questions</p><h2 id="securite-t">Sécurité, routes et climat</h2></div>
+            </header>
+            <div class="faq-list" data-reveal>
+            <details class="qa" id="q-securite">
+              <summary><h3>Suis-je en sécurité au Mexique&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>La péninsule du Yucatán accueille des millions de vacanciers chaque année. Comme partout, quelques réflexes suffisent&nbsp;: ne rien laisser de visible dans la voiture, respecter les limitations et nous appeler au moindre doute, à toute heure.</p></div></div>
+            </details>
+            <details class="qa" id="q-soir">
+              <summary><h3>Puis-je rouler le soir&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui. Les grands axes sont en général bien éclairés. Sur les petites routes, restez vigilant&nbsp;: piétons, cyclistes, animaux et véhicules peu visibles sont fréquents.</p></div></div>
+            </details>
+            <details class="qa" id="q-vols">
+              <summary><h3>Y a-t-il beaucoup de vols de véhicules&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>À ce jour, nous n'avons pas connu un seul vol de véhicule. Ne laissez toutefois rien de visible dans l'habitacle&nbsp;: les effets personnels laissés dans le véhicule ne sont pas couverts.</p></div></div>
+            </details>
+            <details class="qa" id="q-siege-auto">
+              <summary><h3>Le siège auto est-il obligatoire pour un enfant&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui, le siège auto est obligatoire pour les enfants. Nous louons des sièges bébé et des réhausseurs (2,50&nbsp;€ par jour), installés par nos soins à la remise du véhicule.</p></div></div>
+            </details>
+            <details class="qa" id="q-routes">
+              <summary><h3>Dans quel état sont les routes&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Les axes principaux sont en bon état. Sur les routes secondaires et dans les villages, attention aux trous et aux «&nbsp;topes&nbsp;», les dos d'âne mexicains, parfois peu signalés.</p></div></div>
+            </details>
+            <details class="qa" id="q-climat">
+              <summary><h3>Quel temps fait-il dans le Quintana Roo et le Yucatán&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Beau, chaud et humide la plupart du temps. La saison des pluies va à peu près d'août à octobre&nbsp;; de novembre à février, le temps est plus doux, puis les fortes chaleurs reviennent.</p><p>Les pluies tropicales tombent fort pendant quelques minutes, puis le soleil revient et sèche vite les routes.</p></div></div>
+            </details>
+            </div>
+          </section>
+          <section class="faq-sec" data-c="6" id="logistique" aria-labelledby="logistique-t">
+            <header class="faq-sec-head" data-reveal>
+              <svg class="draw" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M16 29s9-8.300 9-15.500a9 9 0 1 0-18 0C7 20.700 16 29 16 29z"/><path pathLength="1" d="M19.500 13.500a3.500 3.500 0 1 1-7 0 3.500 3.500 0 0 1 7 0z"/></svg>
+              <div><p class="faq-n">06 · 7 questions</p><h2 id="logistique-t">Livraison et retour</h2></div>
+            </header>
+            <div class="faq-list" data-reveal>
+            <details class="qa" id="q-lieux">
+              <summary><h3>Où récupérer et rendre le véhicule&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>À votre arrivée à l'aéroport de Cancún, un chauffeur vous accueille à la sortie du terminal et vous conduit à notre agence&nbsp;: pas d'attente une fois sur place. Nous livrons aussi à votre hôtel ou à l'adresse de votre choix.</p><p>Les lieux de prise en charge et de retour sont convenus à la réservation&nbsp;: indiquez votre vol et votre lieu dans la demande de devis.</p></div></div>
+            </details>
+            <details class="qa" id="q-remise">
+              <summary><h3>Combien de temps dure la remise du véhicule&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Environ 20 minutes&nbsp;: signature du contrat, paiement et état des lieux. Le retour prend environ 10 minutes si tout est en ordre.</p></div></div>
+            </details>
+            <details class="qa" id="q-etat-des-lieux">
+              <summary><h3>Comment se passe l'état des lieux&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Nous faisons le tour du véhicule avec vous, au départ comme au retour. Signalez tout ce que vous voyez avant de partir&nbsp;: une anomalie non signalée au départ pourra être facturée.</p></div></div>
+            </details>
+            <details class="qa" id="q-nuit">
+              <summary><h3>Puis-je prendre ou rendre le véhicule la nuit&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui. Une prise en charge ou un retour entre 20&nbsp;h et 9&nbsp;h entraîne des frais supplémentaires.</p></div></div>
+            </details>
+            <details class="qa" id="q-vol-retarde">
+              <summary><h3>Mon vol est retardé ou annulé, que faire&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Prévenez-nous au plus tôt par WhatsApp. Nous ajustons l'heure ou la date selon les disponibilités&nbsp;; des frais supplémentaires peuvent s'appliquer.</p></div></div>
+            </details>
+            <details class="qa" id="q-retard">
+              <summary><h3>Que se passe-t-il si je rends le véhicule en retard&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Prévenez-nous dès que possible. Une tolérance d'une heure peut s'appliquer selon les disponibilités&nbsp;; au-delà, des frais supplémentaires s'appliquent selon la grille en vigueur.</p></div></div>
+            </details>
+            <details class="qa" id="q-retour-anticipe">
+              <summary><h3>Puis-je rendre le véhicule plus tôt que prévu&nbsp;?</h3><i aria-hidden="true"></i></summary>
+              <div class="qa-a"><div class="qa-in"><p>Oui, mais les jours non utilisés ne sont pas remboursés.</p></div></div>
+            </details>
+            </div>
+          </section>
+
+          <div class="faq-none" id="faq-none" hidden>
+            <h2>Pas de réponse à ce mot</h2>
+            <p>Essayez un autre mot, ou posez directement votre question : nous répondons à toute heure.</p>
+            <div class="hero-cta">
+              <button class="btn btn-orange" type="button" data-julie>Demander à Julie <span aria-hidden="true">→</span></button>
+              <a class="btn btn-night" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer">WhatsApp Lisa</a>
+            </div>
+          </div>
+
+          <p class="legal-note">Ces réponses résument nos <a href="terms.html">conditions générales de location</a>, qui font foi. Veuillez vérifier les mentions exactes figurant sur votre contrat au moment de la remise du véhicule.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="help" id="contact-rapide">
+      <div class="sec-head">
+        <p class="tag">On vous répond</p>
+        <h2>Une autre question&nbsp;?<br> <span class="grad">Parlons-en comme vous préférez</span></h2>
+      </div>
+      <div class="ways help-ways">
+        <article class="way w-blue" data-reveal>
+          <div class="way-top">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17v-4a11 11 0 0 1 22 0v4"/><rect x="3" y="16" width="6" height="9" rx="2.500"/><rect x="23" y="16" width="6" height="9" rx="2.500"/><path d="M26 25v1a4 4 0 0 1-4 4h-4"/></svg>
+            <div><h3>Agent virtuel</h3><p class="live"><i></i>En ligne 24 h/24, 7 j/7</p></div>
+          </div>
+          <p class="way-big">Julie répond à toutes vos questions, à toute heure.</p>
+          <div class="way-row"><button class="btn btn-white btn-sm" type="button" data-julie>Poser une question <span aria-hidden="true">→</span></button></div>
+        </article>
+
+        <article class="way w-green" data-reveal>
+          <div class="way-top">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4a12 12 0 0 0-10.300 18.100L4 28l6.100-1.600A12 12 0 1 0 16 4z"/><path d="M12 11.500c0 4.500 4 8.500 8.500 8.500l1.500-2.300-2.800-1.500-1.200 1.200c-1.500-.6-2.800-1.900-3.400-3.400l1.200-1.200L14.300 10z"/></svg>
+            <div><h3>WhatsApp</h3><p>Vos conseillers, en direct</p></div>
+          </div>
+          <a class="advisor" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer">
+            <i aria-hidden="true">L</i>
+            <span><b>Lisa</b><strong>+32 477 81 32 05</strong>Français · Español · English</span>
+            <em aria-hidden="true">→</em>
+          </a>
+        </article>
+
+        <article class="way w-night" data-reveal>
+          <div class="way-top">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="7" width="24" height="18" rx="4"/><path d="M5 9.500l11 8.500 11-8.500"/></svg>
+            <div><h3>Email</h3><p>Pour ceux qui préfèrent écrire</p></div>
+          </div>
+          <a class="way-big way-mail" href="mailto:reservation@streetcarsolution.com">reservation@streetcarsolution.com</a>
+          <div class="way-row">
+            <a class="btn btn-white btn-sm" href="mailto:reservation@streetcarsolution.com">Écrire un email</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vers le blog et les conditions -->
+    <section class="extras more">
+      <div class="sec-head">
+        <p class="tag">Pour aller plus loin</p>
+        <h2>Préparez la route, <span class="grad">à votre rythme</span></h2>
+      </div>
+      <div class="extra-grid">
+        <a class="extra x-green" href="blog.html" data-reveal>
+          <svg class="draw" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M16 8c-3-2-6.500-2.500-11-2v18c4.500-.500 8 0 11 2 3-2 6.500-2.500 11-2V6c-4.500-.500-8 0-11 2z"/><path pathLength="1" d="M16 8v18"/></svg>
+          <h3>Le blog</h3>
+          <p>Conseils de conduite, itinéraires, cénotes, vacances en famille : nos guides pour la route.</p>
+          <span>Lire les guides <i aria-hidden="true">→</i></span>
         </a>
-
-        <div class="hidden md:flex space-x-8">
-          <a href="index.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Accueil</a>
-          <a href="vehicles.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Nos Véhicules</a>
-          <a href="services.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Services</a>
-          <a href="testimonials.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Témoignages</a>
-          <a href="index.html#contact" class="text-gray-800 hover:text-caribbean-blue font-medium">Contact</a>
-        </div>
-
-        <!-- Burger -->
-        <button id="mobileMenuBtn" class="md:hidden text-gray-800" aria-label="Ouvrir le menu" aria-controls="mobileMenu" aria-expanded="false">
-          <i class="fas fa-bars text-2xl"></i>
-        </button>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Menu mobile (SÉPARÉ, caché en desktop) -->
-  <div id="mobileMenu" class="md:hidden hidden fixed top-32 inset-x-0 z-30 max-h-[calc(100vh-8rem)] overflow-y-auto bg-white shadow-md border-t">
-    <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
-      <a href="index.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Accueil</a>
-      <a href="vehicles.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Nos Véhicules</a>
-      <a href="services.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Services</a>
-      <a href="testimonials.html" class="text-gray-800 hover:text-caribbean-blue font-medium">Témoignages Clients</a>
-      <a href="index.html#contact" class="text-gray-800 hover:text-caribbean-blue font-medium">Contact</a>
-    </div>
-  </div>
-
-    <!-- Header -->
-    <header class="bg-gradient-to-r from-caribbean-blue to-caribbean-green text-white">
-      <div class="container mx-auto px-4 pt-16 pb-6 min-h-[160px] md:min-h-[200px] flex flex-col justify-center py-6">
-        <h1 class="text-3xl md:text-4xl font-bold">Foire aux Questions</h1>
-        <p class="mt-2 text-white/90">Toutes les réponses pour une location 100% sereine.</p>
-      </div>
-    </header>
-
-  <!-- Contenu -->
-  <section class="py-8">
-    <!-- Bande plein écran gris clair -->
-    <div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen bg-gray-200">
-      <div class="container mx-auto px-4">
-        <!-- On garde un main pour l’accessibilité, centré et limité en largeur -->
-        <main class="py-10 max-w-5xl mx-auto">
-  
-          
-
-    <!-- Filtres rapides -->
-    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 mb-8">
-      <a href="#resa" class="bg-white rounded-xl shadow px-4 py-3 hover:shadow-md">🗓️ Réservation</a>
-      <a href="#assurance" class="bg-white rounded-xl shadow px-4 py-3 hover:shadow-md">🛡️ Assurances & Paiements</a>
-      <a href="#utilisation" class="bg-white rounded-xl shadow px-4 py-3 hover:shadow-md">🚗 Utilisation du véhicule</a>
-      <a href="#ferry" class="bg-white rounded-xl shadow px-4 py-3 hover:shadow-md">🚢 Ferry, frontières, et zones interdites</a>
-      <a href="#securite" class="bg-white rounded-xl shadow px-4 py-3 hover:shadow-md">⚠️ Sécurité, états des routes, climat</a>
-      <a href="#logistique" class="bg-white rounded-xl shadow px-4 py-3 hover:shadow-md">📍 Livraison & Retour</a>
-    </div>
-
-    <!-- Bloc FAQ -->
-    <section id="resa" class="mb-10">
-      <h2 class="text-2xl font-bold text-caribbean-blue mb-4">Réservation</h2>
-
-      <div class="space-y-3">
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Comment réserver ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-            <li>Choisissez votre <a href="vehicles.html" class="text-caribbean-blue underline">véhicule</a> sur le site internet, puis complétez la <a href="index.html#reservation" class="text-caribbean-blue underline">pré-réservation</a>.</li>
-            <li>Nous vous contacterons rapidement par WhatsApp afin de finaliser les détails de réservation et vous attribuer votre véhicule.</li>
-            </ul>
-          </div>
-        </details>
-        
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Quels documents dois-je fournir pour réserver ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-            <li>Le permis de conduire et le passeport sont requis pour toute réservation, ainsi que les billets d'avion aller/retour.</li>
-            <li>Pour les résidents Mexicains, le permis de conduire  et la carte INE sont requis.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Ai-je besoin d’un permis de conduire international ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Peu importe votre nationalité, un permis international n'est pas obligatoire. Pour plus de renseignements, visitez le site officiel de votre consultat général au Mexique.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Quel est l'âge minimum pour pouvoir réserver ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-            <li>L'âge minimum est de 21 ans, ou de 25 ans pour certains modèles de véhicules. Le permis de conduire doit être valide depuis 2 ans au minimum.</li>
-            <li>* Location possible pour les jeunes conducteurs avec des frais supplémentaires. Contactez-nous pour plus de renseignements.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Combien de jours au minimum puis-je réserver ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Nous louons à partir de cinq jours au minimum. Exception faite si la livraison et la restitution du véhicule se font à Cancún, nous pouvons louer pour quatre ou trois jours, sous réserve de disponibilités.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Dans quelle langue est rédigé le contrat de location ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Tous les contrats de location sont rédigés en Espagnol, selon la loi Mexicaine. Ne vous inquiétez pas, l'un de nos conseillers vous le traduira si besoin.
-          </div>
-        </details>        
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Puis-je modifier ou annuler ma réservation ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Oui, contactez-nous dès que possible. Les modifications dépendent des disponibilités. Les conditions d’annulation sont précisées dans nos <a href="terms.html" class="text-caribbean-blue underline">Conditions Générales</a>.
-          </div>
-        </details>         
-      </div>
-    </section>
-  
-          
-    <section id="assurance" class="mb-10">
-      <h2 class="text-2xl font-bold text-caribbean-blue mb-4">Assurances & Paiements</h2>
-
-      <div class="space-y-3">
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Quelles assurances sont incluses ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-          <ul>
-            <li>L'assurance responsabilité civile RC et les frais médicaux des occupants sont inclus. Sont également incluses l'assurance colision CDW et l'assurance vol TP avec une franchise de 10% de la valeur du véhicule à la charge du locataire.</li> 
-            <li>Nous vous recommandons de souscrire à notre service "Assistance problème avec la Police 24/7" pour un voyage en toute tranquilité.</li>  
-          </ul>
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Quel est le montant de la caution ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Le montant de la caution est compris entre $3,000 Pesos et $7,000 Pesos selon la catégorie du véhicle. La caution est bloquée à la livraison du véhicule et sera libérée au retour après vérification du véhicule.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Dois-je payer ma réservation à l’avance ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Le paiement de la totalité de la location se fait sur place au moment de la signature du contrat et de la remise des clés du véhicule.
-          </div>
-        </details>
-          
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Quels moyens de paiement acceptez-vous ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-            <li>Nous acceptons les paiements en espèce ou par carte bancaire (Débit/Crédit). Les numéros de carte bancaire ne sont pas stockés sur notre site. Des frais bancaires de 5% s'ajoutent pour tout paiement par carte bancaire.</li>
-            <li>Les tarifs sont fixés en Pesos Mexicain, mais nous pouvons accepter les devises étrangères sur la base du Peso au taux de change du jour du paiement.</li>
-            </ul> 
-          </div>
-        </details>
+        <a class="extra x-night" href="terms.html" data-reveal>
+          <svg class="draw" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M8 4h11l6 6v18H8z"/><path pathLength="1" d="M19 4v6h6"/><path pathLength="1" d="M12 16h9"/><path pathLength="1" d="M12 21h9"/></svg>
+          <h3>Conditions générales</h3>
+          <p>Le texte complet : réservation, paiement, caution, assurances, retours et annulation.</p>
+          <span>Lire les conditions <i aria-hidden="true">→</i></span>
+        </a>
       </div>
     </section>
 
-          
-    <section id="utilisation" class="mb-10">
-      <h2 class="text-2xl font-bold text-caribbean-blue mb-4">Utilisation du véhicule</h2>
-
-      <div class="space-y-3">
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Le kilométrage est-il illimité ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Oui, le kilométrage est illimité dans les états du Quintana Roo, Yucatán et Campeche, afin que vous puissiez découvrir tous les magnifiques endroits qu'offrent ces régions.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Y a-t-il une roue de secours dans le véhicule ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Tous nos véhicules sont équipés d’une roue de secours et du matériel nécessaire au changement d’une roue.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Puis-je conduire avec une photocopie de mon permis ou dois-je avoir mon permis physique ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Une photocopie n’est pas un document officiel et un policier est en droit de vous demander un document officiel. Vous devez avoir votre permis de conduire avec vous pour éviter une amende ou des complications.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Est-ce que les plaques d'immatriculation de vos véhicules sont locales ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Oui, elles le sont toutes.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Conducteurs additionnels</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            2<sup>ème</sup> conducteur gratuit (autres conducteurs additionnels possibles avec un léger coût par conducteur supplémentaire).
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Puis-je prendre mon animal de compagnie dans le véhicule ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Chez Street Car Solution, les animaux sont nos amis. On vous demande bien sûr de prendre soin du véhicule.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Que faire en cas de panne, d’accident ou d’amende ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-            <li>Contactez-nous immédiatement 24/7. Nous vous assisterons (dépannage, constat, conseils).</li>
-            <li>Souscrivez au service « Assistance Police 24/7 » qui vous met en relation directe avec notre équipe 24/7 en cas de contrôle compliqué avec les forces de l'ordre.</li>
-            </ul>
-          </div>
-        </details>
+    <section class="band">
+      <h2 data-reveal>Prêt à prendre la route&nbsp;?</h2>
+      <p data-reveal>Deux minutes pour demander votre devis, gratuit et sans engagement.</p>
+      <div class="hero-cta" data-reveal>
+        <a class="btn btn-white btn-lg" href="./#reservation">Devis</a>
+        <a class="btn btn-night btn-lg" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </section>
-          
-
-     <section id="ferry" class="mb-10">
-      <h2 class="text-2xl font-bold text-caribbean-blue mb-4">Ferry, frontières, et zones interdites</h2>
-
-      <div class="space-y-3">
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Parking et ferry</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Tous les ports avec ferry à Chiquila, à Cancún et à Playa del Carmen ont des parkings sécurisés. Les parkings sont payants.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Cozumel: Puis-je prendre le ferry avec le véhicule pour me rendre à Cozumel ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Oui, vous pouvez vous rendre à Cozumel avec le véhicule par le ferry. Les tarifs peuvent varier selon la compagnie.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Holbox: Puis-je aller sur l'île d'Holbox avec le véhicule ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-            <li>Il n'y a pas de ferry pour les véhicules, vous devez donc stationner votre véhicule à Chiquila dans l'un des parkings proches du ferry avant d'embarquer. Le tarif est de $100 Pesos par jour.</li>
-            <li>Important: Gardez votre clef avec vous !</li>
-            </ul> 
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Chiapas: Puis-je me rendre à Palenque dans le Chiapas ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Oui, mais vous devez absolument nous avertir, et un supplément sera appliqué. Contactez-nous pour plus de renseignements.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Puis-je passer la frontière Mexicaine et aller au Belize ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Non, il est interdit de sortir de territoire Mexicain avec le véhicule, et les assurances ne couvrent pas.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Punta Allen - Sian Ka'an: Puis-je aller à Punta Allen et/où Sian Ka'an avec le véhicule ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Non, vous ne pouvez pas y aller car les assurances ne couvrent pas les dommages ou accidents sur les sentiers battus.
-          </div>
-        </details>        
-      </div>
-    </section>    
-          
-    <section id="securite" class="mb-10">
-      <h2 class="text-2xl font-bold text-caribbean-blue mb-4">Sécurité, états des routes, climat</h2>
-
-      <div class="space-y-3">
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Suis-je en sécurité au Mexique ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-          <ul>
-            <li>Oui, tout à fait !</li> 
-            <li>La péninsule du Yucatan accueille des millions de vacanciers chaque année, sans compter le nombre d’Américains, Canadiens ou d’Européens qui viennent s’installer ici. Les Mexicains sont très accueillants.</li>  
-          </ul>
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Puis-je rouler le soir ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Bien sûr, une grande partie des routes est éclairée.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Y a-t-il beaucoup de vol de véhicules ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Jusqu’à ce jour, nous n’avons pas connu un seul vol de véhicule.
-          </div>
-        </details>
-          
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Le siège auto est-il obligatoire pour un enfant ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            La loi Mexicaine stipule que le siège auto est obligatoire pour les mineurs de moins de douze ans. En réalité, il y a une très grande tolérance pour les Mexicains, mais en revanche, il est fortement conseillé aux touristes d’opter pour le siège auto avec un enfant de moins de quatre ans. 
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Dans quel état sont les routes ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Les axes principaux sont en bon état. Certaines routes ou rues sont en mauvais état. Attention aux trous et aux dos d’âne !
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Quel climat fait-il dans le Quintana Roo/Yucatan ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-            <li>Beau, chaud et humide la majorité du temps. La saison des pluies intervient plus ou moins entre les mois d'août et d'octobre. La période entre novembre et février est plus douce, puis les fortes chaleurs reviennent assez vite jusqu’au mois d’août.</li>
-            <li>Les pluies tropicales tombent fortement pendant quelques minutes, puis le soleil revient et sèche les routes assez rapidement également. Il est rare de connaître plusieurs heures de pluie d’affilée, mais cela peut arriver occasionnellement.</li>
-            </ul> 
-          </div>
-        </details>
-      </div>
-    </section>
-
-          
-    <section id="logistique" class="mb-10">
-      <h2 class="text-2xl font-bold text-caribbean-blue mb-4">Livraison & Retour</h2>
-
-      <div class="space-y-3">
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Comment puis-je être sûr que j'aurai un véhicule à mon arrivée ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Une fois que vous avez reçu le message de confirmation de réservation de l'un de nos conseillers, vous êtes sûr que votre véhicule vous sera remis à votre arrivée.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Où puis-je récupérer et rendre le véhicule ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            À l'aéroport, à l'hôtel ou à un point défini avec vous à Cancún et sur la Riviera Maya. Merci d'indiquer votre vol/lieu à la réservation pour une remise fluide.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Combien de temps faut-il pour récupérer et rendre le véhicule ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-              <li>Le processus de remise du véhicule dure environ 20 minutes. Il inclut la signature du contrat, le paiement et la vérification de l'état du véhicule.</li>
-              <li>La restitution du véhicule prend environ 10 minutes si tout est en ordre.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Retard au retour : comment ça se passe ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Prévenez-nous au plus tôt. Une tolérance de 1 heure peut s'appliquer selon les disponibilités; au-delà, des frais supplémentaires journaliers seront facturés.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Politique carburant</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            Carburant reçu = Carburant au retour. Si le niveau est inférieur, le complément de carburant et des frais de service s’appliqueront.
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Que faire en cas de retard de mon vol ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-              <li>Nous comprenons que des retards de vol peuvent arriver. Si votre vol retour est retardé ou annulé, merci de nous contacter au plus tôt pour nous en informer.</li>
-              <li>En cas de retard prolongé, nous pouvons ajuster l'heure de restitution, selon les disponibilités. Des frais supplémentaires peuvent s'appliquer.</li>
-              <li>En cas d'annulation de vol, nous pouvons ajuster la date de votre réservation, selon les disponibilités. Des frais journaliers supplémentaires seront facturés selon les tarifs en vigueur.</li>
-              <li>La communication est la clé pour éviter tout frais inattendu.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details class="bg-white rounded-xl p-5 faq-card">
-          <summary class="flex items-center justify-between cursor-pointer">
-            <span class="font-semibold">Puis-je rendre le véhicule avant la date convenue ?</span>
-            <i class="chev fas fa-chevron-down transition-transform"></i>
-          </summary>
-          <div class="mt-3 text-gray-700">
-            <ul>
-              <li>Oui, vous pouvez rendre le véhicule plus tôt. Aucun remboursement ne sera effectué pour les jours non utilisés du contrat, sauf pour des raisons graves.</li>
-              <li>Contactez-nous, nous sommes là pour vous aider !</li>
-            </ul>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- Lien Contact + Lien Blog -->
-    <section class="my-8">
-      <div class="container mx-auto px-4">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          
-          <!-- Carte CONTACT -->
-          <a href="index.html#contact"
-            class="group block h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-caribbean-blue/40 rounded-2xl">
-            <div class="bg-white rounded-2xl border-2 border-caribbean-blue shadow p-4 md:p-5 transition-all ring-1 ring-black/5 hover:shadow-lg hover:-translate-y-0.5">
-              <div class="rounded-xl border border-gray-200 p-5 md:p-6">
-                <h3 class="text-lg md:text-xl font-semibold text-gray-900 mb-1">Une autre question&nbsp;?</h3>
-                <p class="text-gray-600">
-                  <span class="text-lg md:text-xl font-semibold text-caribbean-blue group-hover:underline">Contactez-nous</span>
-                </p>
-              </div>
-            </div>
-          </a>
-
-          <!-- Carte BLOG -->
-          <a href="blog.html"
-            class="group block h-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-caribbean-blue/40 rounded-2xl">
-            <div class="rounded-2xl shadow text-white p-6 md:p-8 bg-gradient-to-r from-caribbean-blue to-caribbean-green
-                        transition-all hover:shadow-xl hover:-translate-y-0.5">
-              <h3 class="text-4xl font-bold mb-2">Blog</h3>
-              <p class="text-white/90">Conseils, itinéraires, et infos&nbsp;pratiques</p>
-            </div>
-          </a>
-
-        </div>
-      </div>
-    </section>  
   </main>
-  </div>
-</div>
-</section>
 
-  <!-- Footer -->
-    <footer class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen bg-gray-900 text-white">
-      <div class="container mx-auto px-4 py-12">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Street Car Solution</h3>
-                    <p class="text-gray-400">Votre partenaire de confiance pour la location de voiture à Cancún et dans toute la Péninsule du Yucatán.</p>
-                    <div class="flex space-x-4 mt-4">
-                      
-          <!-- Facebook -->
-          <a href="https://www.facebook.com/streetcarsolution" 
-             class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <i class="fab fa-facebook-f"></i>
-          </a>
-          
-          <!-- Instagram -->
-          <a href="https://www.instagram.com/streetcarsolution_rentcars/?igsh=M21nMWk3Z2ltdXpo&utm_source=qr#" 
-             class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-            <i class="fab fa-instagram"></i>
-          </a>
-          
-          <!-- TikTok -->
-          <a href="https://www.tiktok.com/@yoancremona" 
-             class="text-gray-400 hover:text-white" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-            <i class="fab fa-tiktok"></i>
-          </a>
-
-          <!-- YouTube -->
-          <a href="https://www.youtube.com/@StreetCarSolution"
-             class="text-gray-400 hover:text-white"
-             target="_blank" rel="noopener noreferrer"
-             aria-label="Chaîne YouTube Street Car Solution">
-            <i class="fab fa-youtube"></i>
-          </a>
-                    </div>
-                </div>
-                
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Liens Utiles</h3>
-                    <ul class="space-y-2">
-                        <li><a href="index.html" class="text-gray-400 hover:text-white">Accueil</a></li>
-                        <li><a href="vehicles.html" class="text-gray-400 hover:text-white">Nos Véhicules</a></li>
-                        <li><a href="services.html" class="text-gray-400 hover:text-white">Services</a></li>
-                        <li><a href="testimonials.html" class="text-gray-400 hover:text-white">Témoignages clients</a></li>
-                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white">Contact</a></li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Informations</h3>
-                    <ul class="space-y-2">
-                        <li><a href="terms.html" class="text-gray-400 hover:text-white">Conditions Générales</a></li>
-                        <li><a href="privacy.html" class="text-gray-400 hover:text-white">Politique de Confidentialité</a></li>
-                        <li><a href="faq.html" class="text-gray-400 hover:text-white">FAQ</a></li>
-                        <li><a href="blog.html" class="text-gray-400 hover:text-white">Blog</a></li>
-                    </ul>
-                </div>
-                
-                <div>
-                  <h3 class="text-xl font-bold mb-4">Newsletter</h3>
-                  <p class="text-gray-400 mb-4">
-                    Abonnez-vous pour recevoir nos offres spéciales.
-                  </p>
-
-                  <!-- UN SEUL form newsletter -->
-                  <form data-newsletter data-lang="fr" class="flex items-stretch gap-0">
-                    <input
-                      type="email"
-                      placeholder="Votre email"
-                      class="w-full px-4 py-3 rounded-l-lg text-gray-800"
-                      required
-                    />
-                    <button
-                      type="submit"
-                      class="px-4 py-3 rounded-r-lg bg-mexican-orange hover:bg-mexican-red"
-                      aria-label="S’inscrire à la newsletter"
-                    >
-                      <i class="fas fa-paper-plane"></i>
-                    </button>
-                  </form>
-
-                  <!-- Message (un seul) — laissé vide au départ -->
-                  <p class="newsletter-msg mt-2 text-sm min-h-[1.25rem]"></p>
-                </div>
-
-                <!-- Keep this OUTSIDE the grid to center across the full width -->
-            <div class="col-span-full border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-              <p>&copy; 2026 Street Car Solution. Tous droits réservés.</p>
-            </div>
+  <!-- Pied de page : le même que sur les autres pages du site -->
+  <footer class="foot">
+    <div class="foot-in">
+      <div class="foot-grid">
+        <div class="foot-brand" data-reveal>
+          <a class="foot-logo" href="./" aria-label="Street Car Solution, retour à l'accueil"><img src="img/logo-360.webp" width="150" height="150" loading="lazy" alt="Logo Street Car Solution"></a>
+          <p class="foot-pitch">Votre partenaire de confiance pour la location de voiture à Cancún et dans toute la péninsule du Yucatán.</p>
+          <ul class="foot-social" aria-label="Street Car Solution sur les réseaux sociaux">
+            <li><a href="https://www.tiktok.com/@yoancremona" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.1 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.4-2.5 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.4 2.8-5.9 6.3-5.6v3.2c-1.6-.4-3.1.7-3.1 2.4 0 1.4 1.1 2.5 2.4 2.5 1.6 0 2.5-1.1 2.5-2.9V3z"/></svg></a></li>
+            <li><a href="https://www.facebook.com/streetcarsolution" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-7h2.4l.4-3H14V9.2c0-.9.3-1.4 1.5-1.4H17V5.1c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.3-3.8 3.8V11H8.6v3H11v7z"/></svg></a></li>
+            <li><a href="https://www.instagram.com/streetcarsolution_rentcars/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="ln" x="3.5" y="3.5" width="17" height="17" rx="5"/><circle class="ln" cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.2"/></svg></a></li>
+            <li><a href="https://www.youtube.com/@StreetCarSolution" target="_blank" rel="noopener noreferrer" aria-label="Chaîne YouTube Street Car Solution"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.6 2.6 0 0 0-1.8 1.8A27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15.2V8.8l5.4 3.2z" fill-rule="evenodd"/></svg></a></li>
+          </ul>
         </div>
-    </footer>
 
-  <!-- Scripts : burger + dropdown (mêmes que les autres pages) -->
-  <script>
-    // Burger
-    const burgerBtn = document.getElementById('mobileMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    if (burgerBtn && mobileMenu) {
-      const icon = burgerBtn.querySelector('i');
-      const closeMenu = () => {
-        mobileMenu.classList.add('hidden');
-        document.body.classList.remove('overflow-hidden');
-        burgerBtn.setAttribute('aria-expanded', 'false');
-        if (icon) { icon.classList.remove('fa-times'); icon.classList.add('fa-bars'); }
-      };
-      const openMenu = () => {
-        mobileMenu.classList.remove('hidden');
-        document.body.classList.add('overflow-hidden');
-        burgerBtn.setAttribute('aria-expanded', 'true');
-        if (icon) { icon.classList.remove('fa-bars'); icon.classList.add('fa-times'); }
-      };
-      burgerBtn.addEventListener('click', () => {
-        if (mobileMenu.classList.contains('hidden')) openMenu(); else closeMenu();
-      });
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
-      window.addEventListener('resize', () => { if (window.innerWidth >= 768) closeMenu(); });
-    }
-    // Dropdown langue/devise
-    const langSel = document.querySelector('.language-selector');
-    const langDrop = document.querySelector('.language-dropdown');
-    const curSel  = document.querySelector('.currency-selector');
-    const curDrop = document.querySelector('.currency-dropdown');
-    const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)');
-    function setupDropdown(trigger, panel) {
-      if (!trigger || !panel) return;
-      panel.classList.add('hidden');
-      let hideTimer = null;
-      const btn = trigger.querySelector('button');
-      const open  = () => { if (hideTimer) clearTimeout(hideTimer); panel.classList.remove('hidden'); btn?.setAttribute('aria-expanded','true'); };
-      const close = () => { hideTimer = setTimeout(() => { panel.classList.add('hidden'); btn?.setAttribute('aria-expanded','false'); }, 120); };
-      const toggle = (e) => {
-        e.stopPropagation();
-        const show = panel.classList.contains('hidden');
-        if (panel !== langDrop) langDrop?.classList.add('hidden');
-        if (panel !== curDrop)  curDrop?.classList.add('hidden');
-        if (show) { panel.classList.remove('hidden'); btn?.setAttribute('aria-expanded','true'); }
-        else      { panel.classList.add('hidden');    btn?.setAttribute('aria-expanded','false'); }
-      };
-      if (isDesktop.matches) {
-        trigger.addEventListener('mouseenter', open);
-        trigger.addEventListener('mouseleave', close);
-        panel.addEventListener('mouseenter', open);
-        panel.addEventListener('mouseleave', close);
-        btn?.addEventListener('focus', open);
-        btn?.addEventListener('blur', close);
-      } else {
-        trigger.addEventListener('click', toggle);
-      }
-      panel.addEventListener('click', (e) => e.stopPropagation());
-    }
-    setupDropdown(langSel, langDrop);
-    setupDropdown(curSel, curDrop);
-    // Label devise (visuel)
-    document.querySelectorAll('.currency-dropdown [data-currency]').forEach(a => {
-      a.addEventListener('click', e => {
-        e.preventDefault(); e.stopPropagation();
-        const map = { EUR:'€ EUR', USD:'$ USD', CAD:'$ CAD', MXN:'$ MXN' };
-        document.getElementById('currencyLabel').textContent = map[a.dataset.currency] || '€ EUR';
-        curDrop?.classList.add('hidden');
-      });
-    });
-    document.addEventListener('click',   () => { langDrop?.classList.add('hidden'); curDrop?.classList.add('hidden'); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { langDrop?.classList.add('hidden'); curDrop?.classList.add('hidden'); } });
-    window.addEventListener('resize',    () => { langDrop?.classList.add('hidden'); curDrop?.classList.add('hidden'); });
-  </script>
+        <nav class="foot-col" aria-labelledby="f-liens" data-reveal>
+          <h2 id="f-liens">Liens utiles</h2>
+          <ul>
+            <li><a href="./">Accueil</a></li>
+            <li><a href="./#flotte">Nos véhicules</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="./#avis">Témoignages clients</a></li>
+            <li><a href="./#contact">Contact</a></li>
+            <li><a href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer">Agence</a></li>
+            <li><a href="./#reservation">Devis</a></li>
+          </ul>
+        </nav>
 
-  <!-- Conseiller Street Car Solution — Widget complet (i18n, CTA fixe, flèche) -->
-<style>
-  .scc-fab{position:fixed;right:16px;bottom:16px;border-radius:9999px;padding:12px 16px;background:#223256;color:#fff;z-index:99999;box-shadow:0 8px 24px rgba(0,0,0,.15);cursor:pointer}
-  .scc-panel{position:fixed;right:16px;bottom:76px;width:340px;height:460px;background:#fff;border-radius:16px;box-shadow:0 12px 28px rgba(0,0,0,.18);display:none;flex-direction:column;overflow:hidden;z-index:99999}
-  .scc-head{background:#223256;color:#fff;padding:10px 14px;font-weight:600}
-  .scc-log{flex:1;padding:10px;overflow:auto;font-size:14px;background:#fafafa}
-  .scc-form{display:flex;align-items:center;gap:8px;padding:10px;border-top:1px solid #eee;background:#fff}
-  .scc-input{flex:1;border:1px solid #ddd;border-radius:12px;padding:10px;height:40px}
-  .scc-bub{display:block;padding:8px 12px;border-radius:12px;margin:6px 0;max-width:85%}
-  .scc-u{background:#223256;color:#fff;margin-left:auto}
-  .scc-a{background:#f1f5f9;color:#111}
-  .scc-ctaBar{border-top:1px solid #ffe08a;background:#fff8dc;padding:8px 10px;text-align:center;font-size:14px}
-  .scc-ctaBar a{display:inline-block;padding:6px 10px;border-radius:10px;background:#223256;color:#fff;text-decoration:none;font-size:14px}
-  .scc-send{width:40px;height:40px;border:0;border-radius:12px;background:#223256;color:#fff;display:grid;place-items:center;cursor:pointer}
-  .scc-send:active{transform:translateY(1px)}
-  /* rend les retours à la ligne visibles dans les messages */
-  #scc-panel .scc-bub { white-space: pre-wrap; }
-  /* agrandir un peu le texte du chat (sans toucher au CTA) */
-  #scc-panel .scc-log { font-size: 16px; line-height: 1.35; }
-  #scc-panel .scc-bub { font-size: inherit; }
-</style>
+        <nav class="foot-col" aria-labelledby="f-infos" data-reveal>
+          <h2 id="f-infos">Informations</h2>
+          <ul>
+            <li><a href="terms.html">Conditions générales</a></li>
+            <li><a href="privacy.html">Politique de confidentialité</a></li>
+            <li><button type="button" class="scs-gerer" data-gerer-cookies>Gérer les cookies</button></li>
+            <li><a href="faq.html" aria-current="page">FAQ</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer">Nos avis Google</a></li>
+            <li><a href="https://www.tripadvisor.fr/Attraction_Review-g14977043-d34001470-Reviews-Street_Car_Solution-Benito_Juarez_Municipality_Yucatan_Peninsula.html" target="_blank" rel="noopener noreferrer">Nos avis Tripadvisor</a></li>
+            <li><a href="https://www.petitfute.com/v37424-cancun/c1122-voyage-transports/c1083-location-de-vehicules/c1084-voiture/2181279-street-car-solution.html" target="_blank" rel="noopener noreferrer">Nos avis Le Petit Futé</a></li>
+          </ul>
+        </nav>
 
-<div id="scc-fab" class="scc-fab">💬 Chat</div>
-<div id="scc-panel" class="scc-panel" aria-live="polite">
-  <div class="scc-head" id="scc-head">Julie - Street Car Solution</div>
-  <div id="scc-log" class="scc-log"></div>
+        <div class="foot-col foot-reach" data-reveal>
+          <h2>Contact</h2>
+          <address class="foot-contact">
+            <a class="foot-line" href="https://wa.me/529841826316" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg><span><small>WhatsApp Yoan</small>+52 984 182 6316</span></a>
+            <a class="foot-line" href="https://wa.me/32477813205" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.7-2.1-1.1-.9.9a4.5 4.5 0 0 1-2.6-2.6l.9-.9-1.1-2.1z"/></svg><span><small>WhatsApp Lisa, conseillère</small>+32 477 81 32 05</span></a>
+            <a class="foot-line" href="mailto:reservation@streetcarsolution.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 6 8-6"/></svg><span><small>Email</small>reservation@<wbr>streetcarsolution.com</span></a>
+            <a class="foot-line" href="https://www.google.com/maps?cid=10394166515979860319" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z"/><circle cx="12" cy="9" r="2.6"/></svg><span><small>Agence · réponse et livraison 24 h/24</small>Blvd. Luis Donaldo Colosio KM 13, Local 11, 77565 Cancún, Q.R., Mexique</span></a>
+          </address>
+        </div>
+      </div>
 
-  <div class="scc-ctaBar">
-    <span id="scc-ctaText">Pour finaliser en 1 minute :</span>
-    <a href="#" id="scc-go">Pré-réservation</a>
+      <div class="foot-news" data-reveal>
+        <p class="nl-txt"><strong>Newsletter</strong> · Abonnez-vous pour recevoir nos offres spéciales.</p>
+        <div class="foot-news-form">
+          <form class="nl-form" data-newsletter data-lang="fr">
+            <input class="in" type="email" name="email" placeholder="Votre email" required autocomplete="email" aria-label="Votre email">
+            <button class="nl-send" type="submit" aria-label="S'inscrire à la newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.2 2.8L13 21z"/><path d="M21 3L10.2 13.3"/></svg></button>
+          </form>
+          <p class="newsletter-msg" role="status"></p>
+        </div>
+      </div>
+
+      <!-- Une petite voiture roule sur la route quand on arrive en bas de page -->
+      <div class="foot-road" aria-hidden="true">
+        <svg class="foot-car" viewBox="-36 -20 108 40">
+          <defs><linearGradient id="foot-beam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FDCB6E" stop-opacity=".8"/><stop offset="1" stop-color="#FDCB6E" stop-opacity="0"/></linearGradient></defs>
+          <g transform="rotate(90)">
+            <path d="M-9 -30 L-22 -68 L22 -68 L9 -30Z" fill="url(#foot-beam)"/>
+            <rect x="-15" y="-32" width="30" height="64" rx="11" fill="#fff"/>
+            <rect x="-19" y="-13" width="5" height="7" rx="2" fill="#fff"/><rect x="14" y="-13" width="5" height="7" rx="2" fill="#fff"/>
+            <path d="M-11 -13 Q0 -19 11 -13 L9 -3 H-9Z" fill="#0B2239"/>
+            <rect x="-10" y="-1" width="20" height="15" rx="3" fill="#DCEEF7"/>
+            <path d="M-9 16 H9 L10.5 23 Q0 26 -10.5 23Z" fill="#0B2239"/>
+            <rect x="-12" y="-32" width="7" height="4" rx="2" fill="#FDCB6E"/><rect x="5" y="-32" width="7" height="4" rx="2" fill="#FDCB6E"/>
+            <rect x="-12" y="28.5" width="7" height="3" rx="1.5" fill="#E63946"/><rect x="5" y="28.5" width="7" height="3" rx="1.5" fill="#E63946"/>
+          </g>
+        </svg>
+      </div>
+      <p class="foot-wm" aria-hidden="true"><b class="c-o">Street</b> <b class="c-b">Car</b> <b class="c-g">Solution</b></p>
+
+      <div class="foot-bottom">
+        <p>© 2026 Street Car Solution. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Julie, l'agent virtuel du site : toujours à portée de main -->
+  <button class="fab" id="fab" type="button" aria-label="Poser une question à Julie, l'agent virtuel" aria-controls="julie" aria-expanded="false">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-7l-6 5v-5.300A4 4 0 0 1 6 17z"/><path d="M11.500 12.500h9"/></svg><i></i>
+  </button>
+  <div class="julie" id="julie" role="dialog" aria-label="Julie, agent virtuel" hidden data-lenis-prevent>
+    <div class="chat-top julie-top">
+      <img src="img/logo-360.webp" width="44" height="44" loading="lazy" alt="Logo Street Car Solution">
+      <div><b>Julie</b><span><i></i>Agent virtuel · 24 h/24, 7 j/7</span></div>
+      <button type="button" id="julie-x" aria-label="Fermer la discussion">×</button>
+    </div>
+    <div class="julie-log" id="julie-log" aria-live="polite"></div>
+    <form class="julie-form" id="julie-form">
+      <input id="julie-in" placeholder="Votre question…" autocomplete="off" aria-label="Votre question">
+      <button type="submit" aria-label="Envoyer">→</button>
+    </form>
   </div>
 
-  <form id="scc-form" class="scc-form">
-    <input id="scc-input" class="scc-input" placeholder="Message…" autocomplete="off">
-    <button id="scc-send" class="scc-send" type="submit" aria-label="Envoyer" title="Envoyer">➤</button>
-  </form>
-</div>
-
-<script>
-/* ===================== i18n auto ===================== */
-const LANG = (document.documentElement.lang || 'fr').slice(0,2).toLowerCase();
-
-const I18N_MAP = {
-  fr: {
-    fab: '💬 Chat',
-    title: 'Julie - Street Car Solution',
-    greeting:
-      "Bonjour, je suis Julie, votre conseillère virtuelle.\n" +
-      "Comment puis-je vous aider aujourd'hui ?",
-    ctaText: 'Pour finaliser en 1 minute :',
-    ctaBtn: 'Pré-réservation',
-    placeholder: 'Message…',
-    sendAria: 'Envoyer',
-    genericError: "Désolé, une erreur est survenue."
-  },
-  en: {
-    fab: '💬 Chat',
-    title: 'Julie - Street Car Solution',
-    greeting:
-      "Hello! I’m Julie, your virtual advisor.\n" +
-      "How can I help you today?",
-    ctaText: 'To finish in 1 minute:',
-    ctaBtn: 'Pre-reservation',
-    placeholder: 'Message…',
-    sendAria: 'Send',
-    genericError: "Sorry, something went wrong."
-  },
-  es: {
-    fab: '💬 Chat',
-    title: 'Julie - Street Car Solution',
-    greeting:
-      "¡Hola! Soy Julie, tu asesora virtual.\n" +
-      "¿En qué puedo ayudarte hoy?",
-    ctaText: 'Para finalizar en 1 minuto:',
-    ctaBtn: 'Pre-reserva',
-    placeholder: 'Mensaje…',
-    sendAria: 'Enviar',
-    genericError: "Lo siento, ocurrió un error."
-  }
-};
-const T = I18N_MAP[LANG] || I18N_MAP.fr;
-
-/* ===================== Réglages ===================== */
-const API = "https://scs-chat-api.vercel.app/api/scc-chat"; // endpoint Vercel
-
-// Ancre/URL du formulaire par langue (ajuste si nécessaire)
-const FORM_URL_MAP = { fr: "/#reservation", en: "/#reservation", es: "/#reservation" };
-const FORM_URL = FORM_URL_MAP[LANG] || "/#reservation";
-
-/* ===================== Sélecteurs ===================== */
-const fab    = document.getElementById('scc-fab');
-const panel  = document.getElementById('scc-panel');
-const head   = document.getElementById('scc-head');
-const log    = document.getElementById('scc-log');
-const ctaTxt = document.getElementById('scc-ctaText');
-const ctaBtn = document.getElementById('scc-go');
-const form   = document.getElementById('scc-form');
-const input  = document.getElementById('scc-input');
-const sendBtn= document.getElementById('scc-send');
-
-/* ===================== Application des libellés ===================== */
-fab.textContent           = T.fab;
-head.textContent          = T.title;
-ctaTxt.textContent        = T.ctaText + ' ';
-ctaBtn.textContent        = T.ctaBtn;
-input.placeholder         = T.placeholder;
-sendBtn.setAttribute('aria-label', T.sendAria);
-sendBtn.title             = T.sendAria;
-
-/* ===================== Chat state ===================== */
-const history = []; // conversation envoyée à l’API
-
-function bubble(text, cls) {
-  const d = document.createElement('div');
-  d.className = 'scc-bub ' + cls;
-  d.textContent = text;
-  log.appendChild(d);
-  log.scrollTop = log.scrollHeight;
-}
-
-/* ===================== Ouvrir / Fermer ===================== */
-fab.onclick = () => {
-  panel.style.display = (panel.style.display === 'flex') ? 'none' : 'flex';
-  if (!panel.dataset.boot) {
-    panel.dataset.boot = 1;
-    bubble(T.greeting, 'scc-a');
-    history.push({ role: 'assistant', content: T.greeting });
-  }
-};
-
-/* ===================== Aller au formulaire ===================== */
-function goToForm() {
-  if (FORM_URL.startsWith('#')) {
-    const el = document.querySelector(FORM_URL);
-    if (el) {
-      panel.style.display = 'none';
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      return;
-    }
-  }
-  const url = FORM_URL.startsWith('http')
-    ? FORM_URL
-    : (location.origin + (FORM_URL.startsWith('/') ? FORM_URL : '/' + FORM_URL));
-  window.open(url, '_blank');
-}
-ctaBtn.addEventListener('click', (e) => { e.preventDefault(); goToForm(); });
-
-/* ===================== Envoi message ===================== */
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const text = input.value.trim();
-  if (!text) return;
-  input.value = '';
-
-  bubble(text, 'scc-u');
-  history.push({ role: 'user', content: text });
-
-  try {
-    const r = await fetch(API, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ messages: history })
-    });
-    const data = await r.json();
-    const reply = data.reply || T.genericError;
-    bubble(reply, 'scc-a');
-    history.push({ role: 'assistant', content: reply });
-  } catch (err) {
-    bubble(T.genericError, 'scc-a');
-  }
-});
-
-/* ===================== Ouverture depuis carte Service Client ===================== */
-window.sccOpen = window.sccOpen || function () {
-  if (panel && panel.style.display !== 'flex') fab.click();
-  if (panel) panel.focus();
-};
-
-// Si une carte cliquable existe :
-(function () {
-  const card = document.getElementById('service-client-card');
-  if (!card) return;
-  card.addEventListener('click', window.sccOpen);
-  card.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); window.sccOpen(); }
-  });
-})();
-</script>
-
-<script defer src="/assets/js/newsletter.js"></script>        
-<script defer src="/assets/js/consentement.js?v=2"></script>
+  <script src="assets/vendor/gsap/gsap-3.12.5.min.js"></script>
+  <script src="assets/vendor/gsap/ScrollTrigger-3.12.5.min.js"></script>
+  <script src="assets/vendor/lenis/lenis-1.1.14.min.js"></script>
+  <script src="site.js?v=34"></script>
+  <script src="guides.js?v=3"></script>
+  <script defer src="assets/js/newsletter.js"></script>
+  <script defer src="consentement.js?v=2"></script>
 </body>
 </html>
