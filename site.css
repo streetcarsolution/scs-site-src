@@ -1042,3 +1042,23 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
   .hero h1 em path { stroke-dashoffset: 0; }
   .plane { display: none; }
 }
+
+/* ---------- Questions fréquentes (14/12/2026) : l'en-tête de la page FAQ, repris sur l'accueil juste avant le pied de page.
+   Le grand « ? » en filigrane et les pastilles servent aussi à la page FAQ (le reste de ses styles est dans guides.css). ---------- */
+.g-mark { position: absolute; right: -6%; top: 46%; font-family: var(--display); font-weight: 700; font-size: clamp(300px, 78vw, 620px); line-height: .8; color: rgba(255, 255, 255, .1); rotate: 14deg; translate: 0 -50%; animation: g-float 6s ease-in-out infinite alternate; }
+@keyframes g-float { to { translate: 0 calc(-50% - 16px); rotate: 9deg; } }
+.faq-pop { margin-top: 24px; }
+.faq-pop p { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; opacity: .9; }
+.faq-pop ul { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 10px; }
+.faq-pop a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 15px 8px 8px; border-radius: 999px; background: #fff; color: var(--night); font-size: 14.5px; font-weight: 700; line-height: 1.15; white-space: nowrap; box-shadow: 0 14px 26px -12px rgba(6, 40, 60, .6); transition: transform .35s var(--e); }
+.faq-pop a::before { content: '?'; display: grid; place-items: center; flex: none; width: 24px; height: 24px; border-radius: 50%; background: linear-gradient(140deg, #1DA1F2, #00B894); color: #fff; font-family: var(--display); font-size: 15px; line-height: 1; }
+.faq-pop li:nth-child(odd) a { rotate: -1.500deg; }
+.faq-pop li:nth-child(even) a { rotate: 1.500deg; }
+.faq-pop a:hover { transform: translateY(-4px) scale(1.04); }
+.faq-band { position: relative; padding: 76px var(--pad) 86px; overflow: hidden; color: #fff; background: linear-gradient(135deg, #1697EC 0%, #00B894 62%, #FDCB6E 118%); isolation: isolate; }
+.faq-band-in { position: relative; max-width: 1160px; margin: 0 auto; }
+.faq-band h2 { font-family: var(--display); font-weight: 700; font-size: clamp(36px, 9vw, 68px); line-height: 1.02; letter-spacing: -.015em; text-wrap: balance; }
+.faq-band h2 em { font-style: normal; color: var(--sun); }
+.faq-band-sub { max-width: 34em; margin-top: 14px; font-size: 17px; line-height: 1.5; text-shadow: 0 1px 12px rgba(8, 52, 92, .35); }
+@media (min-width: 980px) { .faq-band { padding: 96px var(--pad) 108px; } }
+@media (prefers-reduced-motion: reduce) { .g-mark { animation: none; } }
